@@ -27,6 +27,15 @@
     "objectives": "Use the SD autocracker to access and transfer all the data from a PC Locate the SD autocracker at the wreckyard Locate the SD autocracker at the wreckyard Search Pha Lang Airfield and find out the hostile group's intentions Access the flight manifest database Retrieve the hard drive and report back to Handshake Extract the hard drive Extract the hard drive"
   },
   {
+    "name": "Controlled Substances",
+    "id": "controlled-substances",
+    "vendor": "Handshake",
+    "location": "Ground Zero",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
+    "briefing": "An old source from Lakevale Sanctuary may have uncovered something important before suddenly going silent. Investigate the nurse's accommodations, follow the trail she left behind, and uncover what is really happening inside the asylum. Report your findings to Handshake..",
+    "objectives": "Ensure your survival Investigate the nurse's accommodations at Lakevale Sanctuary Search the nurse's accommodations for hidden intel Read the nurse's journal and report your findings Search Dr. Khae's office for intel ... ..."
+  },
+  {
     "name": "Covert Research",
     "id": "covert-research",
     "vendor": "Lab Rat",

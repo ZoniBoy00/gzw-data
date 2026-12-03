@@ -163,32 +163,64 @@
     "type": "Round"
   },
   {
-    "name": "1911 Grip Scope Mount (Vulture)",
-    "id": "vulture-mounts-1911-grip-scope-mount",
-    "item": "1911 Grip Scope Mount",
-    "vendor": "Vulture",
-    "rank": 2,
-    "category": "mounts",
-    "type": "Mount"
+    "name": "1911 .45ACP 15-Round Extended Magazine (Artisan)",
+    "id": "artisan-magazines-1911-45acp-15-round-extended-magazine",
+    "item": "1911 .45ACP 15-Round Extended Magazine",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$100"
   },
   {
-    "name": "3 Prong Flash Hider (Banshee)",
-    "id": "banshee-muzzle-devices-3-prong-flash-hider",
+    "name": "1911 Commander Slide (Artisan)",
+    "id": "artisan-slides-1911-commander-slide",
+    "item": "1911 Commander Slide",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$510"
+  },
+  {
+    "name": "1911 Grip Scope Mount (Artisan)",
+    "id": "artisan-mounts-1911-grip-scope-mount",
+    "item": "1911 Grip Scope Mount",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$183"
+  },
+  {
+    "name": "1911 Sight Mount Trijicon (Artisan)",
+    "id": "artisan-mounts-1911-sight-mount-trijicon",
+    "item": "1911 Sight Mount Trijicon",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$219"
+  },
+  {
+    "name": "1911 Sight Mount Vortex (Artisan)",
+    "id": "artisan-mounts-1911-sight-mount-vortex",
+    "item": "1911 Sight Mount Vortex",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$197"
+  },
+  {
+    "name": "3 Prong Flash Hider (Gunny)",
+    "id": "gunny-muzzle-devices-3-prong-flash-hider",
     "item": "3 Prong Flash Hider",
-    "vendor": "Banshee",
-    "rank": 4,
+    "vendor": "Gunny",
+    "rank": 3,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$146"
-  },
-  {
-    "name": "3-Lug threaded HK MP5 (Gunny)",
-    "id": "gunny-muzzle-devices-3-lug-threaded-hk-mp5",
-    "item": "3-Lug threaded HK MP5",
-    "vendor": "Gunny",
-    "rank": 2,
-    "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "buy_price": "$255"
   },
   {
     "name": "3M Comtac II (Banshee)",
@@ -408,22 +440,24 @@
     "type": "Round"
   },
   {
-    "name": "503CU Micro Sight (Gunny)",
-    "id": "gunny-collimators-503cu-micro-sight",
-    "item": "503CU Micro Sight",
-    "vendor": "Gunny",
+    "name": "503CU Micro Sight (Circle 1-Dot Red) (Banshee)",
+    "id": "banshee-collimators-503cu-micro-sight-circle-1-dot-red",
+    "item": "503CU Micro Sight (Circle 1-Dot Red)",
+    "vendor": "Banshee",
     "rank": 3,
     "category": "collimators",
-    "type": "Collimator"
+    "type": "Colimator",
+    "buy_price": "$935"
   },
   {
-    "name": "510C Reflex Sight (Gunny)",
-    "id": "gunny-collimators-510c-reflex-sight",
+    "name": "510C Reflex Sight (Banshee)",
+    "id": "banshee-collimators-510c-reflex-sight",
     "item": "510C Reflex Sight",
-    "vendor": "Gunny",
+    "vendor": "Banshee",
     "rank": 4,
     "category": "collimators",
-    "type": "Collimator"
+    "type": "Colimator",
+    "buy_price": "$1,190"
   },
   {
     "name": "6B23-1 (Flora) (Turncoat)",
@@ -681,7 +715,7 @@
     "rank": 3,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$1,961"
+    "buy_price": "$1,530"
   },
   {
     "name": "9x19mm FMJ (Gunny)",
@@ -729,6 +763,26 @@
     "type": "Round"
   },
   {
+    "name": "A2 Flash Hider (Gunny)",
+    "id": "gunny-muzzle-devices-a2-flash-hider",
+    "item": "A2 Flash Hider",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$204"
+  },
+  {
+    "name": "A2 Pistol Grip (Gunny)",
+    "id": "gunny-pistol-grips-a2-pistol-grip",
+    "item": "A2 Pistol Grip",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$170"
+  },
+  {
     "name": "A3 M-LOK Tactical Foregrip (Gunny)",
     "id": "gunny-foregrips-a3-m-lok-tactical-foregrip",
     "item": "A3 M-LOK Tactical Foregrip",
@@ -745,7 +799,8 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$153"
   },
   {
     "name": "ACOG TA01NSN 4x32 Assault Scope (Gunny)",
@@ -753,8 +808,9 @@
     "item": "ACOG TA01NSN 4x32 Assault Scope",
     "vendor": "Gunny",
     "rank": 2,
-    "category": "scopes",
-    "type": "Scope"
+    "category": "assault_scope",
+    "type": "Assault Scope",
+    "buy_price": "$2,380"
   },
   {
     "name": "Activated Charcoal (Lab Rat)",
@@ -781,9 +837,10 @@
     "id": "gunny-tactical-devices-ade-advanced-red-laser",
     "item": "ADE Advanced Red Laser",
     "vendor": "Gunny",
-    "rank": 2,
+    "rank": 1,
     "category": "tactical_devices",
-    "type": "Tactical Device"
+    "type": "Tactical Device",
+    "buy_price": "$250"
   },
   {
     "name": "Admin Desk (Artisan)",
@@ -816,6 +873,26 @@
     "buy_price": "$58"
   },
   {
+    "name": "AEMS High Mount (Banshee)",
+    "id": "banshee-mounts-aems-high-mount",
+    "item": "AEMS High Mount",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$120"
+  },
+  {
+    "name": "AEMS Low Mount (Banshee)",
+    "id": "banshee-mounts-aems-low-mount",
+    "item": "AEMS Low Mount",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$120"
+  },
+  {
     "name": "AFG-2 (Gunny)",
     "id": "gunny-foregrips-afg-2",
     "item": "AFG-2",
@@ -826,14 +903,24 @@
     "buy_price": "$476"
   },
   {
+    "name": "Aimpoint 3X-P Magnifier (Banshee)",
+    "id": "banshee-magnifier-aimpoint-3x-p-magnifier",
+    "item": "Aimpoint 3X-P Magnifier",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "magnifier",
+    "type": "Magnifier",
+    "buy_price": "$1,360"
+  },
+  {
     "name": "Aimpoint ACRO P-2 (Banshee)",
     "id": "banshee-collimators-aimpoint-acro-p-2",
     "item": "Aimpoint ACRO P-2",
     "vendor": "Banshee",
     "rank": 3,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$1,015"
+    "type": "Colimator",
+    "buy_price": "$1,360"
   },
   {
     "name": "Aimpoint Acro Picatinny Mount (Banshee)",
@@ -843,7 +930,7 @@
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$88"
+    "buy_price": "$149"
   },
   {
     "name": "Aimpoint Micro H-2 (Gunny)",
@@ -852,16 +939,8 @@
     "vendor": "Gunny",
     "rank": 3,
     "category": "collimators",
-    "type": "Collimator"
-  },
-  {
-    "name": "Aimpoint Micro T-2 (Banshee)",
-    "id": "banshee-collimators-aimpoint-micro-t-2",
-    "item": "Aimpoint Micro T-2",
-    "vendor": "Banshee",
-    "rank": 2,
-    "category": "collimators",
-    "type": "Collimator"
+    "type": "Colimator",
+    "buy_price": "$1,394"
   },
   {
     "name": "AK 308 Handguard (Turncoat)",
@@ -874,6 +953,16 @@
     "buy_price": "$765"
   },
   {
+    "name": "AK 5.45x39mm 10-Round Polymer Magazine (Turncoat)",
+    "id": "turncoat-magazines-ak-5-45x39mm-10-round-polymer-magazine",
+    "item": "AK 5.45x39mm 10-Round Polymer Magazine",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$49"
+  },
+  {
     "name": "AK 5.45x39mm 30-Round PMAG Magazine (Turncoat)",
     "id": "turncoat-magazines-ak-5-45x39mm-30-round-pmag-magazine",
     "item": "AK 5.45x39mm 30-Round PMAG Magazine",
@@ -881,54 +970,47 @@
     "rank": 3,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$101"
+    "buy_price": "$130"
   },
   {
     "name": "AK 5.45×39mm 30-Round Bakelite Magazine (Turncoat)",
     "id": "turncoat-magazines-ak-5-45-39mm-30-round-bakelite-magazine",
     "item": "AK 5.45×39mm 30-Round Bakelite Magazine",
     "vendor": "Turncoat",
-    "rank": 1,
-    "category": "magazines",
-    "type": "Magazine",
-    "buy_price": "$76"
-  },
-  {
-    "name": "AK 7.62x39mm 10-Round Steel Magazine (Artisan)",
-    "id": "artisan-magazines-ak-7-62x39mm-10-round-steel-magazine",
-    "item": "AK 7.62x39mm 10-Round Steel Magazine",
-    "vendor": "Artisan",
-    "rank": 1,
-    "category": "magazines",
-    "type": "Magazine"
-  },
-  {
-    "name": "AK 7.62x39mm 30-Round Bakelite Magazine (Artisan)",
-    "id": "artisan-magazines-ak-7-62x39mm-30-round-bakelite-magazine",
-    "item": "AK 7.62x39mm 30-Round Bakelite Magazine",
-    "vendor": "Artisan",
     "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$98"
   },
   {
-    "name": "AK 7.62x39mm 30-Round Stamped Magazine (Artisan)",
-    "id": "artisan-magazines-ak-7-62x39mm-30-round-stamped-magazine",
-    "item": "AK 7.62x39mm 30-Round Stamped Magazine",
-    "vendor": "Artisan",
-    "rank": 1,
+    "name": "AK 7.62x39mm 10-Round Steel Magazine (Turncoat)",
+    "id": "turncoat-magazines-ak-7-62x39mm-10-round-steel-magazine",
+    "item": "AK 7.62x39mm 10-Round Steel Magazine",
+    "vendor": "Turncoat",
+    "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$47"
   },
   {
-    "name": "AK Adapter 14-1LH to 24-1.5 (Artisan)",
-    "id": "artisan-muzzle-devices-ak-adapter-14-1lh-to-24-1-5",
+    "name": "AK 7.62x39mm 30-Round Stamped Magazine (Turncoat)",
+    "id": "turncoat-magazines-ak-7-62x39mm-30-round-stamped-magazine",
+    "item": "AK 7.62x39mm 30-Round Stamped Magazine",
+    "vendor": "Turncoat",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$96"
+  },
+  {
+    "name": "AK Adapter 14-1LH to 24-1.5 (Turncoat)",
+    "id": "turncoat-muzzle-devices-ak-adapter-14-1lh-to-24-1-5",
     "item": "AK Adapter 14-1LH to 24-1.5",
-    "vendor": "Artisan",
-    "rank": 4,
+    "vendor": "Turncoat",
+    "rank": 2,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$41"
+    "buy_price": "$90"
   },
   {
     "name": "AK B10M + B19 Handguard (Turncoat)",
@@ -941,19 +1023,49 @@
     "buy_price": "$850"
   },
   {
-    "name": "AK Buffer Tube Adapter (Artisan)",
-    "id": "artisan-stock-adapters-ak-buffer-tube-adapter",
+    "name": "AK Bakelite Pistol Grip (Turncoat)",
+    "id": "turncoat-pistol-grips-ak-bakelite-pistol-grip",
+    "item": "AK Bakelite Pistol Grip",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$102"
+  },
+  {
+    "name": "AK Buffer Tube Adapter (Turncoat)",
+    "id": "turncoat-stock-adapters-ak-buffer-tube-adapter",
     "item": "AK Buffer Tube Adapter",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 3,
     "category": "stock_adapters",
     "type": "Stock Adapter",
-    "buy_price": "$68"
+    "buy_price": "$90"
   },
   {
-    "name": "AK Handguard Romanian Dong (Turncoat)",
+    "name": "AK Bulgarian Flash Hider (Turncoat)",
+    "id": "turncoat-muzzle-devices-ak-bulgarian-flash-hider",
+    "item": "AK Bulgarian Flash Hider",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$153"
+  },
+  {
+    "name": "AK GPN Dust Cover (Turncoat)",
+    "id": "turncoat-receiver-ak-gpn-dust-cover",
+    "item": "AK GPN Dust Cover",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$780"
+  },
+  {
+    "name": "AK Handguard \"Romanian Dong\" (Turncoat)",
     "id": "turncoat-handguards-ak-handguard-romanian-dong",
-    "item": "AK Handguard Romanian Dong",
+    "item": "AK Handguard \"Romanian Dong\"",
     "vendor": "Turncoat",
     "rank": 1,
     "category": "handguards",
@@ -961,43 +1073,44 @@
     "buy_price": "$178.5"
   },
   {
-    "name": "AK MOE Handguard (Artisan)",
-    "id": "artisan-handguards-ak-moe-handguard",
-    "item": "AK MOE Handguard",
-    "vendor": "Artisan",
-    "rank": 2,
-    "category": "handguards",
-    "type": "Handguard"
-  },
-  {
-    "name": "AK MOE Stock (Artisan)",
-    "id": "artisan-stocks-ak-moe-stock",
-    "item": "AK MOE Stock",
-    "vendor": "Artisan",
-    "rank": 2,
-    "category": "stocks",
-    "type": "Stock",
-    "buy_price": "$211"
-  },
-  {
-    "name": "AK Polymer Pistol Grip (Artisan)",
-    "id": "artisan-pistol-grips-ak-polymer-pistol-grip",
+    "name": "AK Polymer Pistol Grip (Turncoat)",
+    "id": "turncoat-pistol-grips-ak-polymer-pistol-grip",
     "item": "AK Polymer Pistol Grip",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 1,
     "category": "pistol_grips",
     "type": "Pistol Grip",
-    "buy_price": "$27"
+    "buy_price": "$136"
   },
   {
-    "name": "AK PT-1 Stock (Turncoat)",
-    "id": "turncoat-stocks-ak-pt-1-stock",
-    "item": "AK PT-1 Stock",
+    "name": "AK PT-3 Stock (Turncoat)",
+    "id": "turncoat-stocks-ak-pt-3-stock",
+    "item": "AK PT-3 Stock",
     "vendor": "Turncoat",
     "rank": 4,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$423"
+    "buy_price": "$935"
+  },
+  {
+    "name": "AK Ratnik Dust Cover (Turncoat)",
+    "id": "turncoat-receiver-ak-ratnik-dust-cover",
+    "item": "AK Ratnik Dust Cover",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$850"
+  },
+  {
+    "name": "AK Ratnik Grip (Turncoat)",
+    "id": "turncoat-pistol-grips-ak-ratnik-grip",
+    "item": "AK Ratnik Grip",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$340"
   },
   {
     "name": "AK Ratnik Handguard (Turncoat)",
@@ -1010,14 +1123,24 @@
     "buy_price": "$1,020"
   },
   {
-    "name": "AK Rear Iron Sight (Artisan)",
-    "id": "artisan-rear-iron-sights-ak-rear-iron-sight",
+    "name": "AK Rear Iron Sight (Turncoat)",
+    "id": "turncoat-iron-sight-ak-rear-iron-sight",
     "item": "AK Rear Iron Sight",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 1,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight",
-    "buy_price": "$26"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$85"
+  },
+  {
+    "name": "AK Skeleton Pistol Grip (Turncoat)",
+    "id": "turncoat-pistol-grips-ak-skeleton-pistol-grip",
+    "item": "AK Skeleton Pistol Grip",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$380"
   },
   {
     "name": "AK Slotted Charging Handle (Turncoat)",
@@ -1030,24 +1153,24 @@
     "buy_price": "$210"
   },
   {
-    "name": "AK Zhukov Stock (Artisan)",
-    "id": "artisan-stocks-ak-zhukov-stock",
-    "item": "AK Zhukov Stock",
-    "vendor": "Artisan",
-    "rank": 3,
-    "category": "stocks",
-    "type": "Stock",
-    "buy_price": "$226"
+    "name": "AK-100 Series Dust Cover (Turncoat)",
+    "id": "turncoat-receiver-ak-100-series-dust-cover",
+    "item": "AK-100 Series Dust Cover",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$204"
   },
   {
-    "name": "AK-100 Series Muzzle Brake (Artisan)",
-    "id": "artisan-muzzle-devices-ak-100-series-muzzle-brake",
+    "name": "AK-100 Series Muzzle Brake (Turncoat)",
+    "id": "turncoat-muzzle-devices-ak-100-series-muzzle-brake",
     "item": "AK-100 Series Muzzle Brake",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 2,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$70"
+    "buy_price": "$170"
   },
   {
     "name": "AK-12 (Turncoat)",
@@ -1060,6 +1183,16 @@
     "buy_price": "$850"
   },
   {
+    "name": "AK-12 Rear sight (Turncoat)",
+    "id": "turncoat-iron-sight-ak-12-rear-sight",
+    "item": "AK-12 Rear sight",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
+  },
+  {
     "name": "AK-12 Suppressor (Turncoat)",
     "id": "turncoat-suppressors-ak-12-suppressor",
     "item": "AK-12 Suppressor",
@@ -1067,7 +1200,7 @@
     "rank": 3,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$1,160"
+    "buy_price": "$1,190"
   },
   {
     "name": "AK-15 (Turncoat)",
@@ -1080,14 +1213,14 @@
     "buy_price": "$850"
   },
   {
-    "name": "AK-15 Suppressor (Artisan)",
-    "id": "artisan-suppressors-ak-15-suppressor",
+    "name": "AK-15 Suppressor (Turncoat)",
+    "id": "turncoat-suppressors-ak-15-suppressor",
     "item": "AK-15 Suppressor",
-    "vendor": "Artisan",
-    "rank": 3,
+    "vendor": "Turncoat",
+    "rank": 4,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$1,160"
+    "buy_price": "$1,275"
   },
   {
     "name": "AK-19 (Turncoat)",
@@ -1100,14 +1233,24 @@
     "buy_price": "$1,105"
   },
   {
-    "name": "AK-303M Mount (Turncoat)",
-    "id": "turncoat-mounts-ak-303m-mount",
-    "item": "AK-303M Mount",
+    "name": "AK-19 Flash Hider (Turncoat)",
+    "id": "turncoat-muzzle-devices-ak-19-flash-hider",
+    "item": "AK-19 Flash Hider",
     "vendor": "Turncoat",
-    "rank": 2,
-    "category": "mounts",
-    "type": "Mount",
-    "buy_price": "$113"
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$425"
+  },
+  {
+    "name": "AK-19 Suppressor (Turncoat)",
+    "id": "turncoat-suppressors-ak-19-suppressor",
+    "item": "AK-19 Suppressor",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$2,720"
   },
   {
     "name": "AK-308 (Turncoat)",
@@ -1120,13 +1263,44 @@
     "buy_price": "$1,360"
   },
   {
-    "name": "AK-47/AKM Wooden Stock (Artisan)",
-    "id": "artisan-stocks-ak-47-akm-wooden-stock",
+    "name": "AK-308 Dust Cover (Turncoat)",
+    "id": "turncoat-receiver-ak-308-dust-cover",
+    "item": "AK-308 Dust Cover",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$935"
+  },
+  {
+    "name": "AK-308 Flash Hider (Turncoat)",
+    "id": "turncoat-muzzle-devices-ak-308-flash-hider",
+    "item": "AK-308 Flash Hider",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$476"
+  },
+  {
+    "name": "AK-308 Suppressor (Turncoat)",
+    "id": "turncoat-suppressors-ak-308-suppressor",
+    "item": "AK-308 Suppressor",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$3,400"
+  },
+  {
+    "name": "AK-47/AKM Wooden Stock (Turncoat)",
+    "id": "turncoat-stocks-ak-47-akm-wooden-stock",
     "item": "AK-47/AKM Wooden Stock",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 1,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$187"
   },
   {
     "name": "AK-74 Gas Tube (Turncoat)",
@@ -1169,6 +1343,26 @@
     "buy_price": "$425"
   },
   {
+    "name": "AK-74M Polymer Stock (Turncoat)",
+    "id": "turncoat-stocks-ak-74m-polymer-stock",
+    "item": "AK-74M Polymer Stock",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$187"
+  },
+  {
+    "name": "AK-74M/100 PT Stock Adapter (Turncoat)",
+    "id": "turncoat-stock-adapters-ak-74m-100-pt-stock-adapter",
+    "item": "AK-74M/100 PT Stock Adapter",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$70"
+  },
+  {
     "name": "AK-74N Wooden Stock (Turncoat)",
     "id": "turncoat-stocks-ak-74n-wooden-stock",
     "item": "AK-74N Wooden Stock",
@@ -1176,17 +1370,27 @@
     "rank": 1,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$52"
+    "buy_price": "$170"
   },
   {
-    "name": "AK/AKM BP-02 Side Mount (Artisan)",
-    "id": "artisan-mounts-ak-akm-bp-02-side-mount",
+    "name": "AK/AKM BP-02 Side Mount (Turncoat)",
+    "id": "turncoat-mounts-ak-akm-bp-02-side-mount",
     "item": "AK/AKM BP-02 Side Mount",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$96"
+    "buy_price": "$125"
+  },
+  {
+    "name": "AK/AKM Dust Cover (Late) (Turncoat)",
+    "id": "turncoat-receiver-ak-akm-dust-cover-late",
+    "item": "AK/AKM Dust Cover (Late)",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$204"
   },
   {
     "name": "AK12 5.45x39mm 30-Round Magazine (Turncoat)",
@@ -1199,13 +1403,14 @@
     "buy_price": "$146"
   },
   {
-    "name": "AK15 7.62x39mm 30-Round Magazine (Artisan)",
-    "id": "artisan-magazines-ak15-7-62x39mm-30-round-magazine",
+    "name": "AK15 7.62x39mm 30-Round Magazine (Turncoat)",
+    "id": "turncoat-magazines-ak15-7-62x39mm-30-round-magazine",
     "item": "AK15 7.62x39mm 30-Round Magazine",
-    "vendor": "Artisan",
-    "rank": 3,
+    "vendor": "Turncoat",
+    "rank": 4,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$90"
   },
   {
     "name": "AK19 5.56x45mm 30-Round Magazine (Turncoat)",
@@ -1215,27 +1420,17 @@
     "rank": 3,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$68"
+    "buy_price": "$90"
   },
   {
     "name": "AK308 7.62x51mm 20-Round Magazine (Turncoat)",
     "id": "turncoat-magazines-ak308-7-62x51mm-20-round-magazine",
     "item": "AK308 7.62x51mm 20-Round Magazine",
     "vendor": "Turncoat",
-    "rank": 3,
-    "category": "magazines",
-    "type": "Magazine",
-    "buy_price": "$55"
-  },
-  {
-    "name": "AK74 5.45x39mm 60-Round Magazine (Turncoat)",
-    "id": "turncoat-magazines-ak74-5-45x39mm-60-round-magazine",
-    "item": "AK74 5.45x39mm 60-Round Magazine",
-    "vendor": "Turncoat",
     "rank": 4,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$165"
+    "buy_price": "$73"
   },
   {
     "name": "AKM (Turncoat)",
@@ -1258,14 +1453,14 @@
     "buy_price": "$22.1"
   },
   {
-    "name": "AKM Slant Brake (Artisan)",
-    "id": "artisan-muzzle-devices-akm-slant-brake",
+    "name": "AKM Slant Brake (Turncoat)",
+    "id": "turncoat-muzzle-devices-akm-slant-brake",
     "item": "AKM Slant Brake",
-    "vendor": "Artisan",
-    "rank": 1,
+    "vendor": "Turncoat",
+    "rank": 2,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$13"
+    "buy_price": "$102"
   },
   {
     "name": "AKM Wooden Handguard (Turncoat)",
@@ -1278,14 +1473,24 @@
     "buy_price": "$136"
   },
   {
-    "name": "AKM Zhukov Adapter (Artisan)",
-    "id": "artisan-stock-adapters-akm-zhukov-adapter",
+    "name": "AKM Zenitco Stock Adapter (Turncoat)",
+    "id": "turncoat-stock-adapters-akm-zenitco-stock-adapter",
+    "item": "AKM Zenitco Stock Adapter",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$65"
+  },
+  {
+    "name": "AKM Zhukov Adapter (Turncoat)",
+    "id": "turncoat-stock-adapters-akm-zhukov-adapter",
     "item": "AKM Zhukov Adapter",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 3,
     "category": "stock_adapters",
     "type": "Stock Adapter",
-    "buy_price": "$81"
+    "buy_price": "$107"
   },
   {
     "name": "AKMSN (Turncoat)",
@@ -1298,14 +1503,14 @@
     "buy_price": "$289"
   },
   {
-    "name": "AKMSN Foldable Stock (Artisan)",
-    "id": "artisan-stocks-akmsn-foldable-stock",
+    "name": "AKMSN Foldable Stock (Turncoat)",
+    "id": "turncoat-stocks-akmsn-foldable-stock",
     "item": "AKMSN Foldable Stock",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 2,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$91"
+    "buy_price": "$221"
   },
   {
     "name": "AKS-74U (Turncoat)",
@@ -1324,7 +1529,8 @@
     "vendor": "Turncoat",
     "rank": 3,
     "category": "stock_adapters",
-    "type": "Stock Adapter"
+    "type": "Stock Adapter",
+    "buy_price": "$90"
   },
   {
     "name": "AKS-74U Dust Cover (Turncoat)",
@@ -1332,9 +1538,9 @@
     "item": "AKS-74U Dust Cover",
     "vendor": "Turncoat",
     "rank": 1,
-    "category": "upper_receivers",
-    "type": "Upper Receiver",
-    "buy_price": "$107"
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$170"
   },
   {
     "name": "AKS-74U Foldable Stock (Turncoat)",
@@ -1344,7 +1550,7 @@
     "rank": 1,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$163"
+    "buy_price": "$187"
   },
   {
     "name": "AKS-74U Gas Tube (Turncoat)",
@@ -1367,16 +1573,6 @@
     "buy_price": "$212.5"
   },
   {
-    "name": "AKS-74U M4 Foldable Stock (Turncoat)",
-    "id": "turncoat-stocks-aks-74u-m4-foldable-stock",
-    "item": "AKS-74U M4 Foldable Stock",
-    "vendor": "Turncoat",
-    "rank": 3,
-    "category": "stocks",
-    "type": "Stock",
-    "buy_price": "$271"
-  },
-  {
     "name": "AKS-74U Mlok Handguard (Turncoat)",
     "id": "turncoat-handguards-aks-74u-mlok-handguard",
     "item": "AKS-74U Mlok Handguard",
@@ -1391,10 +1587,10 @@
     "id": "turncoat-muzzle-devices-aks-74u-muzzle-brake",
     "item": "AKS-74U Muzzle Brake",
     "vendor": "Turncoat",
-    "rank": 1,
+    "rank": 2,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$13"
+    "buy_price": "$187"
   },
   {
     "name": "AKS-74U Quad-Rail Handguard (Turncoat)",
@@ -1407,14 +1603,14 @@
     "buy_price": "$476"
   },
   {
-    "name": "AKS-74U Rear sight (Turncoat)",
+    "name": "AKS-74U Rear Sight (Turncoat)",
     "id": "turncoat-rear-iron-sights-aks-74u-rear-sight",
-    "item": "AKS-74U Rear sight",
+    "item": "AKS-74U Rear Sight",
     "vendor": "Turncoat",
     "rank": 1,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight",
-    "buy_price": "$22"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$68"
   },
   {
     "name": "AKS-74U Wooden handguard (Turncoat)",
@@ -1447,6 +1643,26 @@
     "buy_price": "$6,120"
   },
   {
+    "name": "Alien 9x19mm 10-Round Magazine (Banshee)",
+    "id": "banshee-magazines-alien-9x19mm-10-round-magazine",
+    "item": "Alien 9x19mm 10-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$244"
+  },
+  {
+    "name": "Alien 9x19mm 17-Round Magazine (Banshee)",
+    "id": "banshee-magazines-alien-9x19mm-17-round-magazine",
+    "item": "Alien 9x19mm 17-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$256"
+  },
+  {
     "name": "Alien Barrel (Banshee)",
     "id": "banshee-barrels-alien-barrel",
     "item": "Alien Barrel",
@@ -1455,6 +1671,106 @@
     "category": "barrels",
     "type": "Barrel",
     "buy_price": "$1,190"
+  },
+  {
+    "name": "Alien Front Sight (Banshee)",
+    "id": "banshee-iron-sight-alien-front-sight",
+    "item": "Alien Front Sight",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$255"
+  },
+  {
+    "name": "Alien G10 Grip (Banshee)",
+    "id": "banshee-pistol-grips-alien-g10-grip",
+    "item": "Alien G10 Grip",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$595"
+  },
+  {
+    "name": "Alien Ironsight Toprail (Banshee)",
+    "id": "banshee-mounts-alien-ironsight-toprail",
+    "item": "Alien Ironsight Toprail",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$1,132"
+  },
+  {
+    "name": "Alien Optic Toprail (Banshee)",
+    "id": "banshee-mounts-alien-optic-toprail",
+    "item": "Alien Optic Toprail",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$1,157"
+  },
+  {
+    "name": "Alien Rear Sight (Banshee)",
+    "id": "banshee-iron-sight-alien-rear-sight",
+    "item": "Alien Rear Sight",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$255"
+  },
+  {
+    "name": "Alien Retro Mount (Banshee)",
+    "id": "banshee-mounts-alien-retro-mount",
+    "item": "Alien Retro Mount",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$999"
+  },
+  {
+    "name": "Alien Retro Slide (Banshee)",
+    "id": "banshee-slides-alien-retro-slide",
+    "item": "Alien Retro Slide",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$2,380"
+  },
+  {
+    "name": "Alien Retro Toprail (Banshee)",
+    "id": "banshee-mounts-alien-retro-toprail",
+    "item": "Alien Retro Toprail",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$1,111"
+  },
+  {
+    "name": "Alien Slide (Banshee)",
+    "id": "banshee-slides-alien-slide",
+    "item": "Alien Slide",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$2,040"
+  },
+  {
+    "name": "Alien Suppressor (Banshee)",
+    "id": "banshee-suppressors-alien-suppressor",
+    "item": "Alien Suppressor",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$3,400"
   },
   {
     "name": "Alien Threaded Barrel (Banshee)",
@@ -1523,6 +1839,16 @@
     "type": "Drink"
   },
   {
+    "name": "AR Carry Handle - Picatinny Rail (Gunny)",
+    "id": "gunny-mounts-ar-carry-handle-picatinny-rail",
+    "item": "AR Carry Handle - Picatinny Rail",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$45"
+  },
+  {
     "name": "AR-15 Ambidextrous Charging Handle (Gunny)",
     "id": "gunny-charging-handle-ar-15-ambidextrous-charging-handle",
     "item": "AR-15 Ambidextrous Charging Handle",
@@ -1537,9 +1863,10 @@
     "id": "gunny-stocks-ar-15-archangel-low-profile-buttstock",
     "item": "AR-15 Archangel Low-Profile Buttstock",
     "vendor": "Gunny",
-    "rank": 3,
+    "rank": 4,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$816"
   },
   {
     "name": "AR-15 Barrel - 10.5\" (Gunny)",
@@ -1586,9 +1913,10 @@
     "id": "gunny-rear-iron-sights-ar-15-carrying-handle",
     "item": "AR-15 Carrying Handle",
     "vendor": "Gunny",
-    "rank": 2,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight"
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$204"
   },
   {
     "name": "AR-15 CQA1 Barrel - 14.5\" (Gunny)",
@@ -1628,7 +1956,7 @@
     "rank": 2,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$89"
+    "buy_price": "$255"
   },
   {
     "name": "AR-15 MOE M-LOK Carbine Handguard (Gunny)",
@@ -1651,16 +1979,6 @@
     "buy_price": "$234.6"
   },
   {
-    "name": "AR15 MOE Stock (Gunny)",
-    "id": "gunny-stocks-ar15-moe-stock",
-    "item": "AR15 MOE Stock",
-    "vendor": "Gunny",
-    "rank": 4,
-    "category": "stocks",
-    "type": "Stock",
-    "buy_price": "$167"
-  },
-  {
     "name": "Archangel AK-Series Pistol Grip (Artisan)",
     "id": "artisan-pistol-grips-archangel-ak-series-pistol-grip",
     "item": "Archangel AK-Series Pistol Grip",
@@ -1668,7 +1986,7 @@
     "rank": 3,
     "category": "pistol_grips",
     "type": "Pistol Grip",
-    "buy_price": "$70"
+    "buy_price": "$306"
   },
   {
     "name": "ARF Trauma Bandage 4 (Lab Rat)",
@@ -1679,6 +1997,16 @@
     "category": "medical",
     "type": "Bandage",
     "buy_price": "$31"
+  },
+  {
+    "name": "Armacon SVD Stock Adapter (Turncoat)",
+    "id": "turncoat-stock-adapters-armacon-svd-stock-adapter",
+    "item": "Armacon SVD Stock Adapter",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$345"
   },
   {
     "name": "Assault Backpack (Turncoat)",
@@ -1707,7 +2035,8 @@
     "vendor": "Gunny",
     "rank": 4,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$202"
   },
   {
     "name": "AUG M-LOK Handguard (Vulture)",
@@ -1720,6 +2049,26 @@
     "buy_price": "$650"
   },
   {
+    "name": "AUG Modular Scope Mount (Vulture)",
+    "id": "vulture-mounts-aug-modular-scope-mount",
+    "item": "AUG Modular Scope Mount",
+    "vendor": "Vulture",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$410"
+  },
+  {
+    "name": "AUG Starblast Hybrid Compensator (Vulture)",
+    "id": "vulture-muzzle-devices-aug-starblast-hybrid-compensator",
+    "item": "AUG Starblast Hybrid Compensator",
+    "vendor": "Vulture",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$350"
+  },
+  {
     "name": "AUG Vertical Foregrip (Vulture)",
     "id": "vulture-foregrips-aug-vertical-foregrip",
     "item": "AUG Vertical Foregrip",
@@ -1728,6 +2077,16 @@
     "category": "foregrips",
     "type": "Foregrip",
     "buy_price": "$140"
+  },
+  {
+    "name": "AUS O-ring - 34mm (Gunny)",
+    "id": "gunny-mounts-aus-o-ring-34mm",
+    "item": "AUS O-ring - 34mm",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$581"
   },
   {
     "name": "B&T HK MP5 TL-99A1 3 Rail Handguard (Gunny)",
@@ -1740,13 +2099,34 @@
     "buy_price": "$646"
   },
   {
+    "name": "B&T MP5 Flash Hider (Gunny)",
+    "id": "gunny-muzzle-devices-b-t-mp5-flash-hider",
+    "item": "B&T MP5 Flash Hider",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$238"
+  },
+  {
+    "name": "B-13 Rail (Turncoat)",
+    "id": "turncoat-mounts-b-13-rail",
+    "item": "B-13 Rail",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$209"
+  },
+  {
     "name": "Back-Up 3 Front Iron Sight (Gunny)",
     "id": "gunny-front-iron-sights-back-up-3-front-iron-sight",
     "item": "Back-Up 3 Front Iron Sight",
     "vendor": "Gunny",
     "rank": 2,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$119"
   },
   {
     "name": "Back-Up 3 Rear Iron Sight (Gunny)",
@@ -1754,8 +2134,9 @@
     "item": "Back-Up 3 Rear Iron Sight",
     "vendor": "Gunny",
     "rank": 2,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$119"
   },
   {
     "name": "Balaclava (Black) (Handshake)",
@@ -1785,7 +2166,7 @@
     "rank": 3,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$1,544"
+    "buy_price": "$1,700"
   },
   {
     "name": "Baseball Cap (Black) (Handshake)",
@@ -1817,6 +2198,16 @@
     "buy_price": "$349"
   },
   {
+    "name": "Bayonet Lug Accessory Mount (BLAM2) (Gunny)",
+    "id": "gunny-mounts-bayonet-lug-accessory-mount-blam2",
+    "item": "Bayonet Lug Accessory Mount (BLAM2)",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$102"
+  },
+  {
     "name": "BCM M-LOK Vertical Grip (Turncoat)",
     "id": "turncoat-foregrips-bcm-m-lok-vertical-grip",
     "item": "BCM M-LOK Vertical Grip",
@@ -1837,6 +2228,16 @@
     "buy_price": "$650"
   },
   {
+    "name": "Benelli M4 Buffer Tube Adapter (Gunny)",
+    "id": "gunny-stock-adapters-benelli-m4-buffer-tube-adapter",
+    "item": "Benelli M4 Buffer Tube Adapter",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$330"
+  },
+  {
     "name": "Benelli M4 Charging Handle (Gunny)",
     "id": "gunny-charging-handle-benelli-m4-charging-handle",
     "item": "Benelli M4 Charging Handle",
@@ -1855,6 +2256,16 @@
     "category": "auxiliary",
     "type": "Auxiliary",
     "buy_price": "$120"
+  },
+  {
+    "name": "Benelli M4 Front Sight (Gunny)",
+    "id": "gunny-iron-sight-benelli-m4-front-sight",
+    "item": "Benelli M4 Front Sight",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$40"
   },
   {
     "name": "Benelli M4 Handguard (Gunny)",
@@ -1885,6 +2296,16 @@
     "category": "handguards",
     "type": "Handguard",
     "buy_price": "$845"
+  },
+  {
+    "name": "Benelli M4 Rear Sight (Gunny)",
+    "id": "gunny-iron-sight-benelli-m4-rear-sight",
+    "item": "Benelli M4 Rear Sight",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$190"
   },
   {
     "name": "Berg Bar Cookie Chocolate (Lab Rat)",
@@ -1934,7 +2355,7 @@
     "rank": 1,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$94"
+    "buy_price": "$124"
   },
   {
     "name": "Boonie Hat (Olive) (Handshake)",
@@ -1967,16 +2388,6 @@
     "buy_price": "$9"
   },
   {
-    "name": "Buran's AK 5.45×39mm 30-Round Magazine (Turncoat)",
-    "id": "turncoat-magazines-buran-s-ak-5-45-39mm-30-round-magazine",
-    "item": "Buran's AK 5.45×39mm 30-Round Magazine",
-    "vendor": "Turncoat",
-    "rank": null,
-    "category": "magazines",
-    "type": "Magazine",
-    "buy_price": "$280"
-  },
-  {
     "name": "C2 BAG Combat Compact Backpack (Handshake)",
     "id": "handshake-backpacks-c2-bag-combat-compact-backpack",
     "item": "C2 BAG Combat Compact Backpack",
@@ -1987,14 +2398,14 @@
     "buy_price": "$432"
   },
   {
-    "name": "Camera Wiretap (Handshake)",
-    "id": "handshake-tools-camera-wiretap",
-    "item": "Camera Wiretap",
-    "vendor": "Handshake",
-    "rank": 1,
-    "category": "tools",
-    "type": "Tool",
-    "buy_price": "$150"
+    "name": "CC3P Grip and Rail System (Artisan)",
+    "id": "artisan-pistol-grips-cc3p-grip-and-rail-system",
+    "item": "CC3P Grip and Rail System",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$255"
   },
   {
     "name": "CGPC3 TQS (Handshake)",
@@ -2077,6 +2488,16 @@
     "buy_price": "$187"
   },
   {
+    "name": "Colt 1911 .45ACP 7-Round Magazine (Artisan)",
+    "id": "artisan-magazines-colt-1911-45acp-7-round-magazine",
+    "item": "Colt 1911 .45ACP 7-Round Magazine",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$42"
+  },
+  {
     "name": "Colt 1911 Barrel - 5\" (Artisan)",
     "id": "artisan-barrels-colt-1911-barrel-5",
     "item": "Colt 1911 Barrel - 5\"",
@@ -2107,6 +2528,16 @@
     "buy_price": "$340"
   },
   {
+    "name": "Colt 1911 Commander Front Sight (Artisan)",
+    "id": "artisan-iron-sight-colt-1911-commander-front-sight",
+    "item": "Colt 1911 Commander Front Sight",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$119"
+  },
+  {
     "name": "Colt 1911 Commander Hammer (Artisan)",
     "id": "artisan-auxiliary-colt-1911-commander-hammer",
     "item": "Colt 1911 Commander Hammer",
@@ -2115,6 +2546,16 @@
     "category": "auxiliary",
     "type": "Auxiliary",
     "buy_price": "$90"
+  },
+  {
+    "name": "Colt 1911 Commander Rear Sight (Artisan)",
+    "id": "artisan-iron-sight-colt-1911-commander-rear-sight",
+    "item": "Colt 1911 Commander Rear Sight",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$119"
   },
   {
     "name": "Colt 1911 Commander Stainless Barrel 4.25\" (Artisan)",
@@ -2137,6 +2578,16 @@
     "buy_price": "$408"
   },
   {
+    "name": "Colt 1911 Front Sight LPA (Artisan)",
+    "id": "artisan-iron-sight-colt-1911-front-sight-lpa",
+    "item": "Colt 1911 Front Sight LPA",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$102"
+  },
+  {
     "name": "Colt 1911 Hammer (Artisan)",
     "id": "artisan-auxiliary-colt-1911-hammer",
     "item": "Colt 1911 Hammer",
@@ -2147,6 +2598,46 @@
     "buy_price": "$68"
   },
   {
+    "name": "Colt 1911 Long Slide (Artisan)",
+    "id": "artisan-slides-colt-1911-long-slide",
+    "item": "Colt 1911 Long Slide",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$595"
+  },
+  {
+    "name": "Colt 1911 Rear Sight LPA (Artisan)",
+    "id": "artisan-iron-sight-colt-1911-rear-sight-lpa",
+    "item": "Colt 1911 Rear Sight LPA",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$102"
+  },
+  {
+    "name": "Colt 1911 Slide (Artisan)",
+    "id": "artisan-slides-colt-1911-slide",
+    "item": "Colt 1911 Slide",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$425"
+  },
+  {
+    "name": "Colt 1911 Standard Grip (Artisan)",
+    "id": "artisan-pistol-grips-colt-1911-standard-grip",
+    "item": "Colt 1911 Standard Grip",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$85"
+  },
+  {
     "name": "Colt 1911 Threaded Barrel (Artisan)",
     "id": "artisan-barrels-colt-1911-threaded-barrel",
     "item": "Colt 1911 Threaded Barrel",
@@ -2155,6 +2646,26 @@
     "category": "barrels",
     "type": "Barrel",
     "buy_price": "$391"
+  },
+  {
+    "name": "Colt 1911 Tritium Front Sight (Artisan)",
+    "id": "artisan-iron-sight-colt-1911-tritium-front-sight",
+    "item": "Colt 1911 Tritium Front Sight",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
+  },
+  {
+    "name": "Colt 1911 Tritium Rear Sight (Artisan)",
+    "id": "artisan-iron-sight-colt-1911-tritium-rear-sight",
+    "item": "Colt 1911 Tritium Rear Sight",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
   },
   {
     "name": "Combat Ration Pack (Lab Rat)",
@@ -2262,8 +2773,9 @@
     "item": "CQ A1 Buffer Tube",
     "vendor": "Gunny",
     "rank": 1,
-    "category": "buffer_tubes",
-    "type": "Buffer Tube"
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$153"
   },
   {
     "name": "CQ A1 Buttstock (Gunny)",
@@ -2272,7 +2784,8 @@
     "vendor": "Gunny",
     "rank": 1,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$170"
   },
   {
     "name": "CQ A1 Carbine Handguard (Gunny)",
@@ -2299,10 +2812,10 @@
     "id": "gunny-upper-receivers-cq-a1-upper-receiver",
     "item": "CQ A1 Upper Receiver",
     "vendor": "Gunny",
-    "rank": 2,
-    "category": "upper_receivers",
-    "type": "Upper Receiver",
-    "buy_price": "$126"
+    "rank": 1,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$425"
   },
   {
     "name": "CQ A2 Flash Hider (Gunny)",
@@ -2311,7 +2824,8 @@
     "vendor": "Gunny",
     "rank": 1,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "type": "Muzzle Device",
+    "buy_price": "$170"
   },
   {
     "name": "CQA1 Standard Gas Block (Gunny)",
@@ -2440,7 +2954,8 @@
     "vendor": "Gunny",
     "rank": 3,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$153"
   },
   {
     "name": "DD Enhanced AR Pistol Grip (Black) (Gunny)",
@@ -2453,24 +2968,14 @@
     "buy_price": "$323"
   },
   {
-    "name": "DD Enhanced AR Pistol Grip (Gunny)",
-    "id": "gunny-pistol-grips-dd-enhanced-ar-pistol-grip",
-    "item": "DD Enhanced AR Pistol Grip",
+    "name": "DD Extended Flash Suppressor (Gunny)",
+    "id": "gunny-muzzle-devices-dd-extended-flash-suppressor",
+    "item": "DD Extended Flash Suppressor",
     "vendor": "Gunny",
     "rank": 3,
-    "category": "pistol_grips",
-    "type": "Pistol Grip",
-    "buy_price": "$323"
-  },
-  {
-    "name": "DD Enhanced AR Pistol Grip (MILSPEC) (Gunny)",
-    "id": "gunny-pistol-grips-dd-enhanced-ar-pistol-grip-milspec",
-    "item": "DD Enhanced AR Pistol Grip (MILSPEC)",
-    "vendor": "Gunny",
-    "rank": 3,
-    "category": "pistol_grips",
-    "type": "Pistol Grip",
-    "buy_price": "$323"
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$340"
   },
   {
     "name": "DD MK12 Low Profile Gas Block (Gunny)",
@@ -2523,6 +3028,16 @@
     "buy_price": "$1,360"
   },
   {
+    "name": "DDMK18 Upper Receiver (Gunny)",
+    "id": "gunny-receiver-ddmk18-upper-receiver",
+    "item": "DDMK18 Upper Receiver",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$850"
+  },
+  {
     "name": "Delta Backpack (Turncoat)",
     "id": "turncoat-backpacks-delta-backpack",
     "item": "Delta Backpack",
@@ -2543,13 +3058,14 @@
     "buy_price": "$125"
   },
   {
-    "name": "Dog Leg Rail (Artisan)",
-    "id": "artisan-upper-receivers-dog-leg-rail",
+    "name": "Dog Leg Rail (Turncoat)",
+    "id": "turncoat-receiver-dog-leg-rail",
     "item": "Dog Leg Rail",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 3,
-    "category": "upper_receivers",
-    "type": "Upper Receiver"
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$510"
   },
   {
     "name": "DT-2 NGS Edition night vision device (Multicam) (Banshee)",
@@ -2562,14 +3078,24 @@
     "buy_price": "$23,500"
   },
   {
-    "name": "DTK-2 Muzzle Brake (Artisan)",
-    "id": "artisan-muzzle-devices-dtk-2-muzzle-brake",
+    "name": "DTK-2 Muzzle Brake (Turncoat)",
+    "id": "turncoat-muzzle-devices-dtk-2-muzzle-brake",
     "item": "DTK-2 Muzzle Brake",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 3,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$117"
+    "buy_price": "$510"
+  },
+  {
+    "name": "DTSS Suppressor (Banshee)",
+    "id": "banshee-suppressors-dtss-suppressor",
+    "item": "DTSS Suppressor",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$2,210"
   },
   {
     "name": "EMA X5 Aluminum 5-rail MP5 (Gunny)",
@@ -2600,6 +3126,16 @@
     "category": "food",
     "type": "Food",
     "buy_price": "$21"
+  },
+  {
+    "name": "Eotech G33 Magnifier (Banshee)",
+    "id": "banshee-magnifier-eotech-g33-magnifier",
+    "item": "Eotech G33 Magnifier",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "magnifier",
+    "type": "Magnifier",
+    "buy_price": "$1,360"
   },
   {
     "name": "Equipment Repair Essentials Kit (Handshake)",
@@ -2642,6 +3178,16 @@
     "buy_price": "$15"
   },
   {
+    "name": "Extended Rubber Butt-Pad (Gunny)",
+    "id": "gunny-stocks-extended-rubber-butt-pad",
+    "item": "Extended Rubber Butt-Pad",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$153"
+  },
+  {
     "name": "F-1 (Turncoat)",
     "id": "turncoat-throwables-f-1",
     "item": "F-1",
@@ -2670,6 +3216,36 @@
     "category": "charging_handle",
     "type": "Charging Handle",
     "buy_price": "$190.4"
+  },
+  {
+    "name": "FAB Sa vz. 58 7.62x39mm 30-Round Magazine (Banshee)",
+    "id": "banshee-magazines-fab-sa-vz-58-7-62x39mm-30-round-magazine",
+    "item": "FAB Sa vz. 58 7.62x39mm 30-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$103"
+  },
+  {
+    "name": "FAMAS 5.56x45mm 25-Round Steel Magazine (Artisan)",
+    "id": "artisan-magazines-famas-5-56x45mm-25-round-steel-magazine",
+    "item": "FAMAS 5.56x45mm 25-Round Steel Magazine",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$120"
+  },
+  {
+    "name": "FAMAS Picatinny Grip Rail (Artisan)",
+    "id": "artisan-mounts-famas-picatinny-grip-rail",
+    "item": "FAMAS Picatinny Grip Rail",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$150"
   },
   {
     "name": "FAST MT (Multicam) (Handshake)",
@@ -2757,17 +3333,39 @@
     "item": "Folding Micro Front Iron Sight",
     "vendor": "Gunny",
     "rank": 3,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$255"
   },
   {
     "name": "Folding Micro Rear Iron Sight (Gunny)",
     "id": "gunny-rear-iron-sights-folding-micro-rear-iron-sight",
     "item": "Folding Micro Rear Iron Sight",
     "vendor": "Gunny",
-    "rank": 2,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight"
+    "rank": 3,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$255"
+  },
+  {
+    "name": "G3 7.62x51mm 15-Round Aluminum Magazine (Artisan)",
+    "id": "artisan-magazines-g3-7-62x51mm-15-round-aluminum-magazine",
+    "item": "G3 7.62x51mm 15-Round Aluminum Magazine",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$210"
+  },
+  {
+    "name": "G3 7.62x51mm 20-Round Aluminum Magazine (Artisan)",
+    "id": "artisan-magazines-g3-7-62x51mm-20-round-aluminum-magazine",
+    "item": "G3 7.62x51mm 20-Round Aluminum Magazine",
+    "vendor": "Artisan",
+    "rank": 4,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$190"
   },
   {
     "name": "G3 Cocking Handle (Artisan)",
@@ -2778,6 +3376,16 @@
     "category": "charging_handle",
     "type": "Charging Handle",
     "buy_price": "$50"
+  },
+  {
+    "name": "G3 Extended Low-Profile Optic Mount (Artisan)",
+    "id": "artisan-mounts-g3-extended-low-profile-optic-mount",
+    "item": "G3 Extended Low-Profile Optic Mount",
+    "vendor": "Artisan",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$380"
   },
   {
     "name": "G3 Extended Rifle M-LOK Handguard (Artisan)",
@@ -2800,6 +3408,16 @@
     "buy_price": "$590"
   },
   {
+    "name": "G3 HK-Style Pistol Grip (Artisan)",
+    "id": "artisan-pistol-grips-g3-hk-style-pistol-grip",
+    "item": "G3 HK-Style Pistol Grip",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$280"
+  },
+  {
     "name": "G3 M-LOK Handguard (Artisan)",
     "id": "artisan-handguards-g3-m-lok-handguard",
     "item": "G3 M-LOK Handguard",
@@ -2810,6 +3428,26 @@
     "buy_price": "$880"
   },
   {
+    "name": "G3 Optic Mount (Artisan)",
+    "id": "artisan-mounts-g3-optic-mount",
+    "item": "G3 Optic Mount",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$280"
+  },
+  {
+    "name": "G3 Stock Adapter (Artisan)",
+    "id": "artisan-stocks-g3-stock-adapter",
+    "item": "G3 Stock Adapter",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$150"
+  },
+  {
     "name": "G3 Wooden Handguard (Artisan)",
     "id": "artisan-handguards-g3-wooden-handguard",
     "item": "G3 Wooden Handguard",
@@ -2818,6 +3456,36 @@
     "category": "handguards",
     "type": "Handguard",
     "buy_price": "$290"
+  },
+  {
+    "name": "G3 Wooden Stock (Artisan)",
+    "id": "artisan-stocks-g3-wooden-stock",
+    "item": "G3 Wooden Stock",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$580"
+  },
+  {
+    "name": "G36 5.56x45mm 20-Round Magazine (Vulture)",
+    "id": "vulture-magazines-g36-5-56x45mm-20-round-magazine",
+    "item": "G36 5.56x45mm 20-Round Magazine",
+    "vendor": "Vulture",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$160"
+  },
+  {
+    "name": "G36 5.56x45mm 30-Round Magazine (Vulture)",
+    "id": "vulture-magazines-g36-5-56x45mm-30-round-magazine",
+    "item": "G36 5.56x45mm 30-Round Magazine",
+    "vendor": "Vulture",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$190"
   },
   {
     "name": "G36 Barrel - 18.9\" (Vulture)",
@@ -2840,6 +3508,46 @@
     "buy_price": "$476"
   },
   {
+    "name": "G36 Handguard Rails (Vulture)",
+    "id": "vulture-mounts-g36-handguard-rails",
+    "item": "G36 Handguard Rails",
+    "vendor": "Vulture",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$210"
+  },
+  {
+    "name": "G36 IDZ Convex Stock (Vulture)",
+    "id": "vulture-stocks-g36-idz-convex-stock",
+    "item": "G36 IDZ Convex Stock",
+    "vendor": "Vulture",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$550"
+  },
+  {
+    "name": "G36 Picatinny Adapter (Vulture)",
+    "id": "vulture-stock-adapters-g36-picatinny-adapter",
+    "item": "G36 Picatinny Adapter",
+    "vendor": "Vulture",
+    "rank": 2,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$150"
+  },
+  {
+    "name": "G36 Retractable Stock (Vulture)",
+    "id": "vulture-stocks-g36-retractable-stock",
+    "item": "G36 Retractable Stock",
+    "vendor": "Vulture",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$540"
+  },
+  {
     "name": "G36C Handguard (Vulture)",
     "id": "vulture-handguards-g36c-handguard",
     "item": "G36C Handguard",
@@ -2848,6 +3556,16 @@
     "category": "handguards",
     "type": "Handguard",
     "buy_price": "$510"
+  },
+  {
+    "name": "G36C Handguard Rails (Vulture)",
+    "id": "vulture-mounts-g36c-handguard-rails",
+    "item": "G36C Handguard Rails",
+    "vendor": "Vulture",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$180"
   },
   {
     "name": "Gatorz Delta (Handshake)",
@@ -2880,13 +3598,14 @@
     "buy_price": "$255"
   },
   {
-    "name": "Glock 17 9x19mm 17-Round Magazine (Gunny)",
-    "id": "gunny-magazines-glock-17-9x19mm-17-round-magazine",
+    "name": "Glock 17 9x19mm 17-Round Magazine (Banshee)",
+    "id": "banshee-magazines-glock-17-9x19mm-17-round-magazine",
     "item": "Glock 17 9x19mm 17-Round Magazine",
-    "vendor": "Gunny",
+    "vendor": "Banshee",
     "rank": 1,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$74"
   },
   {
     "name": "Glock 17 9x19mm 27-Round Magazine (Banshee)",
@@ -2895,7 +3614,38 @@
     "vendor": "Banshee",
     "rank": 3,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$158"
+  },
+  {
+    "name": "Glock 17 Comp Weight Compensator (Banshee)",
+    "id": "banshee-muzzle-devices-glock-17-comp-weight-compensator",
+    "item": "Glock 17 Comp Weight Compensator",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$289"
+  },
+  {
+    "name": "Glock 17 Front Iron Sight (Banshee)",
+    "id": "banshee-iron-sight-glock-17-front-iron-sight",
+    "item": "Glock 17 Front Iron Sight",
+    "vendor": "Banshee",
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$68"
+  },
+  {
+    "name": "Glock 17 L2 Cover Stripe (Banshee)",
+    "id": "banshee-mounts-glock-17-l2-cover-stripe",
+    "item": "Glock 17 L2 Cover Stripe",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$51"
   },
   {
     "name": "Glock 17 Match Grade Barrel (Banshee)",
@@ -2913,9 +3663,9 @@
     "item": "Glock 17 OEM Front Tritium Sight",
     "vendor": "Banshee",
     "rank": 2,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight",
-    "buy_price": "$48"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
   },
   {
     "name": "Glock 17 OEM Rear Tritium Sight (Banshee)",
@@ -2923,9 +3673,19 @@
     "item": "Glock 17 OEM Rear Tritium Sight",
     "vendor": "Banshee",
     "rank": 2,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight",
-    "buy_price": "$48"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
+  },
+  {
+    "name": "Glock 17 Rear Iron Sight (Banshee)",
+    "id": "banshee-iron-sight-glock-17-rear-iron-sight",
+    "item": "Glock 17 Rear Iron Sight",
+    "vendor": "Banshee",
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$68"
   },
   {
     "name": "Glock 17 Rear Sight Acro Mount (Banshee)",
@@ -2935,7 +3695,17 @@
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$58"
+    "buy_price": "$76"
+  },
+  {
+    "name": "Glock 17 Slide (Banshee)",
+    "id": "banshee-slides-glock-17-slide",
+    "item": "Glock 17 Slide",
+    "vendor": "Banshee",
+    "rank": 1,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$425"
   },
   {
     "name": "Glock 17 Standard Barrel (Banshee)",
@@ -2955,7 +3725,7 @@
     "rank": 2,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$150"
+    "buy_price": "$510"
   },
   {
     "name": "Glock 17 Vortex Viper Adapter (Banshee)",
@@ -2965,7 +3735,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$52"
+    "buy_price": "$68"
   },
   {
     "name": "Glock 17 ZPS.6 Slide (Banshee)",
@@ -2975,7 +3745,7 @@
     "rank": 2,
     "category": "slides",
     "type": "Slide",
-    "buy_price": "$353"
+    "buy_price": "$561"
   },
   {
     "name": "Glock 18C (Banshee)",
@@ -2998,14 +3768,14 @@
     "buy_price": "$820"
   },
   {
-    "name": "Glock Micro Mount (Banshee)",
-    "id": "banshee-mounts-glock-micro-mount",
-    "item": "Glock Micro Mount",
+    "name": "Glock 18C Slide (Banshee)",
+    "id": "banshee-slides-glock-18c-slide",
+    "item": "Glock 18C Slide",
     "vendor": "Banshee",
-    "rank": 2,
-    "category": "mounts",
-    "type": "Mount",
-    "buy_price": "$65"
+    "rank": 4,
+    "category": "slides",
+    "type": "Slide",
+    "buy_price": "$820"
   },
   {
     "name": "Glock17 Holosun 507c Adapter (Banshee)",
@@ -3015,7 +3785,7 @@
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$54"
+    "buy_price": "$71"
   },
   {
     "name": "GPN Short Foregrip (Turncoat)",
@@ -3047,15 +3817,6 @@
     "buy_price": "$70"
   },
   {
-    "name": "Grin's Colt 1911 .45ACP 7-Round Magazine (Vulture)",
-    "id": "vulture-magazines-grin-s-colt-1911-45acp-7-round-magazine",
-    "item": "Grin's Colt 1911 .45ACP 7-Round Magazine",
-    "vendor": "Vulture",
-    "rank": 1,
-    "category": "magazines",
-    "type": "Magazine"
-  },
-  {
     "name": "Gunfighter 14 (Handshake)",
     "id": "handshake-backpacks-gunfighter-14",
     "item": "Gunfighter 14",
@@ -3074,6 +3835,16 @@
     "category": "repair_kits",
     "type": "Repair Kit",
     "buy_price": "$600"
+  },
+  {
+    "name": "H-S Precision Pro-Series 2000 (Gunny)",
+    "id": "gunny-stocks-h-s-precision-pro-series-2000",
+    "item": "H-S Precision Pro-Series 2000",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$544"
   },
   {
     "name": "Half mask (Black) (Handshake)",
@@ -3146,13 +3917,14 @@
     "buy_price": "$76,788"
   },
   {
-    "name": "High Sight Mount (Gunny)",
-    "id": "gunny-mounts-high-sight-mount",
+    "name": "High Sight Mount (Banshee)",
+    "id": "banshee-mounts-high-sight-mount",
     "item": "High Sight Mount",
-    "vendor": "Gunny",
+    "vendor": "Banshee",
     "rank": 2,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$139"
   },
   {
     "name": "HK MP5 Cocking Handle (Gunny)",
@@ -3170,8 +3942,9 @@
     "item": "HK MP5 Front Sight",
     "vendor": "Gunny",
     "rank": 1,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
   },
   {
     "name": "HK MP5 Rear Sight (Gunny)",
@@ -3179,8 +3952,19 @@
     "item": "HK MP5 Rear Sight",
     "vendor": "Gunny",
     "rank": 1,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$110"
+  },
+  {
+    "name": "HK MP5SD 9mm Suppressor (Gunny)",
+    "id": "gunny-suppressors-hk-mp5sd-9mm-suppressor",
+    "item": "HK MP5SD 9mm Suppressor",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$2,040"
   },
   {
     "name": "HK UMP Extended Handguard (Artisan)",
@@ -3203,14 +3987,44 @@
     "buy_price": "$420"
   },
   {
+    "name": "Holosun AEMS (Banshee)",
+    "id": "banshee-collimators-holosun-aems",
+    "item": "Holosun AEMS",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,400"
+  },
+  {
+    "name": "Holosun ARO EVO SPR (Banshee)",
+    "id": "banshee-collimators-holosun-aro-evo-spr",
+    "item": "Holosun ARO EVO SPR",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,400"
+  },
+  {
+    "name": "Holosun HE512T (Banshee)",
+    "id": "banshee-collimators-holosun-he512t",
+    "item": "Holosun HE512T",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,250"
+  },
+  {
     "name": "HS507C X2 Reflex Sight (Banshee)",
     "id": "banshee-collimators-hs507c-x2-reflex-sight",
     "item": "HS507C X2 Reflex Sight",
     "vendor": "Banshee",
     "rank": 3,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$989"
+    "type": "Colimator",
+    "buy_price": "$1,224"
   },
   {
     "name": "HWS EXPS2 Holographic Sight (1-Dot) (Gunny)",
@@ -3219,7 +4033,18 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "collimators",
-    "type": "Collimator"
+    "type": "Colimator",
+    "buy_price": "$1,105"
+  },
+  {
+    "name": "HWS EXPS2 Holographic Sight (Circle 1-Dot) (Gunny)",
+    "id": "gunny-collimators-hws-exps2-holographic-sight-circle-1-dot",
+    "item": "HWS EXPS2 Holographic Sight (Circle 1-Dot)",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,105"
   },
   {
     "name": "HWS EXPS3 Holographic Sight (Circle 1-Dot) (Banshee)",
@@ -3228,8 +4053,28 @@
     "vendor": "Banshee",
     "rank": 3,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$1,043"
+    "type": "Colimator",
+    "buy_price": "$1,360"
+  },
+  {
+    "name": "Hypertap Muzzle Brake 5.56x45 (Gunny)",
+    "id": "gunny-muzzle-devices-hypertap-muzzle-brake-5-56x45",
+    "item": "Hypertap Muzzle Brake 5.56x45",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$595"
+  },
+  {
+    "name": "Hypertap Muzzle Brake 7.62x51 (Gunny)",
+    "id": "gunny-muzzle-devices-hypertap-muzzle-brake-7-62x51",
+    "item": "Hypertap Muzzle Brake 7.62x51",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$255"
   },
   {
     "name": "Ibalin (Lab Rat)",
@@ -3292,6 +4137,26 @@
     "buy_price": "$150"
   },
   {
+    "name": "KAC Buffer Tube (Gunny)",
+    "id": "gunny-stocks-kac-buffer-tube",
+    "item": "KAC Buffer Tube",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$391"
+  },
+  {
+    "name": "KAC QDC Suppressor (Gunny)",
+    "id": "gunny-suppressors-kac-qdc-suppressor",
+    "item": "KAC QDC Suppressor",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$3,740"
+  },
+  {
     "name": "KAC URX 6 11.5\" (Gunny)",
     "id": "gunny-handguards-kac-urx-6-11-5",
     "item": "KAC URX 6 11.5\"",
@@ -3322,13 +4187,14 @@
     "buy_price": "$260"
   },
   {
-    "name": "Kaps Classic 4x36 OC (Banshee)",
-    "id": "banshee-scopes-kaps-classic-4x36-oc",
+    "name": "Kaps Classic 4x36 OC (Gunny)",
+    "id": "gunny-scopes-kaps-classic-4x36-oc",
     "item": "Kaps Classic 4x36 OC",
-    "vendor": "Banshee",
-    "rank": 1,
+    "vendor": "Gunny",
+    "rank": 2,
     "category": "scopes",
-    "type": "Scope"
+    "type": "Scope",
+    "buy_price": "$1,360"
   },
   {
     "name": "Key Case (Artisan)",
@@ -3341,34 +4207,34 @@
     "buy_price": "$6,015"
   },
   {
-    "name": "KeyMod Rail - 5 Slot (Banshee)",
-    "id": "banshee-mounts-keymod-rail-5-slot",
+    "name": "KeyMod Rail - 5 Slot (Turncoat)",
+    "id": "turncoat-mounts-keymod-rail-5-slot",
     "item": "KeyMod Rail - 5 Slot",
-    "vendor": "Banshee",
+    "vendor": "Turncoat",
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$380"
+    "buy_price": "$498"
   },
   {
-    "name": "KeyMod Rail - 7 Slot (Banshee)",
-    "id": "banshee-mounts-keymod-rail-7-slot",
+    "name": "KeyMod Rail - 7 Slot (Turncoat)",
+    "id": "turncoat-mounts-keymod-rail-7-slot",
     "item": "KeyMod Rail - 7 Slot",
-    "vendor": "Banshee",
+    "vendor": "Turncoat",
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$380"
+    "buy_price": "$498"
   },
   {
-    "name": "Kobra EKP-1S-03 Red Dot Sight (Turncoat)",
-    "id": "turncoat-collimators-kobra-ekp-1s-03-red-dot-sight",
-    "item": "Kobra EKP-1S-03 Red Dot Sight",
+    "name": "Kobra EKP-8-18 Red Dot Sight (Turncoat)",
+    "id": "turncoat-collimators-kobra-ekp-8-18-red-dot-sight",
+    "item": "Kobra EKP-8-18 Red Dot Sight",
     "vendor": "Turncoat",
     "rank": 2,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$678"
+    "type": "Colimator",
+    "buy_price": "$680"
   },
   {
     "name": "Kochetov Mount (Artisan)",
@@ -3378,7 +4244,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$37"
+    "buy_price": "$49"
   },
   {
     "name": "Kombat Folder (Artisan)",
@@ -3419,6 +4285,16 @@
     "category": "barrels",
     "type": "Barrel",
     "buy_price": "$1,530"
+  },
+  {
+    "name": "L403A1 Upper Receiver (Gunny)",
+    "id": "gunny-receiver-l403a1-upper-receiver",
+    "item": "L403A1 Upper Receiver",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$1,190"
   },
   {
     "name": "Large Blood Bag (Lab Rat)",
@@ -3471,6 +4347,16 @@
     "buy_price": "$5,230"
   },
   {
+    "name": "LCO Pro F2 (Banshee)",
+    "id": "banshee-collimators-lco-pro-f2",
+    "item": "LCO Pro F2",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,250"
+  },
+  {
     "name": "LCS Sentry (Handshake)",
     "id": "handshake-plate-carriers-lcs-sentry",
     "item": "LCS Sentry",
@@ -3497,17 +4383,18 @@
     "vendor": "Gunny",
     "rank": 3,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$494"
   },
   {
     "name": "LEAP/03 Acro Mount (Banshee)",
     "id": "banshee-mounts-leap-03-acro-mount",
     "item": "LEAP/03 Acro Mount",
     "vendor": "Banshee",
-    "rank": 4,
+    "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$279"
+    "buy_price": "$470"
   },
   {
     "name": "Leather Key Holder (Artisan)",
@@ -3530,6 +4417,16 @@
     "buy_price": "$4,576"
   },
   {
+    "name": "Leupold FXII Scout 2.5x28mm (Gunny)",
+    "id": "gunny-scopes-leupold-fxii-scout-2-5x28mm",
+    "item": "Leupold FXII Scout 2.5x28mm",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "scopes",
+    "type": "Scope",
+    "buy_price": "$680"
+  },
+  {
     "name": "Light Anatomical Belt Type 2 (Olive) (Turncoat)",
     "id": "turncoat-belts-light-anatomical-belt-type-2-olive",
     "item": "Light Anatomical Belt Type 2 (Olive)",
@@ -3544,9 +4441,10 @@
     "id": "banshee-mounts-light-mount-v-block-and-rings",
     "item": "Light Mount V-Block and Rings",
     "vendor": "Banshee",
-    "rank": 1,
+    "rank": 2,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$117"
   },
   {
     "name": "Lightweight Combat Belt (Turncoat)",
@@ -3559,33 +4457,34 @@
     "buy_price": "$150"
   },
   {
-    "name": "Low Profile O-ring - 30mm (Banshee)",
-    "id": "banshee-mounts-low-profile-o-ring-30mm",
+    "name": "Low Profile O-ring - 30mm (Gunny)",
+    "id": "gunny-mounts-low-profile-o-ring-30mm",
     "item": "Low Profile O-ring - 30mm",
-    "vendor": "Banshee",
-    "rank": 1,
-    "category": "mounts",
-    "type": "Mount",
-    "buy_price": "$292"
-  },
-  {
-    "name": "Low Profile O-ring - 34mm (Banshee)",
-    "id": "banshee-mounts-low-profile-o-ring-34mm",
-    "item": "Low Profile O-ring - 34mm",
-    "vendor": "Banshee",
-    "rank": 3,
-    "category": "mounts",
-    "type": "Mount",
-    "buy_price": "$292"
-  },
-  {
-    "name": "Low Sight Mount (Gunny)",
-    "id": "gunny-mounts-low-sight-mount",
-    "item": "Low Sight Mount",
     "vendor": "Gunny",
     "rank": 2,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$489"
+  },
+  {
+    "name": "Low Profile O-ring - 34mm (Gunny)",
+    "id": "gunny-mounts-low-profile-o-ring-34mm",
+    "item": "Low Profile O-ring - 34mm",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$489"
+  },
+  {
+    "name": "Low Sight Mount (Banshee)",
+    "id": "banshee-mounts-low-sight-mount",
+    "item": "Low Sight Mount",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$226"
   },
   {
     "name": "LShZ 1+ (Multicam) (Turncoat)",
@@ -3658,6 +4557,16 @@
     "buy_price": "$153"
   },
   {
+    "name": "M-201C 9x19mm 8-Round Magazine (Artisan)",
+    "id": "artisan-magazines-m-201c-9x19mm-8-round-magazine",
+    "item": "M-201C 9x19mm 8-Round Magazine",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$40"
+  },
+  {
     "name": "M-201c Barrel - 4.6\" (Artisan)",
     "id": "artisan-barrels-m-201c-barrel-4-6",
     "item": "M-201c Barrel - 4.6\"",
@@ -3682,10 +4591,10 @@
     "id": "gunny-mounts-m-lok-rail-3-slot",
     "item": "M-LOK Rail - 3 slot",
     "vendor": "Gunny",
-    "rank": 1,
+    "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$20"
+    "buy_price": "$27"
   },
   {
     "name": "M-LOK Rail - 5 slot (Gunny)",
@@ -3695,7 +4604,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$24"
+    "buy_price": "$32"
   },
   {
     "name": "M-LOK Rail - 7 slot (Gunny)",
@@ -3705,7 +4614,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$28"
+    "buy_price": "$37"
   },
   {
     "name": "M-LOK Rail - 9 slot (Gunny)",
@@ -3715,7 +4624,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$33"
+    "buy_price": "$44"
   },
   {
     "name": "M.F.A.T. Tourniquet (Lab Rat)",
@@ -3747,6 +4656,16 @@
     "buy_price": "$1,190"
   },
   {
+    "name": "M14/M1A Cluster Rail (Banshee)",
+    "id": "banshee-mounts-m14-m1a-cluster-rail",
+    "item": "M14/M1A Cluster Rail",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$637"
+  },
+  {
     "name": "M16A1 (Gunny)",
     "id": "gunny-weapons-m16-a1",
     "item": "M16A1",
@@ -3767,6 +4686,16 @@
     "buy_price": "$680"
   },
   {
+    "name": "M16A1 Buffer Tube (Gunny)",
+    "id": "gunny-stocks-m16a1-buffer-tube",
+    "item": "M16A1 Buffer Tube",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$153"
+  },
+  {
     "name": "M16A1 Charging Handle (Gunny)",
     "id": "gunny-charging-handle-m16a1-charging-handle",
     "item": "M16A1 Charging Handle",
@@ -3775,6 +4704,16 @@
     "category": "charging_handle",
     "type": "Charging Handle",
     "buy_price": "$117.3"
+  },
+  {
+    "name": "M16A1 Flash Hider (Gunny)",
+    "id": "gunny-muzzle-devices-m16a1-flash-hider",
+    "item": "M16A1 Flash Hider",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$187"
   },
   {
     "name": "M16A1 Handguard (Gunny)",
@@ -3787,6 +4726,16 @@
     "buy_price": "$306"
   },
   {
+    "name": "M16A1 Pistol Grip (Gunny)",
+    "id": "gunny-pistol-grips-m16a1-pistol-grip",
+    "item": "M16A1 Pistol Grip",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$136"
+  },
+  {
     "name": "M16A1 Standard Gas Block (Gunny)",
     "id": "gunny-gas-blocks-m16a1-standard-gas-block",
     "item": "M16A1 Standard Gas Block",
@@ -3797,14 +4746,14 @@
     "buy_price": "$125.8"
   },
   {
-    "name": "M16A1 Upper Receiver (Gunny)",
-    "id": "gunny-upper-receivers-m16a1-upper-receiver",
-    "item": "M16A1 Upper Receiver",
+    "name": "M16A1 Stock (Gunny)",
+    "id": "gunny-stocks-m16a1-stock",
+    "item": "M16A1 Stock",
     "vendor": "Gunny",
     "rank": 1,
-    "category": "upper_receivers",
-    "type": "Upper Receiver",
-    "buy_price": "$214"
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$187"
   },
   {
     "name": "M18 Smoke Grenade (Green) (Gunny)",
@@ -3847,6 +4796,16 @@
     "buy_price": "$731"
   },
   {
+    "name": "M1A 4th Generation Steel Scope Mount (Banshee)",
+    "id": "banshee-mounts-m1a-4th-generation-steel-scope-mount",
+    "item": "M1A 4th Generation Steel Scope Mount",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$620"
+  },
+  {
     "name": "M1A Barrel - 16\" (Banshee)",
     "id": "banshee-barrels-m1a-barrel-16",
     "item": "M1A Barrel - 16\"",
@@ -3877,6 +4836,136 @@
     "buy_price": "$510"
   },
   {
+    "name": "M1A EBR Aluminium Scope Mount (Banshee)",
+    "id": "banshee-mounts-m1a-ebr-aluminium-scope-mount",
+    "item": "M1A EBR Aluminium Scope Mount",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$642"
+  },
+  {
+    "name": "M1A Flash Hider (Banshee)",
+    "id": "banshee-muzzle-devices-m1a-flash-hider",
+    "item": "M1A Flash Hider",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$306"
+  },
+  {
+    "name": "M1A Scout Handguard (Banshee)",
+    "id": "banshee-handguards-m1a-scout-handguard",
+    "item": "M1A Scout Handguard",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "handguards",
+    "type": "Handguard",
+    "buy_price": "$510"
+  },
+  {
+    "name": "M1A Scout Scope Mount (Banshee)",
+    "id": "banshee-mounts-m1a-scout-scope-mount",
+    "item": "M1A Scout Scope Mount",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$535"
+  },
+  {
+    "name": "M1A SOCOM 16\" Muzzle Brake (Banshee)",
+    "id": "banshee-muzzle-devices-m1a-socom-16-muzzle-brake",
+    "item": "M1A SOCOM 16\" Muzzle Brake",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$391"
+  },
+  {
+    "name": "M1A SOCOM CQB Stock (Banshee)",
+    "id": "banshee-stocks-m1a-socom-cqb-stock",
+    "item": "M1A SOCOM CQB Stock",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$1,190"
+  },
+  {
+    "name": "M1A Springfield 10-Round Magazine (Banshee)",
+    "id": "banshee-magazines-m1a-springfield-10-round-magazine",
+    "item": "M1A Springfield 10-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$136"
+  },
+  {
+    "name": "M1A Springfield 20-Round Magazine (Banshee)",
+    "id": "banshee-magazines-m1a-springfield-20-round-magazine",
+    "item": "M1A Springfield 20-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$232"
+  },
+  {
+    "name": "M1A Springfield 30-Round Magazine (Banshee)",
+    "id": "banshee-magazines-m1a-springfield-30-round-magazine",
+    "item": "M1A Springfield 30-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$289"
+  },
+  {
+    "name": "M1A Springfield Front Sight (Banshee)",
+    "id": "banshee-iron-sight-m1a-springfield-front-sight",
+    "item": "M1A Springfield Front Sight",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$153"
+  },
+  {
+    "name": "M1A Springfield Rear Sight (Banshee)",
+    "id": "banshee-iron-sight-m1a-springfield-rear-sight",
+    "item": "M1A Springfield Rear Sight",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$153"
+  },
+  {
+    "name": "M1A Stock Walnut Sained Hardwood (Banshee)",
+    "id": "banshee-stocks-m1a-stock-walnut-sained-hardwood",
+    "item": "M1A Stock Walnut Sained Hardwood",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$646"
+  },
+  {
+    "name": "M1A Thread Adapter 5/8x-24 (Banshee)",
+    "id": "banshee-muzzle-devices-m1a-thread-adapter-5-8x-24",
+    "item": "M1A Thread Adapter 5/8x-24",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$306"
+  },
+  {
     "name": "M1A Upper Handguard Walnut (Banshee)",
     "id": "banshee-handguards-m1a-upper-handguard-walnut",
     "item": "M1A Upper Handguard Walnut",
@@ -3895,15 +4984,6 @@
     "category": "throwables",
     "type": "Explosive Grenade",
     "buy_price": "$55"
-  },
-  {
-    "name": "M4 Buffer Tube (Gunny)",
-    "id": "gunny-buffer-tubes-m4-buffer-tube",
-    "item": "M4 Buffer Tube",
-    "vendor": "Gunny",
-    "rank": 3,
-    "category": "buffer_tubes",
-    "type": "Buffer Tube"
   },
   {
     "name": "M4 Carbine Handguard (Gunny)",
@@ -3926,6 +5006,26 @@
     "buy_price": "$680"
   },
   {
+    "name": "M4 Standard Buttstock (Gunny)",
+    "id": "gunny-stocks-m4-standard-buttstock",
+    "item": "M4 Standard Buttstock",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$357"
+  },
+  {
+    "name": "M4 Upper Receiver (Gunny)",
+    "id": "gunny-receiver-m4-upper-receiver",
+    "item": "M4 Upper Receiver",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$680"
+  },
+  {
     "name": "M4A1 Standard Gas Block (Gunny)",
     "id": "gunny-gas-blocks-m4a1-standard-gas-block",
     "item": "M4A1 Standard Gas Block",
@@ -3940,9 +5040,20 @@
     "id": "gunny-muzzle-devices-m4qd-flash-hider",
     "item": "M4QD Flash Hider",
     "vendor": "Gunny",
-    "rank": 2,
+    "rank": 3,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "type": "Muzzle Device",
+    "buy_price": "$391"
+  },
+  {
+    "name": "M590/M870 Tactical Muzzle Brake (Gunny)",
+    "id": "gunny-muzzle-devices-m590-m870-tactical-muzzle-brake",
+    "item": "M590/M870 Tactical Muzzle Brake",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$935"
   },
   {
     "name": "M67 (Gunny)",
@@ -3965,23 +5076,54 @@
     "buy_price": "$765"
   },
   {
-    "name": "M700 7.62x51mm 10-Round Magazine (Banshee)",
-    "id": "banshee-magazines-m700-7-62x51mm-10-round-magazine",
+    "name": "M700 7.62x51mm 10-Round Magazine (Gunny)",
+    "id": "gunny-magazines-m700-7-62x51mm-10-round-magazine",
     "item": "M700 7.62x51mm 10-Round Magazine",
-    "vendor": "Banshee",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$147"
+  },
+  {
+    "name": "M700 7.62x51mm 10-Round PMAG AC Magazine (Gunny)",
+    "id": "gunny-magazines-m700-7-62x51mm-10-round-pmag-ac-magazine",
+    "item": "M700 7.62x51mm 10-Round PMAG AC Magazine",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$125"
+  },
+  {
+    "name": "M700 7.62x51mm 5-Round Magazine (Gunny)",
+    "id": "gunny-magazines-m700-7-62x51mm-5-round-magazine",
+    "item": "M700 7.62x51mm 5-Round Magazine",
+    "vendor": "Gunny",
     "rank": 2,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$110"
+    "buy_price": "$115"
   },
   {
-    "name": "M700 7.62x51mm 5-Round Magazine (Banshee)",
-    "id": "banshee-magazines-m700-7-62x51mm-5-round-magazine",
-    "item": "M700 7.62x51mm 5-Round Magazine",
-    "vendor": "Banshee",
-    "rank": 1,
+    "name": "M700 7.62x51mm 5-Round PMAG AC Magazine (Gunny)",
+    "id": "gunny-magazines-m700-7-62x51mm-5-round-pmag-ac-magazine",
+    "item": "M700 7.62x51mm 5-Round PMAG AC Magazine",
+    "vendor": "Gunny",
+    "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$74"
+  },
+  {
+    "name": "M700 A-5 Rifle Stock (Gunny)",
+    "id": "gunny-stocks-m700-a-5-rifle-stock",
+    "item": "M700 A-5 Rifle Stock",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$816"
   },
   {
     "name": "M700 Barrel - 22\" (Gunny)",
@@ -4004,48 +5146,9 @@
     "buy_price": "$1,530"
   },
   {
-    "name": "M700 Hunter Stock (Banshee)",
-    "id": "banshee-stocks-m700-hunter-stock",
-    "item": "M700 Hunter Stock",
-    "vendor": "Banshee",
-    "rank": 3,
-    "category": "stocks",
-    "type": "Stock"
-  },
-  {
-    "name": "M700 MOD*X Handguard (Banshee)",
-    "id": "banshee-handguards-m700-mod-x-handguard",
-    "item": "M700 MOD*X Handguard",
-    "vendor": "Banshee",
-    "rank": 4,
-    "category": "handguards",
-    "type": "Handguard",
-    "buy_price": "$271"
-  },
-  {
-    "name": "M700 MOD*X Rail (Banshee)",
-    "id": "banshee-mounts-m700-mod-x-rail",
-    "item": "M700 MOD*X Rail",
-    "vendor": "Banshee",
-    "rank": 4,
-    "category": "mounts",
-    "type": "Mount",
-    "buy_price": "$72"
-  },
-  {
-    "name": "M700 MOD*X Stock (Banshee)",
-    "id": "banshee-stocks-m700-mod-x-stock",
-    "item": "M700 MOD*X Stock",
-    "vendor": "Banshee",
-    "rank": 4,
-    "category": "stocks",
-    "type": "Stock",
-    "buy_price": "$852"
-  },
-  {
-    "name": "M700 MODX Handguard (Gunny)",
+    "name": "M700 MOD*X Handguard (Gunny)",
     "id": "gunny-handguards-m700-modx-handguard",
-    "item": "M700 MODX Handguard",
+    "item": "M700 MOD*X Handguard",
     "vendor": "Gunny",
     "rank": 4,
     "category": "handguards",
@@ -4053,13 +5156,44 @@
     "buy_price": "$850"
   },
   {
-    "name": "M700 Stock (Banshee)",
-    "id": "banshee-stocks-m700-stock",
-    "item": "M700 Stock",
-    "vendor": "Banshee",
-    "rank": 1,
+    "name": "M700 MOD*X Rail (Gunny)",
+    "id": "gunny-mounts-m700-mod-x-rail",
+    "item": "M700 MOD*X Rail",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$102"
+  },
+  {
+    "name": "M700 MOD*X Stock (Gunny)",
+    "id": "gunny-stocks-m700-mod-x-stock",
+    "item": "M700 MOD*X Stock",
+    "vendor": "Gunny",
+    "rank": 4,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$1,105"
+  },
+  {
+    "name": "M700 Picatinny Rail (Gunny)",
+    "id": "gunny-mounts-m700-picatinny-rail",
+    "item": "M700 Picatinny Rail",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$85"
+  },
+  {
+    "name": "M700 Stock (Gunny)",
+    "id": "gunny-stocks-m700-stock",
+    "item": "M700 Stock",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$442"
   },
   {
     "name": "M700 Suppressed Barrel - 20\" (Gunny)",
@@ -4070,6 +5204,16 @@
     "category": "barrels",
     "type": "Barrel",
     "buy_price": "$2,210"
+  },
+  {
+    "name": "M700 Thread Cap (Gunny)",
+    "id": "gunny-muzzle-devices-m700-thread-cap",
+    "item": "M700 Thread Cap",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$51"
   },
   {
     "name": "M700 Threaded Barrel - 18\" (Gunny)",
@@ -4111,13 +5255,24 @@
     "buy_price": "$45"
   },
   {
+    "name": "M870 12ga 10-Round Magazine (Gunny)",
+    "id": "gunny-magazines-m870-12ga-10-round-magazine",
+    "item": "M870 12ga 10-Round Magazine",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$187"
+  },
+  {
     "name": "M870 12ga 4-Round Cap (Gunny)",
     "id": "gunny-magazines-m870-12ga-4-round-cap",
     "item": "M870 12ga 4-Round Cap",
     "vendor": "Gunny",
     "rank": 1,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$74"
   },
   {
     "name": "M870 12ga 6-Round Magazine (Gunny)",
@@ -4126,7 +5281,8 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$112"
   },
   {
     "name": "M870 Barrel - 18.5\" (Gunny)",
@@ -4164,8 +5320,9 @@
     "item": "M870 Bead",
     "vendor": "Gunny",
     "rank": 1,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$51"
   },
   {
     "name": "M870 Express Stock (Gunny)",
@@ -4174,7 +5331,8 @@
     "vendor": "Gunny",
     "rank": 1,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$136"
   },
   {
     "name": "M870 Forend (OD Green) (Gunny)",
@@ -4203,7 +5361,7 @@
     "rank": 4,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$497"
+    "buy_price": "$651"
   },
   {
     "name": "M870 Picatinny Rail (Gunny)",
@@ -4212,7 +5370,18 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$324"
+  },
+  {
+    "name": "M870 Salvo 12 Choke Adapter (Gunny)",
+    "id": "gunny-muzzle-devices-m870-salvo-12-choke-adapter",
+    "item": "M870 Salvo 12 Choke Adapter",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$561"
   },
   {
     "name": "M870 Stock (OD Green) (Gunny)",
@@ -4221,7 +5390,18 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$204"
+  },
+  {
+    "name": "M870 Stock Adapter (Gunny)",
+    "id": "gunny-stock-adapters-m870-stock-adapter",
+    "item": "M870 Stock Adapter",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$150"
   },
   {
     "name": "M870 VOA Handguard (Gunny)",
@@ -4278,7 +5458,28 @@
     "vendor": "Gunny",
     "rank": 1,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$57"
+  },
+  {
+    "name": "M9A1 9x19mm 30-Round Magazine (Gunny)",
+    "id": "gunny-magazines-m9a1-9x19mm-30-round-magazine",
+    "item": "M9A1 9x19mm 30-Round Magazine",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$132"
+  },
+  {
+    "name": "M9A1 Grip (Gunny)",
+    "id": "gunny-pistol-grips-m9a1-grip",
+    "item": "M9A1 Grip",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$93"
   },
   {
     "name": "M9A1 Hammer (Gunny)",
@@ -4298,7 +5499,7 @@
     "rank": 2,
     "category": "pistol_grips",
     "type": "Pistol Grip",
-    "buy_price": "$31"
+    "buy_price": "$136"
   },
   {
     "name": "M9A1 Slide (Gunny)",
@@ -4307,7 +5508,8 @@
     "vendor": "Gunny",
     "rank": 1,
     "category": "slides",
-    "type": "Slide"
+    "type": "Slide",
+    "buy_price": "$340"
   },
   {
     "name": "M9A1 Standard Barrel (Gunny)",
@@ -4334,10 +5536,10 @@
     "id": "gunny-pistol-grips-m9a1-wooden-grip",
     "item": "M9A1 Wooden Grip",
     "vendor": "Gunny",
-    "rank": 1,
+    "rank": 2,
     "category": "pistol_grips",
     "type": "Pistol Grip",
-    "buy_price": "$50"
+    "buy_price": "$110"
   },
   {
     "name": "Magazine Case (Gunny)",
@@ -4348,6 +5550,26 @@
     "category": "containers",
     "type": "Container",
     "buy_price": "$69,054"
+  },
+  {
+    "name": "Magnifier FlipMount Low (Banshee)",
+    "id": "banshee-mounts-magnifier-flipmount-low",
+    "item": "Magnifier FlipMount Low",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$552"
+  },
+  {
+    "name": "MAWL-C1 (Banshee)",
+    "id": "banshee-tactical-devices-mawl-c1",
+    "item": "MAWL-C1",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$2,500"
   },
   {
     "name": "Mayflower UW Chest Rig Gen IV (Handshake)",
@@ -4370,6 +5592,36 @@
     "buy_price": "$180"
   },
   {
+    "name": "MCX 3 Prong Flash Hider (Banshee)",
+    "id": "banshee-muzzle-devices-mcx-3-prong-flash-hider",
+    "item": "MCX 3 Prong Flash Hider",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$153"
+  },
+  {
+    "name": "MCX Buffer Tube Adapter (Banshee)",
+    "id": "banshee-stock-adapters-mcx-buffer-tube-adapter",
+    "item": "MCX Buffer Tube Adapter",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$253"
+  },
+  {
+    "name": "MCX/MPX Folding Visor Stock (Banshee)",
+    "id": "banshee-stocks-mcx-mpx-folding-visor-stock",
+    "item": "MCX/MPX Folding Visor Stock",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$935"
+  },
+  {
     "name": "MCX/MPX Minimalist Folding Stock (Banshee)",
     "id": "banshee-stocks-mcx-mpx-minimalist-folding-stock",
     "item": "MCX/MPX Minimalist Folding Stock",
@@ -4377,7 +5629,17 @@
     "rank": 4,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$405"
+    "buy_price": "$884"
+  },
+  {
+    "name": "MCX/MPX Standard Folding Stock (Banshee)",
+    "id": "banshee-stocks-mcx-mpx-standard-folding-stock",
+    "item": "MCX/MPX Standard Folding Stock",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$408"
   },
   {
     "name": "MCX/MPX Telescoping Stock (Banshee)",
@@ -4387,7 +5649,7 @@
     "rank": 3,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$455"
+    "buy_price": "$425"
   },
   {
     "name": "Medical Box (Lab Rat)",
@@ -4440,14 +5702,14 @@
     "buy_price": "$60,278"
   },
   {
-    "name": "MIAD Pistol Grip (Gunny)",
-    "id": "gunny-pistol-grips-miad-pistol-grip",
-    "item": "MIAD Pistol Grip",
+    "name": "MIAD Pistol Grip V2 (FDE) (Gunny)",
+    "id": "gunny-pistol-grips-miad-pistol-grip-v2-fde",
+    "item": "MIAD Pistol Grip V2 (FDE)",
     "vendor": "Gunny",
-    "rank": 2,
+    "rank": 4,
     "category": "pistol_grips",
     "type": "Pistol Grip",
-    "buy_price": "$204"
+    "buy_price": "$391"
   },
   {
     "name": "MICH LC (Handshake)",
@@ -4500,13 +5762,24 @@
     "buy_price": "$1,450"
   },
   {
-    "name": "Micro T-1 Red Dot Sight (Gunny)",
-    "id": "gunny-collimators-micro-t-1-red-dot-sight",
+    "name": "Micro T-1 Red Dot Sight (Banshee)",
+    "id": "banshee-collimators-micro-t-1-red-dot-sight",
     "item": "Micro T-1 Red Dot Sight",
-    "vendor": "Gunny",
+    "vendor": "Banshee",
     "rank": 2,
     "category": "collimators",
-    "type": "Collimator"
+    "type": "Colimator",
+    "buy_price": "$1,020"
+  },
+  {
+    "name": "Micro T-2 Red Dot Sight (Banshee)",
+    "id": "banshee-collimators-micro-t-2-red-dot-sight",
+    "item": "Micro T-2 Red Dot Sight",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,020"
   },
   {
     "name": "Mini First Aid Kit (Lab Rat)",
@@ -4549,6 +5822,16 @@
     "buy_price": "$104,520"
   },
   {
+    "name": "MOD Pistol Grip (Gunny)",
+    "id": "gunny-pistol-grips-mod-pistol-grip",
+    "item": "MOD Pistol Grip",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$391"
+  },
+  {
     "name": "Modular Operator Carrier Gen II (Handshake)",
     "id": "handshake-plate-carriers-modular-operator-carrier-gen-ii",
     "item": "Modular Operator Carrier Gen II",
@@ -4566,22 +5849,12 @@
     "rank": 2,
     "category": "pistol_grips",
     "type": "Pistol Grip",
-    "buy_price": "$41"
+    "buy_price": "$153"
   },
   {
     "name": "MOE Pistol Grip (FDE) (Gunny)",
     "id": "gunny-pistol-grips-moe-pistol-grip-fde",
     "item": "MOE Pistol Grip (FDE)",
-    "vendor": "Gunny",
-    "rank": 2,
-    "category": "pistol_grips",
-    "type": "Pistol Grip",
-    "buy_price": "$221"
-  },
-  {
-    "name": "MOE Pistol Grip (Gunny)",
-    "id": "gunny-pistol-grips-moe-pistol-grip",
-    "item": "MOE Pistol Grip",
     "vendor": "Gunny",
     "rank": 2,
     "category": "pistol_grips",
@@ -4636,16 +5909,17 @@
     "rank": 3,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$67"
+    "buy_price": "$88"
   },
   {
     "name": "Mosin-Nagant 7.62x54R 5-Round Internal Magazine (Artisan)",
     "id": "artisan-magazines-mosin-nagant-7-62x54r-5-round-internal-magazine",
     "item": "Mosin-Nagant 7.62x54R 5-Round Internal Magazine",
     "vendor": "Artisan",
-    "rank": 1,
+    "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$37"
   },
   {
     "name": "Mosin-Nagant Archangel Stock (Artisan)",
@@ -4655,7 +5929,7 @@
     "rank": 3,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$284"
+    "buy_price": "$935"
   },
   {
     "name": "Mosin-Nagant Barrel - 514mm (Artisan)",
@@ -4685,16 +5959,17 @@
     "rank": 3,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$880"
+    "buy_price": "$1,020"
   },
   {
     "name": "Mosin-Nagant Front Iron Sight (Artisan)",
     "id": "artisan-front-iron-sights-mosin-nagant-front-iron-sight",
     "item": "Mosin-Nagant Front Iron Sight",
     "vendor": "Artisan",
-    "rank": 1,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight"
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$85"
   },
   {
     "name": "Mosin-Nagant PU 3.5x22 Scope (Artisan)",
@@ -4703,17 +5978,18 @@
     "vendor": "Artisan",
     "rank": 2,
     "category": "scopes",
-    "type": "Scope"
+    "type": "Scope",
+    "buy_price": "$1,105"
   },
   {
     "name": "Mosin-Nagant Rear Iron Sight (Artisan)",
     "id": "artisan-rear-iron-sights-mosin-nagant-rear-iron-sight",
     "item": "Mosin-Nagant Rear Iron Sight",
     "vendor": "Artisan",
-    "rank": 1,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight",
-    "buy_price": "$26"
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$85"
   },
   {
     "name": "Mosin-Nagant Tanker Muzzle Brake (Artisan)",
@@ -4723,7 +5999,7 @@
     "rank": 3,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$130"
+    "buy_price": "$374"
   },
   {
     "name": "Mosin-Nagant Tri-Rail Scope Mount (Artisan)",
@@ -4733,17 +6009,37 @@
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$37"
+    "buy_price": "$49"
   },
   {
     "name": "Mosin-Nagant Wooden Stock (Carbine) (Artisan)",
     "id": "artisan-stocks-mosin-nagant-wooden-stock-carbine",
     "item": "Mosin-Nagant Wooden Stock (Carbine)",
     "vendor": "Artisan",
-    "rank": 1,
+    "rank": 2,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$114"
+    "buy_price": "$340"
+  },
+  {
+    "name": "Mosin-Nagant Wooden Stock (Rifle) (Artisan)",
+    "id": "artisan-stocks-mosin-nagant-wooden-stock-rifle",
+    "item": "Mosin-Nagant Wooden Stock (Rifle)",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$357"
+  },
+  {
+    "name": "Mosin-Nagant Wooden Stock (Sniper) (Artisan)",
+    "id": "artisan-stocks-mosin-nagant-wooden-stock-sniper",
+    "item": "Mosin-Nagant Wooden Stock (Sniper)",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$442"
   },
   {
     "name": "Moxifloxacin (Lab Rat)",
@@ -4770,36 +6066,60 @@
     "id": "gunny-muzzle-devices-mp5-3-lug-adapter",
     "item": "MP5 3 Lug Adapter",
     "vendor": "Gunny",
-    "rank": 1,
+    "rank": 2,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
-  },
-  {
-    "name": "MP5 A2 Stock (Gunny)",
-    "id": "gunny-stocks-mp5-a2-stock",
-    "item": "MP5 A2 Stock",
-    "vendor": "Gunny",
-    "rank": 1,
-    "category": "stocks",
-    "type": "Stock"
+    "type": "Muzzle Device",
+    "buy_price": "$119"
   },
   {
     "name": "MP5 A3 Stock (Gunny)",
     "id": "gunny-stocks-mp5-a3-stock",
     "item": "MP5 A3 Stock",
     "vendor": "Gunny",
-    "rank": 1,
+    "rank": 2,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$340"
+  },
+  {
+    "name": "MP5 AC-Unity 40-Round Magazine (Gunny)",
+    "id": "gunny-magazines-mp5-ac-unity-40-round-magazine",
+    "item": "MP5 AC-Unity 40-Round Magazine",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$285"
+  },
+  {
+    "name": "MP5 Muzzle Cap (Gunny)",
+    "id": "gunny-muzzle-devices-mp5-muzzle-cap",
+    "item": "MP5 Muzzle Cap",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$34"
+  },
+  {
+    "name": "MP5 Ring Mount (Gunny)",
+    "id": "gunny-mounts-mp5-ring-mount",
+    "item": "MP5 Ring Mount",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$273"
   },
   {
     "name": "MP5 Standard 30-Round Magazine (Gunny)",
     "id": "gunny-magazines-mp5-standard-30-round-magazine",
     "item": "MP5 Standard 30-Round Magazine",
     "vendor": "Gunny",
-    "rank": 1,
+    "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$181"
   },
   {
     "name": "MP5 Threaded 3 Lug Adapter (Gunny)",
@@ -4808,7 +6128,8 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "type": "Muzzle Device",
+    "buy_price": "$255"
   },
   {
     "name": "MP5 Upper Receiver (Gunny)",
@@ -4816,8 +6137,9 @@
     "item": "MP5 Upper Receiver",
     "vendor": "Gunny",
     "rank": 1,
-    "category": "upper_receivers",
-    "type": "Upper Receiver"
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$289"
   },
   {
     "name": "MP5 Wide Forearm (Gunny)",
@@ -4836,7 +6158,8 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$164"
   },
   {
     "name": "MP5/HK33/53 Stock (Gunny)",
@@ -4846,7 +6169,7 @@
     "rank": 4,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$448"
+    "buy_price": "$935"
   },
   {
     "name": "MP5SD Forearm (Gunny)",
@@ -4859,14 +6182,24 @@
     "buy_price": "$476"
   },
   {
+    "name": "MP5SD Upper Receiver (Gunny)",
+    "id": "gunny-receiver-mp5sd-upper-receiver",
+    "item": "MP5SD Upper Receiver",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$612"
+  },
+  {
     "name": "MP7 20-Round Magazine (Banshee)",
     "id": "banshee-magazines-mp7-20-round-magazine",
     "item": "MP7 20-Round Magazine",
     "vendor": "Banshee",
-    "rank": 2,
+    "rank": 1,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$178"
+    "buy_price": "$115"
   },
   {
     "name": "MP7 30-Round Magazine (Banshee)",
@@ -4875,7 +6208,8 @@
     "vendor": "Banshee",
     "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$171"
   },
   {
     "name": "MP7 40-Round Magazine (Banshee)",
@@ -4885,7 +6219,37 @@
     "rank": 4,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$234"
+    "buy_price": "$270"
+  },
+  {
+    "name": "MP7 Flash Hider (Banshee)",
+    "id": "banshee-muzzle-devices-mp7-flash-hider",
+    "item": "MP7 Flash Hider",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$408"
+  },
+  {
+    "name": "MP7 Flip Front Sight (Banshee)",
+    "id": "banshee-iron-sight-mp7-flip-front-sight",
+    "item": "MP7 Flip Front Sight",
+    "vendor": "Banshee",
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$136"
+  },
+  {
+    "name": "MP7 Flip Rear Sight (Banshee)",
+    "id": "banshee-iron-sight-mp7-flip-rear-sight",
+    "item": "MP7 Flip Rear Sight",
+    "vendor": "Banshee",
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$136"
   },
   {
     "name": "MP7 Rotex Suppressor (Banshee)",
@@ -4895,7 +6259,17 @@
     "rank": 4,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$2,535"
+    "buy_price": "$2,380"
+  },
+  {
+    "name": "MP7 Rotex Suppressor (Sentinel Company) (Banshee)",
+    "id": "banshee-suppressors-mp7-rotex-suppressor-sentinel-company",
+    "item": "MP7 Rotex Suppressor (Sentinel Company)",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$2,380"
   },
   {
     "name": "MP7A1 (Banshee)",
@@ -4912,10 +6286,10 @@
     "id": "banshee-stocks-mp7a1-retractable-stock",
     "item": "MP7A1 Retractable Stock",
     "vendor": "Banshee",
-    "rank": 2,
+    "rank": 1,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$432"
+    "buy_price": "$595"
   },
   {
     "name": "MP7A2 (Banshee)",
@@ -4926,6 +6300,16 @@
     "category": "weapons",
     "type": "SMG",
     "buy_price": "$695"
+  },
+  {
+    "name": "MP7A2 Retractable Stock (Banshee)",
+    "id": "banshee-stocks-mp7a2-retractable-stock",
+    "item": "MP7A2 Retractable Stock",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$595"
   },
   {
     "name": "Muxxum Rifle Case (Gunny)",
@@ -4945,7 +6329,7 @@
     "rank": 4,
     "category": "slides",
     "type": "Slide",
-    "buy_price": "$817"
+    "buy_price": "$1,360"
   },
   {
     "name": "NcStar Compact Green Laser (Gunny)",
@@ -4966,6 +6350,16 @@
     "category": "tactical_devices",
     "type": "Tactical Device",
     "buy_price": "$200"
+  },
+  {
+    "name": "Nightforce ATACR 7-35x56mm F1 (Gunny)",
+    "id": "gunny-scopes-nightforce-atacr-7-35x56mm-f1",
+    "item": "Nightforce ATACR 7-35x56mm F1",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "scopes",
+    "type": "Scope",
+    "buy_price": "$5,610"
   },
   {
     "name": "Noakon Water 0.6 l (Lab Rat)",
@@ -4998,6 +6392,16 @@
     "buy_price": "$102"
   },
   {
+    "name": "NPZ PSO 3-9x24 (Turncoat)",
+    "id": "turncoat-scopes-npz-pso-3-9x24",
+    "item": "NPZ PSO 3-9x24",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "scopes",
+    "type": "Scope",
+    "buy_price": "$2,040"
+  },
+  {
     "name": "NuKlear Energy: Meltdown Mango (Lab Rat)",
     "id": "lab-rat-drink-nuklear-energy-meltdown-mango",
     "item": "NuKlear Energy: Meltdown Mango",
@@ -5008,33 +6412,44 @@
     "buy_price": "$35"
   },
   {
-    "name": "O-ring - 30mm (Banshee)",
-    "id": "banshee-mounts-o-ring-30mm",
+    "name": "O-ring - 30mm (Gunny)",
+    "id": "gunny-mounts-o-ring-30mm",
     "item": "O-ring - 30mm",
-    "vendor": "Banshee",
-    "rank": 1,
-    "category": "mounts",
-    "type": "Mount",
-    "buy_price": "$345"
-  },
-  {
-    "name": "O-ring - 34mm (Banshee)",
-    "id": "banshee-mounts-o-ring-34mm",
-    "item": "O-ring - 34mm",
-    "vendor": "Banshee",
+    "vendor": "Gunny",
     "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$345"
+    "buy_price": "$532"
   },
   {
-    "name": "OKP7 Red Dot Sight (Artisan)",
-    "id": "artisan-collimators-okp7-red-dot-sight",
+    "name": "O-ring - 34mm (Gunny)",
+    "id": "gunny-mounts-o-ring-34mm",
+    "item": "O-ring - 34mm",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$532"
+  },
+  {
+    "name": "OKP7 Red Dot Sight (Turncoat)",
+    "id": "turncoat-collimators-okp7-red-dot-sight",
     "item": "OKP7 Red Dot Sight",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 2,
     "category": "collimators",
-    "type": "Collimator"
+    "type": "Colimator",
+    "buy_price": "$850"
+  },
+  {
+    "name": "Olight Odin (Banshee)",
+    "id": "banshee-tactical-devices-olight-odin",
+    "item": "Olight Odin",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$650"
   },
   {
     "name": "Optimized Glock 17 Match Grade Threaded Barrel (Banshee)",
@@ -5055,16 +6470,6 @@
     "category": "food",
     "type": "Food",
     "buy_price": "$17"
-  },
-  {
-    "name": "P40 Warhawk Slide (Banshee)",
-    "id": "banshee-slides-p40-warhawk-slide",
-    "item": "P40 Warhawk Slide",
-    "vendor": "Banshee",
-    "rank": 3,
-    "category": "slides",
-    "type": "Slide",
-    "buy_price": "$752"
   },
   {
     "name": "Pandatac Sun Mask (Handshake)",
@@ -5137,14 +6542,24 @@
     "buy_price": "$750"
   },
   {
-    "name": "PCAM4-72 (Banshee)",
-    "id": "banshee-muzzle-devices-pcam4-72",
-    "item": "PCAM4-72",
-    "vendor": "Banshee",
+    "name": "PBS-01 Suppressor (Turncoat)",
+    "id": "turncoat-suppressors-pbs-01-suppressor",
+    "item": "PBS-01 Suppressor",
+    "vendor": "Turncoat",
     "rank": 3,
-    "category": "muzzle_devices",
-    "type": "Muzzle Device",
-    "buy_price": "$126"
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$1,105"
+  },
+  {
+    "name": "PBS-04 Suppressor (Turncoat)",
+    "id": "turncoat-suppressors-pbs-04-suppressor",
+    "item": "PBS-04 Suppressor",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$1,275"
   },
   {
     "name": "Personal Cooler (Artisan)",
@@ -5172,29 +6587,39 @@
     "item": "Picatinny Dust Cover",
     "vendor": "Turncoat",
     "rank": 4,
-    "category": "upper_receivers",
-    "type": "Upper Receiver",
-    "buy_price": "$326"
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$850"
   },
   {
-    "name": "Pilad Р2.5х24L Brevis Assault Scope (Turncoat)",
-    "id": "turncoat-collimators-pilad-2-5-24l-brevis-assault-scope",
-    "item": "Pilad Р2.5х24L Brevis Assault Scope",
+    "name": "Pilad P1x42 Red Dot Sight (Turncoat)",
+    "id": "turncoat-collimators-pilad-p1x42-red-dot-sight",
+    "item": "Pilad P1x42 Red Dot Sight",
     "vendor": "Turncoat",
-    "rank": 2,
+    "rank": 4,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$468"
+    "type": "Colimator",
+    "buy_price": "$1,190"
   },
   {
-    "name": "PK-01 VS Red Dot Sight (Artisan)",
-    "id": "artisan-collimators-pk-01-vs-red-dot-sight",
-    "item": "PK-01 VS Red Dot Sight",
+    "name": "Pilad Р2.5х24L Brevis Assault Scope (Artisan)",
+    "id": "artisan-assault-scope-pilad-2-5-24l-brevis-assault-scope",
+    "item": "Pilad Р2.5х24L Brevis Assault Scope",
     "vendor": "Artisan",
     "rank": 2,
+    "category": "assault_scope",
+    "type": "Assault Scope",
+    "buy_price": "$1,530"
+  },
+  {
+    "name": "PK-01 VS Red Dot Sight (Turncoat)",
+    "id": "turncoat-collimators-pk-01-vs-red-dot-sight",
+    "item": "PK-01 VS Red Dot Sight",
+    "vendor": "Turncoat",
+    "rank": 1,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$386"
+    "type": "Colimator",
+    "buy_price": "$731"
   },
   {
     "name": "Plate6 Plate Carrier (Handshake)",
@@ -5205,6 +6630,16 @@
     "category": "plate_carriers",
     "type": "Plate Carrier",
     "buy_price": "$4,450"
+  },
+  {
+    "name": "PMAG 5.56x45mm/.300 BLK 20-Round Magazine (Gunny)",
+    "id": "gunny-magazines-pmag-5-56x45mm-300-blk-20-round-magazine",
+    "item": "PMAG 5.56x45mm/.300 BLK 20-Round Magazine",
+    "vendor": "Gunny",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$83"
   },
   {
     "name": "Potassium Iodide (Lab Rat)",
@@ -5236,6 +6671,16 @@
     "buy_price": "$45"
   },
   {
+    "name": "Premier Scope Rings - 30mm (Banshee)",
+    "id": "banshee-mounts-premier-scope-rings-30mm",
+    "item": "Premier Scope Rings - 30mm",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$489"
+  },
+  {
     "name": "Premium Pork Luncheon Meat (Lab Rat)",
     "id": "lab-rat-food-premium-pork-luncheon-meat",
     "item": "Premium Pork Luncheon Meat",
@@ -5265,14 +6710,24 @@
     "buy_price": "$50"
   },
   {
-    "name": "PSO-1 4x24 (Artisan)",
-    "id": "artisan-scopes-pso-1-4x24",
-    "item": "PSO-1 4x24",
-    "vendor": "Artisan",
+    "name": "PRS GEN3 Precision-Adjustable Stock (Gunny)",
+    "id": "gunny-stocks-prs-gen3-precision-adjustable-stock",
+    "item": "PRS GEN3 Precision-Adjustable Stock",
+    "vendor": "Gunny",
     "rank": 4,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$1,020"
+  },
+  {
+    "name": "PSO-1 4x24 (Turncoat)",
+    "id": "turncoat-scopes-pso-1-4x24",
+    "item": "PSO-1 4x24",
+    "vendor": "Turncoat",
+    "rank": 3,
     "category": "scopes",
     "type": "Scope",
-    "buy_price": "$1,990"
+    "buy_price": "$1,275"
   },
   {
     "name": "PU 3.5×22 Kochetov Rings (Artisan)",
@@ -5282,7 +6737,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$23"
+    "buy_price": "$30"
   },
   {
     "name": "PVS-14 Arm (Banshee)",
@@ -5291,16 +6746,18 @@
     "vendor": "Banshee",
     "rank": 2,
     "category": "helmet_mounts",
-    "type": "Mount"
+    "type": "Mount",
+    "buy_price": "$64"
   },
   {
-    "name": "QDSS NT4 Suppressor (Gunny)",
-    "id": "gunny-suppressors-qdss-nt4-suppressor",
-    "item": "QDSS NT4 Suppressor",
+    "name": "QDC MAMS Brake 5.56x45 (Gunny)",
+    "id": "gunny-muzzle-devices-qdc-mams-brake-5-56x45",
+    "item": "QDC MAMS Brake 5.56x45",
     "vendor": "Gunny",
-    "rank": 2,
-    "category": "suppressors",
-    "type": "Suppressor"
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$867"
   },
   {
     "name": "Quick Release First Aid Kit (Lab Rat)",
@@ -5313,13 +6770,14 @@
     "buy_price": "$320"
   },
   {
-    "name": "Ratnik Foldable Stock (Artisan)",
-    "id": "artisan-stocks-ratnik-foldable-stock",
+    "name": "Ratnik Foldable Stock (Turncoat)",
+    "id": "turncoat-stocks-ratnik-foldable-stock",
     "item": "Ratnik Foldable Stock",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 3,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$510"
   },
   {
     "name": "Ratnik Gas Tube (Turncoat)",
@@ -5332,14 +6790,24 @@
     "buy_price": "$319.6"
   },
   {
+    "name": "RAZOR 1-10x24 Rifle Scope (Gunny)",
+    "id": "gunny-scopes-razor-1-10x24-rifle-scope",
+    "item": "RAZOR 1-10x24 Rifle Scope",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "scopes",
+    "type": "Scope",
+    "buy_price": "$5,100"
+  },
+  {
     "name": "RAZOR 1-6x Rifle Scope (Banshee)",
     "id": "banshee-scopes-razor-1-6x-rifle-scope",
     "item": "RAZOR 1-6x Rifle Scope",
     "vendor": "Banshee",
     "rank": 4,
-    "category": "scopes",
-    "type": "Scope",
-    "buy_price": "$3,250"
+    "category": "assault_scope",
+    "type": "Assault Scope",
+    "buy_price": "$4,420"
   },
   {
     "name": "Razor Slim Electronic Muff (Banshee)",
@@ -5352,14 +6820,14 @@
     "buy_price": "$235"
   },
   {
-    "name": "Recoil Reducing Pad (Artisan)",
-    "id": "artisan-stocks-recoil-reducing-pad",
+    "name": "Recoil Reducing Pad (Turncoat)",
+    "id": "turncoat-stocks-recoil-reducing-pad",
     "item": "Recoil Reducing Pad",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 1,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$141"
+    "buy_price": "$102"
   },
   {
     "name": "Recon Chest Rig (Handshake)",
@@ -5401,6 +6869,16 @@
     "type": "Rifle"
   },
   {
+    "name": "Remington 788 .222 4-Round Magazine (Artisan)",
+    "id": "artisan-magazines-remington-788-222-4-round-magazine",
+    "item": "Remington 788 .222 4-Round Magazine",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$100"
+  },
+  {
     "name": "Remington 788 Barrel - 22\" (Artisan)",
     "id": "artisan-barrels-remington-788-barrel-22",
     "item": "Remington 788 Barrel - 22\"",
@@ -5411,13 +6889,44 @@
     "buy_price": "$323"
   },
   {
-    "name": "Remington Salvo 12 Choke Adapter (Gunny)",
-    "id": "gunny-muzzle-devices-remington-salvo-12-choke-adapter",
-    "item": "Remington Salvo 12 Choke Adapter",
-    "vendor": "Gunny",
-    "rank": 4,
-    "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "name": "Remington 788 Picatinny Rail (Artisan)",
+    "id": "artisan-mounts-remington-788-picatinny-rail",
+    "item": "Remington 788 Picatinny Rail",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$79"
+  },
+  {
+    "name": "Remington 788 Stock (Artisan)",
+    "id": "artisan-stocks-remington-788-stock",
+    "item": "Remington 788 Stock",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$272"
+  },
+  {
+    "name": "Remington788 Front Sight (Artisan)",
+    "id": "artisan-iron-sight-remington788-front-sight",
+    "item": "Remington788 Front Sight",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$59"
+  },
+  {
+    "name": "Remington788 Rear Sight (Artisan)",
+    "id": "artisan-iron-sight-remington788-rear-sight",
+    "item": "Remington788 Rear Sight",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$68"
   },
   {
     "name": "Retractable Tourniquet (Lab Rat)",
@@ -5438,6 +6947,16 @@
     "category": "helmet_mounts",
     "type": "Headwear",
     "buy_price": "$382"
+  },
+  {
+    "name": "Rifleman 1\" Detachable High Matte (Gunny)",
+    "id": "gunny-mounts-rifleman-1-detachable-high-matte",
+    "item": "Rifleman 1\" Detachable High Matte",
+    "vendor": "Gunny",
+    "rank": 1,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$39"
   },
   {
     "name": "Rip-Away EMT Pouch (Lab Rat)",
@@ -5490,14 +7009,14 @@
     "buy_price": "$178.5"
   },
   {
-    "name": "RK-9 Pistol Grip (Artisan)",
-    "id": "artisan-pistol-grips-rk-9-pistol-grip",
-    "item": "RK-9 Pistol Grip",
-    "vendor": "Artisan",
+    "name": "RMR Type 2 Red Dot Sight (Banshee)",
+    "id": "banshee-collimators-rmr-type-2-red-dot-sight",
+    "item": "RMR Type 2 Red Dot Sight",
+    "vendor": "Banshee",
     "rank": 4,
-    "category": "pistol_grips",
-    "type": "Pistol Grip",
-    "buy_price": "$94"
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,275"
   },
   {
     "name": "Rush 72 2.0 (Handshake)",
@@ -5529,6 +7048,26 @@
     "buy_price": "$306"
   },
   {
+    "name": "Sa vz. 58 7.62x39mm 10-Round Magazine (Banshee)",
+    "id": "banshee-magazines-sa-vz-58-7-62x39mm-10-round-magazine",
+    "item": "Sa vz. 58 7.62x39mm 10-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$39"
+  },
+  {
+    "name": "Sa vz. 58 7.62x39mm 30-Round Magazine (Banshee)",
+    "id": "banshee-magazines-sa-vz-58-7-62x39mm-30-round-magazine",
+    "item": "Sa vz. 58 7.62x39mm 30-Round Magazine",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$83"
+  },
+  {
     "name": "Sa vz. 58 Barrel 300mm (Banshee)",
     "id": "banshee-barrels-sa-vz-58-barrel-300mm",
     "item": "Sa vz. 58 Barrel 300mm",
@@ -5547,6 +7086,26 @@
     "category": "barrels",
     "type": "Barrel",
     "buy_price": "$493"
+  },
+  {
+    "name": "Sa vz. 58 Buffer Tube Stock Adapter (Banshee)",
+    "id": "banshee-stock-adapters-sa-vz-58-buffer-tube-stock-adapter",
+    "item": "Sa vz. 58 Buffer Tube Stock Adapter",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "stock_adapters",
+    "type": "Stock Adapter",
+    "buy_price": "$405"
+  },
+  {
+    "name": "Sa vz. 58 Dust Cover (Banshee)",
+    "id": "banshee-receiver-sa-vz-58-dust-cover",
+    "item": "Sa vz. 58 Dust Cover",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$340"
   },
   {
     "name": "Sa vz. 58 Expert Handguard (Banshee)",
@@ -5569,6 +7128,46 @@
     "buy_price": "$510"
   },
   {
+    "name": "Sa vz. 58 Folding Stock (Banshee)",
+    "id": "banshee-stocks-sa-vz-58-folding-stock",
+    "item": "Sa vz. 58 Folding Stock",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$204"
+  },
+  {
+    "name": "Sa vz. 58 Front Sight (Banshee)",
+    "id": "banshee-iron-sight-sa-vz-58-front-sight",
+    "item": "Sa vz. 58 Front Sight",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$51"
+  },
+  {
+    "name": "Sa vz. 58 Front Sight Tritium (Banshee)",
+    "id": "banshee-iron-sight-sa-vz-58-front-sight-tritium",
+    "item": "Sa vz. 58 Front Sight Tritium",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$102"
+  },
+  {
+    "name": "Sa vz. 58 Polymer Grip (Banshee)",
+    "id": "banshee-pistol-grips-sa-vz-58-polymer-grip",
+    "item": "Sa vz. 58 Polymer Grip",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$136"
+  },
+  {
     "name": "Sa vz. 58 Polymer Handguard (Banshee)",
     "id": "banshee-handguards-sa-vz-58-polymer-handguard",
     "item": "Sa vz. 58 Polymer Handguard",
@@ -5577,6 +7176,36 @@
     "category": "handguards",
     "type": "Handguard",
     "buy_price": "$272"
+  },
+  {
+    "name": "Sa vz. 58 Polymer Stock (Banshee)",
+    "id": "banshee-stocks-sa-vz-58-polymer-stock",
+    "item": "Sa vz. 58 Polymer Stock",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$170"
+  },
+  {
+    "name": "Sa vz. 58 Rear Sight (Banshee)",
+    "id": "banshee-iron-sight-sa-vz-58-rear-sight",
+    "item": "Sa vz. 58 Rear Sight",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$68"
+  },
+  {
+    "name": "Sa vz. 58 Wooden Grip (Banshee)",
+    "id": "banshee-pistol-grips-sa-vz-58-wooden-grip",
+    "item": "Sa vz. 58 Wooden Grip",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$119"
   },
   {
     "name": "Sa vz. 58 Wooden Handguard (Banshee)",
@@ -5589,6 +7218,36 @@
     "buy_price": "$153"
   },
   {
+    "name": "Sa vz. 58 Wooden Stock (Banshee)",
+    "id": "banshee-stocks-sa-vz-58-wooden-stock",
+    "item": "Sa vz. 58 Wooden Stock",
+    "vendor": "Banshee",
+    "rank": 2,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$153"
+  },
+  {
+    "name": "Sa vz. 58 Zendl Compensator (Banshee)",
+    "id": "banshee-muzzle-devices-sa-vz-58-zendl-compensator",
+    "item": "Sa vz. 58 Zendl Compensator",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$374"
+  },
+  {
+    "name": "SAI 6 (Banshee)",
+    "id": "banshee-assault-scope-sai-6",
+    "item": "SAI 6",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "assault_scope",
+    "type": "Assault Scope",
+    "buy_price": "$2,550"
+  },
+  {
     "name": "Salvo 12 Suppressor (Gunny)",
     "id": "gunny-suppressors-salvo-12-suppressor",
     "item": "Salvo 12 Suppressor",
@@ -5596,7 +7255,7 @@
     "rank": 4,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$2,390"
+    "buy_price": "$2,040"
   },
   {
     "name": "SCH 5.56 Charging Handle (Gunny)",
@@ -5607,16 +7266,6 @@
     "category": "charging_handle",
     "type": "Charging Handle",
     "buy_price": "$232.9"
-  },
-  {
-    "name": "Schmeisser AK 7.62x39 60-round Magazine (Artisan)",
-    "id": "artisan-magazines-schmeisser-ak-7-62x39-60-round-magazine",
-    "item": "Schmeisser AK 7.62x39 60-round Magazine",
-    "vendor": "Artisan",
-    "rank": 4,
-    "category": "magazines",
-    "type": "Magazine",
-    "buy_price": "$156"
   },
   {
     "name": "Scorpion OCP Convoy Pack (Coyote) (Handshake)",
@@ -5774,29 +7423,29 @@
     "item": "SIG MCX Upper Receiver",
     "vendor": "Banshee",
     "rank": 3,
-    "category": "upper_receivers",
-    "type": "Upper Receiver",
-    "buy_price": "$894"
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$935"
   },
   {
-    "name": "Sig Sauer Flip Up Front Iron Sights (Banshee)",
+    "name": "SIG Sauer Flip Up Front Iron Sights (Banshee)",
     "id": "banshee-front-iron-sights-sig-sauer-flip-up-front-iron-sights",
-    "item": "Sig Sauer Flip Up Front Iron Sights",
+    "item": "SIG Sauer Flip Up Front Iron Sights",
     "vendor": "Banshee",
     "rank": 3,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight",
-    "buy_price": "$52"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$119"
   },
   {
-    "name": "Sig Sauer Flip Up Rear Iron Sights (Banshee)",
+    "name": "SIG Sauer Flip Up Rear Iron Sights (Banshee)",
     "id": "banshee-rear-iron-sights-sig-sauer-flip-up-rear-iron-sights",
-    "item": "Sig Sauer Flip Up Rear Iron Sights",
+    "item": "SIG Sauer Flip Up Rear Iron Sights",
     "vendor": "Banshee",
     "rank": 3,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight",
-    "buy_price": "$52"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$119"
   },
   {
     "name": "Sinngua Lunch Meat (Lab Rat)",
@@ -5829,13 +7478,24 @@
     "buy_price": "$425"
   },
   {
+    "name": "SKS 101 Advanced Rail System (Artisan)",
+    "id": "artisan-mounts-sks-101-advanced-rail-system",
+    "item": "SKS 101 Advanced Rail System",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$141"
+  },
+  {
     "name": "SKS 7.62x39mm 10-Round Internal Magazine (Artisan)",
     "id": "artisan-magazines-sks-7-62x39mm-10-round-internal-magazine",
     "item": "SKS 7.62x39mm 10-Round Internal Magazine",
     "vendor": "Artisan",
     "rank": 1,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$78"
   },
   {
     "name": "SKS 7.62x39mm 20-Round Archangel LVX Magazine (Artisan)",
@@ -5844,7 +7504,18 @@
     "vendor": "Artisan",
     "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$124"
+  },
+  {
+    "name": "SKS 7.62x39mm 35-Round Archangel Magazine (Artisan)",
+    "id": "artisan-magazines-sks-7-62x39mm-35-round-archangel-magazine",
+    "item": "SKS 7.62x39mm 35-Round Archangel Magazine",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$210"
   },
   {
     "name": "SKS Barrel Picatinny Mount (Artisan)",
@@ -5854,7 +7525,17 @@
     "rank": 1,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$42"
+    "buy_price": "$56"
+  },
+  {
+    "name": "SKS Muzzle Brake Adapter (Artisan)",
+    "id": "artisan-muzzle-devices-sks-muzzle-brake-adapter",
+    "item": "SKS Muzzle Brake Adapter",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$153"
   },
   {
     "name": "SKS Rear Iron Sight (Artisan)",
@@ -5862,9 +7543,9 @@
     "item": "SKS Rear Iron Sight",
     "vendor": "Artisan",
     "rank": 1,
-    "category": "rear_iron_sights",
-    "type": "Rear Iron Sight",
-    "buy_price": "$23"
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$51"
   },
   {
     "name": "SKS Rear Sight Picatinny Rail (Artisan)",
@@ -5874,7 +7555,7 @@
     "rank": 2,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$65"
+    "buy_price": "$85"
   },
   {
     "name": "SKS Receiver Cover Retaining Pin (Artisan)",
@@ -5893,7 +7574,8 @@
     "vendor": "Artisan",
     "rank": 3,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$595"
   },
   {
     "name": "SKS Stock (Artisan)",
@@ -5902,7 +7584,8 @@
     "vendor": "Artisan",
     "rank": 1,
     "category": "stocks",
-    "type": "Stock"
+    "type": "Stock",
+    "buy_price": "$255"
   },
   {
     "name": "SKS Strikeforce TactLite Stock (Artisan)",
@@ -5912,7 +7595,7 @@
     "rank": 2,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$206"
+    "buy_price": "$442"
   },
   {
     "name": "SLH300TI-QD Suppressor (Banshee)",
@@ -5922,17 +7605,7 @@
     "rank": 4,
     "category": "suppressors",
     "type": "Suppressor",
-    "buy_price": "$2,198"
-  },
-  {
-    "name": "SLH762-QD Suppressor (Banshee)",
-    "id": "banshee-suppressors-slh762-qd-suppressor",
-    "item": "SLH762-QD Suppressor",
-    "vendor": "Banshee",
-    "rank": 4,
-    "category": "suppressors",
-    "type": "Suppressor",
-    "buy_price": "$2,314"
+    "buy_price": "$2,720"
   },
   {
     "name": "Small Blood Bag (Lab Rat)",
@@ -5985,22 +7658,24 @@
     "buy_price": "$7"
   },
   {
+    "name": "SOCOM 3 Prong 7.62 Flash Hider (Banshee)",
+    "id": "banshee-muzzle-devices-socom-3-prong-7-62-flash-hider",
+    "item": "SOCOM 3 Prong 7.62 Flash Hider",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$544"
+  },
+  {
     "name": "SOCOM 3 Prong Flash Hider (Gunny)",
     "id": "gunny-muzzle-devices-socom-3-prong-flash-hider",
     "item": "SOCOM 3 Prong Flash Hider",
     "vendor": "Gunny",
     "rank": 3,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
-  },
-  {
-    "name": "SOCOM556 RC1 Suppressor (Gunny)",
-    "id": "gunny-suppressors-socom556-rc1-suppressor",
-    "item": "SOCOM556 RC1 Suppressor",
-    "vendor": "Gunny",
-    "rank": 3,
-    "category": "suppressors",
-    "type": "Suppressor"
+    "type": "Muzzle Device",
+    "buy_price": "$340"
   },
   {
     "name": "Specialized Equipment Repair Kit (Handshake)",
@@ -6021,15 +7696,6 @@
     "category": "plate_carriers",
     "type": "Plate Carrier",
     "buy_price": "$300"
-  },
-  {
-    "name": "SpecterDR 1-4x Assault Scope (Gunny)",
-    "id": "gunny-scopes-specterdr-1-4x-assault-scope",
-    "item": "SpecterDR 1-4x Assault Scope",
-    "vendor": "Gunny",
-    "rank": 3,
-    "category": "scopes",
-    "type": "Scope"
   },
   {
     "name": "Spitfire Plate Carrier (Handshake)",
@@ -6058,17 +7724,18 @@
     "vendor": "Banshee",
     "rank": 3,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "type": "Muzzle Device",
+    "buy_price": "$306"
   },
   {
     "name": "SRD762-QD Muzzle Brake (Banshee)",
     "id": "banshee-muzzle-devices-srd762-qd-muzzle-brake",
     "item": "SRD762-QD Muzzle Brake",
     "vendor": "Banshee",
-    "rank": 4,
+    "rank": 3,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$150"
+    "buy_price": "$391"
   },
   {
     "name": "SSh-60 (Artisan)",
@@ -6097,16 +7764,18 @@
     "vendor": "Gunny",
     "rank": 1,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$68"
   },
   {
     "name": "STANAG 5.56x45mm/.300 BLK 30-Round Magazine (Gunny)",
     "id": "gunny-magazines-stanag-5-56x45mm-300-blk-30-round-magazine",
     "item": "STANAG 5.56x45mm/.300 BLK 30-Round Magazine",
     "vendor": "Gunny",
-    "rank": 1,
+    "rank": 2,
     "category": "magazines",
-    "type": "Magazine"
+    "type": "Magazine",
+    "buy_price": "$100"
   },
   {
     "name": "Standard GI Charging Handle (Gunny)",
@@ -6117,6 +7786,36 @@
     "category": "charging_handle",
     "type": "Charging Handle",
     "buy_price": "$117.3"
+  },
+  {
+    "name": "Steiner AN/PEQ-15A DBAL-A2 (Banshee)",
+    "id": "banshee-tactical-devices-steiner-an-peq-15a-dbal-a2",
+    "item": "Steiner AN/PEQ-15A DBAL-A2",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$1,900"
+  },
+  {
+    "name": "Steiner CQBL-1 (Banshee)",
+    "id": "banshee-tactical-devices-steiner-cqbl-1",
+    "item": "Steiner CQBL-1",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$1,400"
+  },
+  {
+    "name": "Steiner DBAL-PL (Banshee)",
+    "id": "banshee-tactical-devices-steiner-dbal-pl",
+    "item": "Steiner DBAL-PL",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$2,200"
   },
   {
     "name": "Steyr AUG Barrel - 14.5\" (Vulture)",
@@ -6139,6 +7838,36 @@
     "buy_price": "$820"
   },
   {
+    "name": "Strela 5.45x39mm Suppressor (Turncoat)",
+    "id": "turncoat-suppressors-strela-5-45x39mm-suppressor",
+    "item": "Strela 5.45x39mm Suppressor",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$1,800"
+  },
+  {
+    "name": "Strela 7.62x39mm Flash Hider (Turncoat)",
+    "id": "turncoat-muzzle-devices-strela-7-62x39mm-flash-hider",
+    "item": "Strela 7.62x39mm Flash Hider",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$410"
+  },
+  {
+    "name": "STS Mount (Banshee)",
+    "id": "banshee-mounts-sts-mount",
+    "item": "STS Mount",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$501"
+  },
+  {
     "name": "Sunrise Cola (2 L) (Lab Rat)",
     "id": "lab-rat-drink-sunrise-cola-2-l",
     "item": "Sunrise Cola (2 L)",
@@ -6159,22 +7888,34 @@
     "buy_price": "$13"
   },
   {
-    "name": "Surefire M600 Scout light (Gunny)",
+    "name": "Surefire M600 Scout Light (Gunny)",
     "id": "gunny-tactical-devices-surefire-m600-scout-light",
-    "item": "Surefire M600 Scout light",
+    "item": "Surefire M600 Scout Light",
     "vendor": "Gunny",
-    "rank": 3,
+    "rank": 2,
     "category": "tactical_devices",
-    "type": "Tactical Device"
+    "type": "Tactical Device",
+    "buy_price": "$420"
   },
   {
     "name": "Surefire P1R Peacekeeper (Banshee)",
     "id": "banshee-tactical-devices-surefire-p1r-peacekeeper",
     "item": "Surefire P1R Peacekeeper",
     "vendor": "Banshee",
-    "rank": 1,
+    "rank": 2,
     "category": "tactical_devices",
-    "type": "Tactical Device"
+    "type": "Tactical Device",
+    "buy_price": "$500"
+  },
+  {
+    "name": "Surefire X400V-B-IRC (Banshee)",
+    "id": "banshee-tactical-devices-surefire-x400v-b-irc",
+    "item": "Surefire X400V-B-IRC",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$800"
   },
   {
     "name": "SVD Barrel - 620mm (Turncoat)",
@@ -6197,6 +7938,16 @@
     "buy_price": "$1,445"
   },
   {
+    "name": "SVD Chassis MK1 Receiver (Turncoat)",
+    "id": "turncoat-receiver-svd-chassis-mk1-receiver",
+    "item": "SVD Chassis MK1 Receiver",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$680"
+  },
+  {
     "name": "SVD Dragunov (Turncoat)",
     "id": "turncoat-weapons-svd-dragunov",
     "item": "SVD Dragunov",
@@ -6207,34 +7958,44 @@
     "buy_price": "$1,105"
   },
   {
-    "name": "SVD Dragunov 10-Round Magazine (Artisan)",
-    "id": "artisan-magazines-svd-dragunov-10-round-magazine",
+    "name": "SVD Dragunov 10-Round Magazine (Turncoat)",
+    "id": "turncoat-magazines-svd-dragunov-10-round-magazine",
     "item": "SVD Dragunov 10-Round Magazine",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$300"
+  },
+  {
+    "name": "SVD Dragunov 20-Round Magazine (Turncoat)",
+    "id": "turncoat-magazines-svd-dragunov-20-round-magazine",
+    "item": "SVD Dragunov 20-Round Magazine",
+    "vendor": "Turncoat",
     "rank": 4,
     "category": "magazines",
     "type": "Magazine",
-    "buy_price": "$208"
+    "buy_price": "$374"
   },
   {
-    "name": "SVD Dust Cover (Artisan)",
-    "id": "artisan-upper-receivers-svd-dust-cover",
+    "name": "SVD Dust Cover (Turncoat)",
+    "id": "turncoat-receiver-svd-dust-cover",
     "item": "SVD Dust Cover",
-    "vendor": "Artisan",
-    "rank": 4,
-    "category": "upper_receivers",
-    "type": "Upper Receiver",
-    "buy_price": "$192"
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "receiver",
+    "type": "Receiver",
+    "buy_price": "$595"
   },
   {
-    "name": "SVD Front Sight (Artisan)",
-    "id": "artisan-front-iron-sights-svd-front-sight",
+    "name": "SVD Front Sight (Turncoat)",
+    "id": "turncoat-iron-sight-svd-front-sight",
     "item": "SVD Front Sight",
-    "vendor": "Artisan",
-    "rank": 4,
-    "category": "front_iron_sights",
-    "type": "Front Iron Sight",
-    "buy_price": "$68"
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$153"
   },
   {
     "name": "SVD Polymer Handguard (Turncoat)",
@@ -6247,14 +8008,24 @@
     "buy_price": "$595"
   },
   {
-    "name": "SVD Polymer Stock with Grip (Artisan)",
-    "id": "artisan-stocks-svd-polymer-stock-with-grip",
+    "name": "SVD Polymer Stock with Grip (Turncoat)",
+    "id": "turncoat-stocks-svd-polymer-stock-with-grip",
     "item": "SVD Polymer Stock with Grip",
-    "vendor": "Artisan",
+    "vendor": "Turncoat",
     "rank": 4,
     "category": "stocks",
     "type": "Stock",
-    "buy_price": "$591"
+    "buy_price": "$1,190"
+  },
+  {
+    "name": "SVD Rear Sight (Turncoat)",
+    "id": "turncoat-iron-sight-svd-rear-sight",
+    "item": "SVD Rear Sight",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "iron_sight",
+    "type": "Iron Sight",
+    "buy_price": "$153"
   },
   {
     "name": "SVD Rear Sight Ring (Turncoat)",
@@ -6267,6 +8038,16 @@
     "buy_price": "$107"
   },
   {
+    "name": "SVD Rotor 43 Suppressor 7.62х54 R (Turncoat)",
+    "id": "turncoat-suppressors-svd-rotor-43-suppressor-7-62-54-r",
+    "item": "SVD Rotor 43 Suppressor 7.62х54 R",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$3,060"
+  },
+  {
     "name": "SVD Wooden Handguard (Turncoat)",
     "id": "turncoat-handguards-svd-wooden-handguard",
     "item": "SVD Wooden Handguard",
@@ -6275,6 +8056,16 @@
     "category": "handguards",
     "type": "Handguard",
     "buy_price": "$510"
+  },
+  {
+    "name": "SVD Wooden Stock with Grip (Turncoat)",
+    "id": "turncoat-stocks-svd-wooden-stock-with-grip",
+    "item": "SVD Wooden Stock with Grip",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$952"
   },
   {
     "name": "TacTec Chest Rig (Handshake)",
@@ -6307,6 +8098,16 @@
     "buy_price": "$1,050"
   },
   {
+    "name": "Tactical Muzzle Brake (Gunny)",
+    "id": "gunny-muzzle-devices-tactical-muzzle-brake",
+    "item": "Tactical Muzzle Brake",
+    "vendor": "Gunny",
+    "rank": 3,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$425"
+  },
+  {
     "name": "Tactical Wallet (Artisan)",
     "id": "artisan-containers-tactical-wallet",
     "item": "Tactical Wallet",
@@ -6325,6 +8126,16 @@
     "category": "food",
     "type": "Food",
     "buy_price": "$35"
+  },
+  {
+    "name": "Tanker Muzzle Break (Gunny)",
+    "id": "gunny-muzzle-devices-tanker-muzzle-break",
+    "item": "Tanker Muzzle Break",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "muzzle_devices",
+    "type": "Muzzle Device",
+    "buy_price": "$476"
   },
   {
     "name": "Torque Pistol Grip (Gunny)",
@@ -6366,6 +8177,36 @@
     "buy_price": "$100"
   },
   {
+    "name": "Trijicon Low Picatinny Rail Mount (Banshee)",
+    "id": "banshee-mounts-trijicon-low-picatinny-rail-mount",
+    "item": "Trijicon Low Picatinny Rail Mount",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$180"
+  },
+  {
+    "name": "Trijicon MRO (Gunny)",
+    "id": "gunny-collimators-trijicon-mro",
+    "item": "Trijicon MRO",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "collimators",
+    "type": "Colimator",
+    "buy_price": "$1,700"
+  },
+  {
+    "name": "Trijicon MRO Low Picatinny Rail Mount (Gunny)",
+    "id": "gunny-mounts-trijicon-mro-low-picatinny-rail-mount",
+    "item": "Trijicon MRO Low Picatinny Rail Mount",
+    "vendor": "Gunny",
+    "rank": 4,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$105"
+  },
+  {
     "name": "Triumph HD binocular (Banshee)",
     "id": "banshee-binoculars-triumph-hd-binocular",
     "item": "Triumph HD binocular",
@@ -6385,6 +8226,16 @@
     "buy_price": "$153"
   },
   {
+    "name": "Type 51 7.62x25mm 8-Round Magazine (Artisan)",
+    "id": "artisan-magazines-type-51-7-62x25mm-8-round-magazine",
+    "item": "Type 51 7.62x25mm 8-Round Magazine",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$40"
+  },
+  {
     "name": "Type 51 Barrel (Artisan)",
     "id": "artisan-barrels-type-51-barrel",
     "item": "Type 51 Barrel",
@@ -6395,6 +8246,26 @@
     "buy_price": "$221"
   },
   {
+    "name": "Type 51 Grip (Artisan)",
+    "id": "artisan-pistol-grips-type-51-grip",
+    "item": "Type 51 Grip",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$127"
+  },
+  {
+    "name": "Type 51 Suppressor (Artisan)",
+    "id": "artisan-suppressors-type-51-suppressor",
+    "item": "Type 51 Suppressor",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$510"
+  },
+  {
     "name": "Type 51 Threaded Barrel (Artisan)",
     "id": "artisan-barrels-type-51-threaded-barrel",
     "item": "Type 51 Threaded Barrel",
@@ -6403,6 +8274,16 @@
     "category": "barrels",
     "type": "Barrel",
     "buy_price": "$306"
+  },
+  {
+    "name": "Type 51 Wooden Grip (Artisan)",
+    "id": "artisan-pistol-grips-type-51-wooden-grip",
+    "item": "Type 51 Wooden Grip",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$85"
   },
   {
     "name": "Type 56 AK (Turncoat)",
@@ -6442,14 +8323,14 @@
     "rank": 2,
     "category": "slides",
     "type": "Slide",
-    "buy_price": "$661"
+    "buy_price": "$765"
   },
   {
     "name": "Ultima Suppressor (Banshee)",
     "id": "banshee-suppressors-ultima-suppressor",
     "item": "Ultima Suppressor",
     "vendor": "Banshee",
-    "rank": null,
+    "rank": 2,
     "category": "suppressors",
     "type": "Suppressor",
     "buy_price": "$935"
@@ -6485,6 +8366,16 @@
     "buy_price": "$408"
   },
   {
+    "name": "UMP Tri-Rail (Artisan)",
+    "id": "artisan-mounts-ump-tri-rail",
+    "item": "UMP Tri-Rail",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$120"
+  },
+  {
     "name": "UMP45 Threaded Barrel\" (Artisan)",
     "id": "artisan-barrels-ump45-threaded-barrel",
     "item": "UMP45 Threaded Barrel\"",
@@ -6505,14 +8396,14 @@
     "buy_price": "$40"
   },
   {
-    "name": "Viper PST Gen II 5-25x50 Rifle Scope (Banshee)",
-    "id": "banshee-scopes-viper-pst-gen-ii-5-25x50-rifle-scope",
+    "name": "Viper PST Gen II 5-25x50 Rifle Scope (Gunny)",
+    "id": "gunny-scopes-viper-pst-gen-ii-5-25x50-rifle-scope",
     "item": "Viper PST Gen II 5-25x50 Rifle Scope",
-    "vendor": "Banshee",
-    "rank": 4,
+    "vendor": "Gunny",
+    "rank": 3,
     "category": "scopes",
     "type": "Scope",
-    "buy_price": "$2,468"
+    "buy_price": "$4,080"
   },
   {
     "name": "Viper Red Dot Sight (Banshee)",
@@ -6521,47 +8412,28 @@
     "vendor": "Banshee",
     "rank": 2,
     "category": "collimators",
-    "type": "Collimator",
-    "buy_price": "$578"
-  },
-  {
-    "name": "VLC 556 MARK 1 Suppressor (Gunny)",
-    "id": "gunny-suppressors-vlc-556-mark-1-suppressor",
-    "item": "VLC 556 MARK 1 Suppressor",
-    "vendor": "Gunny",
-    "rank": 4,
-    "category": "suppressors",
-    "type": "Suppressor",
-    "buy_price": "$2,004"
+    "type": "Colimator",
+    "buy_price": "$850"
   },
   {
     "name": "Vortex High Mount (Gunny)",
     "id": "gunny-mounts-vortex-high-mount",
     "item": "Vortex High Mount",
     "vendor": "Gunny",
-    "rank": 4,
+    "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$291"
+    "buy_price": "$489"
   },
   {
     "name": "Vortex Low Mount (Gunny)",
     "id": "gunny-mounts-vortex-low-mount",
     "item": "Vortex Low Mount",
     "vendor": "Gunny",
-    "rank": 4,
+    "rank": 3,
     "category": "mounts",
     "type": "Mount",
-    "buy_price": "$299"
-  },
-  {
-    "name": "Vortex Spitfire HD Gen II 5x (Gunny)",
-    "id": "gunny-scopes-vortex-spitfire-hd-gen-ii-5x",
-    "item": "Vortex Spitfire HD Gen II 5x",
-    "vendor": "Gunny",
-    "rank": 4,
-    "category": "scopes",
-    "type": "Scope"
+    "buy_price": "$494"
   },
   {
     "name": "VTS Tactical Support (Gunny)",
@@ -6574,34 +8446,64 @@
     "buy_price": "$180"
   },
   {
-    "name": "Vudu 3.5-18x50 FFP Rifle Scope (Banshee)",
-    "id": "banshee-scopes-vudu-3-5-18x50-ffp-rifle-scope",
-    "item": "Vudu 3.5-18x50 FFP Rifle Scope",
+    "name": "Vudu 1-6x24 FFP Rifle Scope (Banshee)",
+    "id": "banshee-assault-scope-vudu-1-6x24-ffp-rifle-scope",
+    "item": "Vudu 1-6x24 FFP Rifle Scope",
     "vendor": "Banshee",
+    "rank": 4,
+    "category": "assault_scope",
+    "type": "Assault Scope",
+    "buy_price": "$3,910"
+  },
+  {
+    "name": "Vudu 3-9x32 SFP (Banshee)",
+    "id": "banshee-assault-scope-vudu-3-9x32-sfp",
+    "item": "Vudu 3-9x32 SFP",
+    "vendor": "Banshee",
+    "rank": 4,
+    "category": "assault_scope",
+    "type": "Assault Scope",
+    "buy_price": "$4,080"
+  },
+  {
+    "name": "Vudu 3.5-18x50 FFP Rifle Scope (Gunny)",
+    "id": "gunny-scopes-vudu-3-5-18x50-ffp-rifle-scope",
+    "item": "Vudu 3.5-18x50 FFP Rifle Scope",
+    "vendor": "Gunny",
     "rank": 3,
     "category": "scopes",
     "type": "Scope",
-    "buy_price": "$2,420"
-  },
-  {
-    "name": "Vulcan F1 (Gunny)",
-    "id": "gunny-muzzle-devices-vulcan-f1",
-    "item": "Vulcan F1",
-    "vendor": "Gunny",
-    "rank": 4,
-    "category": "muzzle_devices",
-    "type": "Muzzle Device",
-    "buy_price": "$146"
+    "buy_price": "$3,400"
   },
   {
     "name": "Vulcan M1 (Gunny)",
     "id": "gunny-muzzle-devices-vulcan-m1",
     "item": "Vulcan M1",
     "vendor": "Gunny",
-    "rank": 4,
+    "rank": 3,
     "category": "muzzle_devices",
     "type": "Muzzle Device",
-    "buy_price": "$284"
+    "buy_price": "$544"
+  },
+  {
+    "name": "Vz. 61 7.65 Browning 10-Round Magazine (Artisan)",
+    "id": "artisan-magazines-vz-61-7-65-browning-10-round-magazine",
+    "item": "Vz. 61 7.65 Browning 10-Round Magazine",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$37"
+  },
+  {
+    "name": "Vz. 61 7.65 Browning 20-Round Magazine (Artisan)",
+    "id": "artisan-magazines-vz-61-7-65-browning-20-round-magazine",
+    "item": "Vz. 61 7.65 Browning 20-Round Magazine",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "magazines",
+    "type": "Magazine",
+    "buy_price": "$64"
   },
   {
     "name": "Vz. 61 Charging Knobs (Artisan)",
@@ -6612,6 +8514,56 @@
     "category": "charging_handle",
     "type": "Charging Handle",
     "buy_price": "$8.5"
+  },
+  {
+    "name": "Vz. 61 Polymer Pistol Grip (Artisan)",
+    "id": "artisan-pistol-grips-vz-61-polymer-pistol-grip",
+    "item": "Vz. 61 Polymer Pistol Grip",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$27"
+  },
+  {
+    "name": "Vz. 61 Tactical Mount (Artisan)",
+    "id": "artisan-mounts-vz-61-tactical-mount",
+    "item": "Vz. 61 Tactical Mount",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$127"
+  },
+  {
+    "name": "Vz. 61 TOS Suppressor (Artisan)",
+    "id": "artisan-suppressors-vz-61-tos-suppressor",
+    "item": "Vz. 61 TOS Suppressor",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "suppressors",
+    "type": "Suppressor",
+    "buy_price": "$935"
+  },
+  {
+    "name": "Vz. 61 Wire Stock (Artisan)",
+    "id": "artisan-stocks-vz-61-wire-stock",
+    "item": "Vz. 61 Wire Stock",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "stocks",
+    "type": "Stock",
+    "buy_price": "$136"
+  },
+  {
+    "name": "Vz. 61 Wooden Pistol Grip (Artisan)",
+    "id": "artisan-pistol-grips-vz-61-wooden-pistol-grip",
+    "item": "Vz. 61 Wooden Pistol Grip",
+    "vendor": "Artisan",
+    "rank": 1,
+    "category": "pistol_grips",
+    "type": "Pistol Grip",
+    "buy_price": "$35"
   },
   {
     "name": "Weapon Parts Case (Gunny)",
@@ -6660,7 +8612,8 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "type": "Muzzle Device",
+    "buy_price": "$136"
   },
   {
     "name": "X7M-13 Handguard (Gunny)",
@@ -6679,7 +8632,18 @@
     "vendor": "Gunny",
     "rank": 2,
     "category": "muzzle_devices",
-    "type": "Muzzle Device"
+    "type": "Muzzle Device",
+    "buy_price": "$204"
+  },
+  {
+    "name": "Z17 Citadel Cover Stripe (Banshee)",
+    "id": "banshee-mounts-z17-citadel-cover-stripe",
+    "item": "Z17 Citadel Cover Stripe",
+    "vendor": "Banshee",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$86"
   },
   {
     "name": "Z17 Citadel Slide (Banshee)",
@@ -6689,16 +8653,46 @@
     "rank": 3,
     "category": "slides",
     "type": "Slide",
-    "buy_price": "$864"
+    "buy_price": "$884"
+  },
+  {
+    "name": "Zenitco B-13N Rail (Turncoat)",
+    "id": "turncoat-mounts-zenitco-b-13n-rail",
+    "item": "Zenitco B-13N Rail",
+    "vendor": "Turncoat",
+    "rank": 3,
+    "category": "mounts",
+    "type": "Mount",
+    "buy_price": "$588"
+  },
+  {
+    "name": "Zenitco Klesch-1 (Turncoat)",
+    "id": "turncoat-tactical-devices-zenitco-klesch-1",
+    "item": "Zenitco Klesch-1",
+    "vendor": "Turncoat",
+    "rank": 1,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$300"
   },
   {
     "name": "Zenitco Klesch-2 (Turncoat)",
     "id": "turncoat-tactical-devices-zenitco-klesch-2",
     "item": "Zenitco Klesch-2",
     "vendor": "Turncoat",
-    "rank": 2,
+    "rank": 1,
     "category": "tactical_devices",
     "type": "Tactical Device",
-    "buy_price": "$260"
+    "buy_price": "$350"
+  },
+  {
+    "name": "Zenitco PERST-4 (Turncoat)",
+    "id": "turncoat-tactical-devices-zenitco-perst-4",
+    "item": "Zenitco PERST-4",
+    "vendor": "Turncoat",
+    "rank": 4,
+    "category": "tactical_devices",
+    "type": "Tactical Device",
+    "buy_price": "$2,200"
   }
 ]

@@ -1,49 +1,5 @@
 [
   {
-    "name": "Box of Supplies",
-    "id": "box-of-supplies",
-    "type": "Tool",
-    "weight": "2 kg",
-    "grid_size": "2x2",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ea/Box_of_Supplies_inspect.png/revision/latest/scale-to-width-down/268?cb=20250503151433",
-    "weight_source": "gzwitems.com",
-    "numeric_values": {
-      "weight": {
-        "value": 2.0,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "Briefcase",
-    "id": "briefcase",
-    "weight": "5.000kg",
-    "grid_size": "2x2",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/7b/Briefcase_inspect.png/revision/latest/scale-to-width-down/268?cb=20240505154632",
-    "numeric_values": {
-      "weight": {
-        "value": 5.0,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "Camera Wiretap",
-    "id": "camera-wiretap",
-    "type": "Tool",
-    "weight": "0.010kg",
-    "sold_by": "Handshake R.1",
-    "grid_size": "1x1",
-    "buy_price": "$150",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1a/Camera_Wiretap_inspect.png/revision/latest/scale-to-width-down/268?cb=20250508234029",
-    "numeric_values": {
-      "weight": {
-        "value": 0.01,
-        "unit": "kg"
-      }
-    }
-  },
-  {
     "name": "GPS Tracker",
     "id": "gps-tracker",
     "weight": "0.050kg",

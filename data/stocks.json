@@ -1,58 +1,175 @@
 [
   {
-    "name": "AK MOE Stock",
-    "id": "ak-moe-stock",
+    "name": "AK CRC 5002 Folding Stock",
+    "id": "ak-crc-5002-folding-stock",
     "type": "Stock",
-    "weight": "0.354 kg",
-    "sold_by": "Artisan R.2",
-    "buy_price": "$211",
-    "manufacturer": "Magpul",
-    "recoil_control": "+6 %",
-    "weapon_handling": "+6 %",
-    "ergonomics": "+2 %",
-    "size_change_horizontal": "+1",
-    "numeric_values": {
-      "weight": {
-        "value": 0.354,
-        "unit": "kg"
-      },
-      "recoil_control": {
-        "value": 6.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 6.0,
-        "unit": "%"
-      },
-      "ergonomics": {
-        "value": 2.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "AK PT-1 Stock",
-    "id": "ak-pt-1-stock",
-    "type": "Stock",
-    "weight": "0.480 kg",
-    "sold_by": "Turncoat R.4",
-    "buy_price": "$423",
-    "manufacturer": "Zenitco",
+    "weight": "0.391 kg",
+    "sold_by": "Turncoat R.4 FDE: Loot only Green: Loot only",
+    "buy_price": "$1,200",
+    "manufacturer": "КРУК \"Crook\"",
     "recoil_control": "+15 %",
-    "weapon_handling": "+6 %",
-    "ergonomics": "+4 %",
-    "size_change_horizontal": "+1",
+    "ergonomics": "+5 %",
     "numeric_values": {
       "weight": {
-        "value": 0.48,
+        "value": 0.391,
         "unit": "kg"
       },
       "recoil_control": {
         "value": 15.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 6.0,
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK CRC 5002 Folding Stock (FDE)",
+    "id": "ak-crc-5002-folding-stock-fde"
+  },
+  {
+    "name": "AK CRC 5002 Folding Stock (Green)",
+    "id": "ak-crc-5002-folding-stock-green"
+  },
+  {
+    "name": "AK CRC 5002 Stock",
+    "id": "ak-crc-5002-stock",
+    "type": "Stock",
+    "weight": "0.391 kg",
+    "sold_by": "Turncoat R.4 FDE: Loot only Green: Loot only",
+    "buy_price": "$1,120",
+    "manufacturer": "КРУК \"Crook\"",
+    "recoil_control": "+5 %",
+    "ergonomics": "+15 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.391,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 15.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK CRC 5002 Stock (FDE)",
+    "id": "ak-crc-5002-stock-fde"
+  },
+  {
+    "name": "AK CRC 5002 Stock (Green)",
+    "id": "ak-crc-5002-stock-green"
+  },
+  {
+    "name": "AK MOE Stock",
+    "id": "ak-moe-stock",
+    "type": "Stock",
+    "weight": "0.354 kg",
+    "sold_by": "Turncoat R.2 FDE: Loot only",
+    "buy_price": "$272",
+    "manufacturer": "Magpul",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.354,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+6 %",
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "AK MOE Stock (FDE)",
+    "id": "ak-moe-stock-fde"
+  },
+  {
+    "name": "AK PT-1 Stock",
+    "id": "ak-pt-1-stock",
+    "type": "Stock",
+    "weight": "0.48 kg",
+    "sold_by": "Turncoat R.4 Golden Khaki: Loot only",
+    "buy_price": "$765",
+    "manufacturer": "Zenitco",
+    "recoil_control": "+4 %",
+    "ergonomics": "+11 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.48,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 11.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+6 %",
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "AK PT-1 Stock (Golden Khaki)",
+    "id": "ak-pt-1-stock-golden-khaki"
+  },
+  {
+    "name": "AK PT-3 Stock",
+    "id": "ak-pt-3-stock",
+    "type": "Stock",
+    "weight": "0.55 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$935",
+    "manufacturer": "Zenitco",
+    "recoil_control": "+11 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.55,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 11.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+6 %",
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "AK PT-3 Stock (Hunter Team)",
+    "id": "ak-pt-3-stock-hunter-team",
+    "type": "Stock",
+    "weight": "0.55 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "recoil_control": "+11 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.55,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 11.0,
         "unit": "%"
       },
       "ergonomics": {
@@ -62,27 +179,21 @@
     }
   },
   {
-    "name": "AK PT-3 Stock",
-    "id": "ak-pt-3-stock",
+    "name": "AK PT-3 Stock (Jackal Company)",
+    "id": "ak-pt-3-stock-jackal-company",
     "type": "Stock",
-    "weight": "0.550 kg",
+    "weight": "0.55 kg",
     "sold_by": "Loot only",
     "manufacturer": "Zenitco",
-    "recoil_control": "+17 %",
-    "weapon_handling": "+6 %",
+    "recoil_control": "+11 %",
     "ergonomics": "+4 %",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.55,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 17.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 6.0,
+        "value": 11.0,
         "unit": "%"
       },
       "ergonomics": {
@@ -96,31 +207,27 @@
     "id": "ak-zhukov-stock",
     "type": "Stock",
     "weight": "0.425 kg",
-    "sold_by": "Artisan R.3",
-    "buy_price": "$226",
+    "sold_by": "Turncoat R.3 FDE: Loot only",
+    "buy_price": "$391",
     "manufacturer": "Magpul",
-    "recoil_control": "+8 %",
-    "weapon_handling": "+8 %",
+    "recoil_control": "+7 %",
     "ergonomics": "+3 %",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.425,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 8.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 8.0,
+        "value": 7.0,
         "unit": "%"
       },
       "ergonomics": {
         "value": 3.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+8 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "AK Zhukov Stock (FDE)",
@@ -133,7 +240,6 @@
     "weapon_handling": "+8 %",
     "ergonomics": "+3 %",
     "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/ff/Zhukov_Stock%28FDE%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20251130172233",
     "numeric_values": {
       "weight": {
         "value": 0.425,
@@ -157,100 +263,99 @@
     "name": "AK-47/AKM Wooden Stock",
     "id": "ak-47/akm-wooden-stock",
     "type": "Stock",
-    "weight": "0.450 kg",
-    "sold_by": "Artisan R.1",
+    "weight": "0.45 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$187",
     "manufacturer": "Kalashnikov concern",
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
     "numeric_values": {
       "weight": {
         "value": 0.45,
         "unit": "kg"
       },
-      "ergonomics": {
-        "value": 1.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "AK-74M Polymer Stock",
-    "id": "ak-74m-polymer-stock",
-    "type": "Stock",
-    "weight": "0.350 kg kg",
-    "sold_by": "???",
-    "manufacturer": "Kalashnikov Concern",
-    "recoil_control": "+4.0%",
-    "weapon_handling": "+2.0%",
-    "ergonomics": "+3.0%",
-    "size_change_horizontal": "+1",
-    "numeric_values": {
       "recoil_control": {
-        "value": 4.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 2.0,
+        "value": 3.0,
         "unit": "%"
       },
       "ergonomics": {
         "value": 3.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "AK-74M Polymer Stock",
+    "id": "ak-74m-polymer-stock",
+    "type": "Stock",
+    "weight": "0.35 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$187",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.35,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+2.0%",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "AK-74N Wooden Stock",
     "id": "ak-74n-wooden-stock",
     "type": "Stock",
-    "weight": "0.450 kg",
+    "weight": "0.45 kg",
     "sold_by": "Turncoat R.1",
-    "buy_price": "$52",
+    "buy_price": "$170",
     "manufacturer": "Kalashnikov concern",
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.45,
         "unit": "kg"
-      },
-      "ergonomics": {
-        "value": 1.0,
-        "unit": "%"
       }
-    }
+    },
+    "ergonomics": "+1 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "AKMSN Foldable Stock",
     "id": "akmsn-foldable-stock",
     "type": "Stock",
     "weight": "0.372 kg",
-    "sold_by": "Artisan R.2",
-    "buy_price": "$91",
-    "manufacturer": "Kalashnikov Concern",
-    "recoil_control": "-6 %",
-    "weapon_handling": "+4 %",
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/ab/AKMSN_Folding_inspect.png/revision/latest/scale-to-width-down/268?cb=20250718014345",
+    "sold_by": "Turncoat R.2",
+    "buy_price": "$221",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "-4 %",
+    "ergonomics": "+4 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/ff/AKMSN_Foldable_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250718014345",
     "numeric_values": {
       "weight": {
         "value": 0.372,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": -6.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 4.0,
+        "value": -4.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 1.0,
+        "value": 4.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+4 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "AKS-74U Foldable Stock",
@@ -258,114 +363,103 @@
     "type": "Stock",
     "weight": "0.226 kg",
     "sold_by": "Turncoat R.1",
-    "buy_price": "$163",
+    "buy_price": "$187",
     "manufacturer": "Kalashnikov concern",
-    "recoil_control": "+4 %",
-    "weapon_handling": "+2 %",
     "ergonomics": "+2 %",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.226,
         "unit": "kg"
       },
-      "recoil_control": {
-        "value": 4.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 2.0,
-        "unit": "%"
-      },
       "ergonomics": {
         "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "recoil_control": "+4 %",
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "AKS-74U M4 Foldable Stock",
     "id": "aks-74u-m4-foldable-stock",
     "type": "Stock",
-    "weight": "0.290 kg",
-    "sold_by": "Turncoat R.3",
-    "buy_price": "$271",
+    "weight": "0.29 kg",
+    "sold_by": "Loot only",
     "manufacturer": "F.A.B.",
-    "recoil_control": "+6 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+5 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
     "numeric_values": {
       "weight": {
         "value": 0.29,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 6.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
         "value": 2.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 5.0,
+        "value": 8.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "AKS-74U M4 Foldable Stock (Green)",
+    "id": "aks-74u-m4-foldable-stock-green"
   },
   {
     "name": "AR-15 Archangel Low-Profile Buttstock",
     "id": "ar-15-archangel-low-profile-buttstock",
     "type": "Stock",
-    "weight": "0.270 kg",
-    "sold_by": "Gunny R.3",
+    "weight": "0.27 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$816",
     "manufacturer": "Promag Industries",
-    "recoil_control": "+4 %",
-    "weapon_handling": "+6 %",
-    "ergonomics": "+3 %",
+    "recoil_control": "+13 %",
+    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.27,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 4.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 6.0,
+        "value": 13.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 3.0,
+        "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+6 %"
   },
   {
     "name": "AR-15 CTR Stock",
     "id": "ar-15-ctr-stock",
     "type": "Stock",
     "weight": "0.249 kg",
-    "sold_by": "???",
+    "sold_by": "Loot only FDE: Loot only",
     "manufacturer": "Magpul",
-    "recoil_control": "+6 %",
-    "weapon_handling": "+6 %",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
     "numeric_values": {
       "weight": {
         "value": 0.249,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 6.0,
+        "value": 2.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 6.0,
+      "ergonomics": {
+        "value": 8.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+6 %"
   },
   {
     "name": "AR-15 CTR Stock (FDE)",
@@ -392,51 +486,105 @@
     }
   },
   {
+    "name": "AR-15 CTR Stock (Phantom Lance)",
+    "id": "ar-15-ctr-stock-phantom-lance",
+    "type": "Stock",
+    "weight": "0.249 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+14 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.249,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 14.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AR-15 CTR Stock (Serpent Guard)",
+    "id": "ar-15-ctr-stock-serpent-guard",
+    "type": "Stock",
+    "weight": "0.249 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.249,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "AR-15 M401 Nylon Stock",
     "id": "ar-15-m401-nylon-stock",
     "type": "Stock",
-    "weight": "0.600 kg",
+    "weight": "0.6 kg",
     "sold_by": "Gunny R.2",
-    "buy_price": "$89",
+    "buy_price": "$255",
     "manufacturer": "General West",
-    "recoil_control": "+6 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+2 %",
+    "recoil_control": "+2 %",
+    "ergonomics": "+4 %",
     "numeric_values": {
       "weight": {
         "value": 0.6,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 6.0,
+        "value": 2.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 2.0,
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+2 %"
+  },
+  {
+    "name": "AR-15 SOPMOD Stock",
+    "id": "ar-15-sopmod-stock",
+    "type": "Stock",
+    "weight": "0.352 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$408",
+    "manufacturer": "General West",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.352,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
         "unit": "%"
       },
       "ergonomics": {
         "value": 2.0,
         "unit": "%"
       }
-    }
-  },
-  {
-    "name": "AR-15 SOPMOD Stock",
-    "id": "ar-15-sopmod-stock",
-    "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
+    },
     "weapon_handling": "???%",
-    "size_change_horizontal": "???",
-    "numeric_values": {
-      "weight": {
-        "value": 0.352,
-        "unit": "kg"
-      }
-    }
+    "size_change_horizontal": "???"
   },
   {
     "name": "AR-15 SOPMOD Stock (FDE)",
@@ -447,7 +595,6 @@
     "manufacturer": "General West",
     "recoil_control": "+6 %",
     "ergonomics": "+2 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f4/SOPMOD_Stock%28FDE%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617103521",
     "numeric_values": {
       "weight": {
         "value": 0.352,
@@ -468,12 +615,39 @@
     "id": "ar15-moe-stock",
     "type": "Stock",
     "weight": "0.226 kg",
-    "sold_by": "Gunny R.4",
-    "buy_price": "$167",
+    "sold_by": "Gunny R.2 FDE: Loot only",
+    "buy_price": "$289",
+    "manufacturer": "Magpul",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.226,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+6 %"
+  },
+  {
+    "name": "AR15 MOE Stock (FDE)",
+    "id": "ar15-moe-stock-fde"
+  },
+  {
+    "name": "AR15 MOE Stock (Raven Team)",
+    "id": "ar15-moe-stock-raven-team",
+    "type": "Stock",
+    "weight": "0.226 kg",
+    "sold_by": "Loot only",
     "manufacturer": "Magpul",
     "recoil_control": "+15 %",
-    "weapon_handling": "+6 %",
-    "ergonomics": "+4 %",
     "numeric_values": {
       "weight": {
         "value": 0.226,
@@ -482,13 +656,221 @@
       "recoil_control": {
         "value": 15.0,
         "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Chisel Stock",
+    "id": "benelli-m4-chisel-stock",
+    "type": "Stock",
+    "weight": "0.725 kg",
+    "sold_by": "Gunny R.4 FDE: Loot only",
+    "buy_price": "$910",
+    "manufacturer": "General West",
+    "recoil_control": "+2 %",
+    "ergonomics": "+18 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.725,
+        "unit": "kg"
       },
-      "weapon_handling": {
-        "value": 6.0,
+      "recoil_control": {
+        "value": 2.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 4.0,
+        "value": 18.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Chisel Stock (FDE)",
+    "id": "benelli-m4-chisel-stock-fde"
+  },
+  {
+    "name": "Benelli M4 Collapsible Stock",
+    "id": "benelli-m4-collapsible-stock",
+    "type": "Stock",
+    "weight": "0.805 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "General West",
+    "recoil_control": "+3 %",
+    "ergonomics": "+12 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.805,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Collapsible Stock (Riot Echo)",
+    "id": "benelli-m4-collapsible-stock-riot-echo",
+    "type": "Stock",
+    "weight": "0.805 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General West",
+    "recoil_control": "+3 %",
+    "ergonomics": "+12 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.805,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Collapsible Stock FDE",
+    "id": "benelli-m4-collapsible-stock-fde"
+  },
+  {
+    "name": "Benelli M4 Fixed Stock",
+    "id": "benelli-m4-fixed-stock",
+    "type": "Stock",
+    "weight": "0.794 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$410",
+    "manufacturer": "Benelli",
+    "recoil_control": "+15 %",
+    "ergonomics": "-2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.794,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 15.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Fixed Stock (FDE)",
+    "id": "benelli-m4-fixed-stock-fde"
+  },
+  {
+    "name": "Benelli M4 Stock",
+    "id": "benelli-m4-stock",
+    "type": "Stock",
+    "weight": "0.248 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$505",
+    "manufacturer": "Benelli",
+    "recoil_control": "+7 %",
+    "ergonomics": "+7 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.248,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 7.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 7.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Stock (FDE)",
+    "id": "benelli-m4-stock-fde"
+  },
+  {
+    "name": "Benelli M4 Tactical Stock",
+    "id": "benelli-m4-tactical-stock",
+    "type": "Stock",
+    "weight": "0.654 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "General West",
+    "recoil_control": "+12 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.654,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 12.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Tactical Stock (FDE)",
+    "id": "benelli-m4-tactical-stock-fde"
+  },
+  {
+    "name": "Buran's AK-74N Wooden Stock",
+    "id": "burans-ak-74n-wooden-stock",
+    "type": "Stock",
+    "weight": "0.45 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+7 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.45,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 7.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "CQ A1 Buffer Tube",
+    "id": "cq-a1-buffer-tube",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$153",
+    "manufacturer": "Norinco",
+    "recoil_control": "-3 %",
+    "ergonomics": "-3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": -3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": -3.0,
         "unit": "%"
       }
     }
@@ -499,21 +881,22 @@
     "type": "Stock",
     "weight": "0.361 kg",
     "sold_by": "Gunny R.1",
+    "buy_price": "$170",
     "manufacturer": "Norinco",
-    "recoil_control": "-4 %",
-    "ergonomics": "+1 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/fd/CQA1_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614172330",
+    "recoil_control": "-3 %",
+    "ergonomics": "-3 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/57/CQ_A1_Buttstock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614172330",
     "numeric_values": {
       "weight": {
         "value": 0.361,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": -4.0,
+        "value": -3.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 1.0,
+        "value": -3.0,
         "unit": "%"
       }
     }
@@ -522,48 +905,54 @@
     "name": "CTR Cheek Riser",
     "id": "ctr-cheek-riser",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "weight": "0.12 kg",
+    "sold_by": "Gunny R.4 FDE: Loot only",
+    "buy_price": "$306",
+    "manufacturer": "Promag Industries",
+    "recoil_control": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.12,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
+  },
+  {
+    "name": "CTR Cheek Riser (FDE)",
+    "id": "ctr-cheek-riser-fde"
   },
   {
     "name": "DD Adjustable Buttstock",
     "id": "dd-adjustable-buttstock",
     "type": "Stock",
     "weight": "0.227 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Gunny R.3 Black: Loot only",
+    "buy_price": "$408",
     "manufacturer": "Daniel Defense",
-    "recoil_control": "+10 %",
-    "weapon_handling": "+4 %",
-    "ergonomics": "+3 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b3/DD_Buttstock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250613220925",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a5/DD_Adjustable_Buttstock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250613220925",
     "numeric_values": {
       "weight": {
         "value": 0.227,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 10.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 4.0,
+        "value": 8.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 3.0,
+        "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+4 %"
   },
   {
     "name": "DD Adjustable Buttstock (Black)",
@@ -583,17 +972,303 @@
     }
   },
   {
+    "name": "DD Adjustable Buttstock (Silent Watch)",
+    "id": "dd-adjustable-buttstock-silent-watch",
+    "type": "Stock",
+    "weight": "0.227 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Daniel Defense",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.227,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Extended Rubber Butt-Pad",
     "id": "extended-rubber-butt-pad",
     "type": "Stock",
     "weight": "0.087 kg",
-    "sold_by": "Loot Only",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$153",
     "manufacturer": "Magpul",
-    "recoil_control": "+5.0 %",
-    "ergonomics": "+4.0 %",
+    "recoil_control": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.087,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    },
+    "ergonomics": "+4.0 %"
+  },
+  {
+    "name": "Extended Rubber Butt-Pad (Raven Team)",
+    "id": "extended-rubber-butt-pad-raven-team",
+    "type": "Stock",
+    "weight": "0.087 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+6 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.087,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "FAMAS Stock",
+    "id": "famas-stock",
+    "type": "Stock",
+    "weight": "0.5 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "MAS",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.5,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Firebrand's AKS-74U Foldable Stock",
+    "id": "firebrands-aks-74u-foldable-stock",
+    "type": "Stock",
+    "weight": "0.226 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "ergonomics": "+6 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.226,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Clubfoot Stock",
+    "id": "g3-clubfoot-stock",
+    "type": "Stock",
+    "weight": "1.2 kg",
+    "sold_by": "Loot only FDE: Loot only Green: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+15 %",
+    "ergonomics": "-2 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 1.2,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 15.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Clubfoot Stock (FDE)",
+    "id": "g3-clubfoot-stock-fde"
+  },
+  {
+    "name": "G3 Clubfoot Stock (Green)",
+    "id": "g3-clubfoot-stock-green"
+  },
+  {
+    "name": "G3 HDA3 Folding Stock",
+    "id": "g3-hda3-folding-stock",
+    "type": "Stock",
+    "weight": "0.65 kg",
+    "sold_by": "Artisan R.4 FDE: Loot only Green: Loot only",
+    "buy_price": "$985",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+3 %",
+    "ergonomics": "+12 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.65,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 HDA3 Folding Stock (FDE)",
+    "id": "g3-hda3-folding-stock-fde"
+  },
+  {
+    "name": "G3 HDA3 Folding Stock (Green)",
+    "id": "g3-hda3-folding-stock-green"
+  },
+  {
+    "name": "G3 Stock",
+    "id": "g3-stock",
+    "type": "Stock",
+    "weight": "0.8 kg",
+    "sold_by": "Artisan R.3 Black: Loot only FDE: Loot only",
+    "buy_price": "$255",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.8,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Stock (Black)",
+    "id": "g3-stock-black"
+  },
+  {
+    "name": "G3 Stock (FDE)",
+    "id": "g3-stock-fde"
+  },
+  {
+    "name": "G3 Stock Adapter",
+    "id": "g3-stock-adapter",
+    "type": "Stock",
+    "weight": "0.28 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$150",
+    "manufacturer": "Heckler & Koch",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.28,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "G3 Wooden Stock",
+    "id": "g3-wooden-stock",
+    "type": "Stock",
+    "weight": "0.9 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$580",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+7 %",
+    "ergonomics": "+7 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.9,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 7.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 7.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 Folding Stock",
+    "id": "g36-folding-stock",
+    "type": "Stock",
+    "weight": "0.34 kg",
+    "sold_by": "Vulture R.1 FDE: Loot only RAL8K: Loot only",
+    "buy_price": "$319",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.34,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 Folding Stock (FDE)",
+    "id": "g36-folding-stock-fde"
+  },
+  {
+    "name": "G36 Folding Stock (RAL8K)",
+    "id": "g36-folding-stock-ral8k"
+  },
+  {
+    "name": "G36 HDA3 Folding Stock",
+    "id": "g36-hda3-folding-stock",
+    "type": "Stock",
+    "weight": "0.36 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.36,
         "unit": "kg"
       },
       "recoil_control": {
@@ -601,7 +1276,54 @@
         "unit": "%"
       },
       "ergonomics": {
-        "value": 4.0,
+        "value": 1.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 IDZ Convex Stock",
+    "id": "g36-idz-convex-stock",
+    "type": "Stock",
+    "weight": "0.39 kg",
+    "sold_by": "Vulture R.3",
+    "buy_price": "$550",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+6 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.39,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 Retractable Stock",
+    "id": "g36-retractable-stock",
+    "type": "Stock",
+    "weight": "0.375 kg",
+    "sold_by": "Vulture R.3",
+    "buy_price": "$540",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.375,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
         "unit": "%"
       }
     }
@@ -611,7 +1333,8 @@
     "id": "h-s-precision-pro-series-2000",
     "type": "Stock",
     "weight": "1.179 kg",
-    "sold_by": "???",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$544",
     "manufacturer": "Remington",
     "recoil_control": "+6 %",
     "size_change_horizontal": "+2",
@@ -627,36 +1350,438 @@
     }
   },
   {
+    "name": "H-S Precision Pro-Series 2000 (Black)",
+    "id": "h-s-precision-pro-series-2000-black"
+  },
+  {
+    "name": "H-S Precision Pro-Series 2000 (Olive)",
+    "id": "h-s-precision-pro-series-2000-olive"
+  },
+  {
+    "name": "KAC Buffer Tube",
+    "id": "kac-buffer-tube",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$391",
+    "manufacturer": "KAC",
+    "recoil_control": "+6 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "KAC Buffer Tube (Serpent Guard)",
+    "id": "kac-buffer-tube-serpent-guard",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "recoil_control": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M14 EBR Stock",
+    "id": "m14-ebr-stock",
+    "type": "Stock",
+    "weight": "2.3 kg",
+    "sold_by": "Banshee R.4 Grey: Loot only Tan: Loot only",
+    "buy_price": "$2,550",
+    "manufacturer": "SAGE",
+    "recoil_control": "+12 %",
+    "ergonomics": "+3 %",
+    "size_change_horizontal": "+3",
+    "numeric_values": {
+      "weight": {
+        "value": 2.3,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 12.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M14 EBR Stock (Grey)",
+    "id": "m14-ebr-stock-grey"
+  },
+  {
+    "name": "M14 EBR Stock (Tan)",
+    "id": "m14-ebr-stock-tan"
+  },
+  {
+    "name": "M16A1 Buffer Tube",
+    "id": "m16a1-buffer-tube",
+    "type": "Stock",
+    "weight": "0.153 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$153",
+    "manufacturer": "COLT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.153,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M16A1 Stock",
+    "id": "m16a1-stock",
+    "type": "Stock",
+    "weight": "0.375 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$187",
+    "manufacturer": "COLT",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.375,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M1A Pro Mag Archangel Stock",
+    "id": "m1a-pro-mag-archangel-stock",
+    "type": "Stock",
+    "weight": "1.905 kg",
+    "sold_by": "Banshee R.3 FDE: Loot only Olive Drab: Loot only",
+    "buy_price": "$1,020",
+    "manufacturer": "Promag Industries",
+    "recoil_control": "+10 %",
+    "size_change_horizontal": "+3",
+    "numeric_values": {
+      "weight": {
+        "value": 1.905,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M1A Pro Mag Archangel Stock (FDE)",
+    "id": "m1a-pro-mag-archangel-stock-fde"
+  },
+  {
+    "name": "M1A Pro Mag Archangel Stock (Olive Drab)",
+    "id": "m1a-pro-mag-archangel-stock-olive-drab"
+  },
+  {
+    "name": "M1A SOCOM CQB Stock",
+    "id": "m1a-socom-cqb-stock",
+    "type": "Stock",
+    "weight": "1.271 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,190",
+    "manufacturer": "Springfield",
+    "recoil_control": "+5 %",
+    "ergonomics": "+10 %",
+    "size_change_horizontal": "+3",
+    "numeric_values": {
+      "weight": {
+        "value": 1.271,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M1A Stock Walnut Sained Hardwood",
+    "id": "m1a-stock-walnut-sained-hardwood",
+    "type": "Stock",
+    "weight": "1.474 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$646",
+    "manufacturer": "Springfield",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "size_change_horizontal": "+3",
+    "numeric_values": {
+      "weight": {
+        "value": 1.474,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M1A Stock Walnut Sained Hardwood (Black Hawk)",
+    "id": "m1a-stock-walnut-sained-hardwood-black-hawk",
+    "type": "Stock",
+    "weight": "1.474 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Springfield",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "size_change_horizontal": "+3",
+    "numeric_values": {
+      "weight": {
+        "value": 1.474,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M4 Buffer Tube",
+    "id": "m4-buffer-tube",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$306",
+    "manufacturer": "COLT",
+    "recoil_control": "+4 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/7d/M4_Buffer_Tube_inspect.png/revision/latest/scale-to-width-down/268?cb=20240509190115",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M4 Buffer Tube (FDE)",
+    "id": "m4-buffer-tube-fde"
+  },
+  {
+    "name": "M4 Buffer Tube (Phantom Lance)",
+    "id": "m4-buffer-tube-phantom-lance",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "recoil_control": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M4 Buffer Tube (Raven Team)",
+    "id": "m4-buffer-tube-raven-team",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "recoil_control": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M4 Buffer Tube (Silent Watch)",
+    "id": "m4-buffer-tube-silent-watch",
+    "type": "Stock",
+    "weight": "0.108 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "recoil_control": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.108,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M4 Standard Buttstock",
+    "id": "m4-standard-buttstock",
+    "type": "Stock",
+    "weight": "0.361 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$357",
+    "manufacturer": "COLT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.361,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M4 Standard Buttstock (Blackwood Division)",
+    "id": "m4-standard-buttstock-blackwood-division",
+    "type": "Stock",
+    "weight": "0.361 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.361,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "M590 SGA Stock",
     "id": "m590-sga-stock",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "weight": "0.68 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.68,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
+  },
+  {
+    "name": "M590 SGA Stock (FDE)",
+    "id": "m590-sga-stock-fde"
   },
   {
     "name": "M590 Stock",
     "id": "m590-stock",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "weight": "0.64 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Mossberg",
     "numeric_values": {
       "weight": {
         "value": 0.64,
         "unit": "kg"
+      }
+    },
+    "recoil_control": "???%",
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
+  },
+  {
+    "name": "M700 A-5 Rifle Stock",
+    "id": "m700-a-5-rifle-stock",
+    "type": "Stock",
+    "weight": "1 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$816",
+    "manufacturer": "McMillan",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
+    "size_change_horizontal": "+3",
+    "numeric_values": {
+      "weight": {
+        "value": 1.0,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
     }
   },
@@ -664,12 +1789,12 @@
     "name": "M700 Hunter Stock",
     "id": "m700-hunter-stock",
     "type": "Stock",
-    "weight": "1.450 kg",
-    "sold_by": "Banshee R.3",
+    "weight": "1.45 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$935",
     "manufacturer": "Magpul",
-    "recoil_control": "+12 %",
-    "weapon_handling": "+6 %",
-    "ergonomics": "+9 %",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
     "size_change_horizontal": "+2",
     "numeric_values": {
       "weight": {
@@ -677,18 +1802,15 @@
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 12.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 6.0,
+        "value": 8.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 9.0,
+        "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+6 %"
   },
   {
     "name": "M700 Hunter Stock (FDE)",
@@ -708,15 +1830,39 @@
     }
   },
   {
+    "name": "M700 Hunter Stock (Gray Company)",
+    "id": "m700-hunter-stock-gray-company",
+    "type": "Stock",
+    "weight": "1.45 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 1.45,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "M700 MOD*X Stock",
     "id": "m700-mod*x-stock",
     "type": "Stock",
-    "weight": "1.450 kg",
-    "sold_by": "Banshee R.4",
-    "buy_price": "$852",
+    "weight": "1.45 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$1,105",
     "manufacturer": "General West",
-    "recoil_control": "+9 %",
-    "ergonomics": "+10 %",
+    "recoil_control": "+6 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
@@ -724,24 +1870,22 @@
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 9.0,
-        "unit": "%"
-      },
-      "ergonomics": {
-        "value": 10.0,
+        "value": 6.0,
         "unit": "%"
       }
-    }
+    },
+    "ergonomics": "+10 %"
   },
   {
     "name": "M700 Stock",
     "id": "m700-stock",
     "type": "Stock",
     "weight": "1.171 kg",
-    "sold_by": "Banshee R.1",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$442",
     "manufacturer": "Remington",
-    "recoil_control": "+4 %",
-    "ergonomics": "+2 %",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
     "size_change_horizontal": "+2",
     "numeric_values": {
       "weight": {
@@ -749,11 +1893,11 @@
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 4.0,
+        "value": 5.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 2.0,
+        "value": 1.0,
         "unit": "%"
       }
     }
@@ -764,39 +1908,42 @@
     "type": "Stock",
     "weight": "0.476 kg",
     "sold_by": "Gunny R.1",
+    "buy_price": "$136",
     "manufacturer": "Remington",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.476,
         "unit": "kg"
       }
-    }
+    },
+    "size_change_horizontal": "+1"
   },
   {
     "name": "M870 SGA Stock",
     "id": "m870-sga-stock",
     "type": "Stock",
-    "weight": "0.680 kg",
-    "sold_by": "???",
+    "weight": "0.68 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$340",
     "manufacturer": "Magpul",
-    "recoil_control": "+6 %",
-    "weapon_handling": "+6 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
     "numeric_values": {
       "weight": {
         "value": 0.68,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 6.0,
+        "value": 5.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 6.0,
+      "ergonomics": {
+        "value": 5.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+6 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "M870 SGA Stock (FDE)",
@@ -819,57 +1966,56 @@
     "name": "M870 Stock (OD Green)",
     "id": "m870-stock-od-green",
     "type": "Stock",
-    "weight": "0.640 kg",
+    "weight": "0.64 kg",
     "sold_by": "Gunny R.2",
+    "buy_price": "$204",
     "manufacturer": "Hogue Inc.",
-    "recoil_control": "+2 %",
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2d/M870_OD_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306021856",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6a/M870_Stock_%28OD_Green%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306021856",
     "numeric_values": {
       "weight": {
         "value": 0.64,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 2.0,
+        "value": 6.0,
         "unit": "%"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "MCX/MPX Folding Visor Stock",
     "id": "mcx/mpx-folding-visor-stock",
     "type": "Stock",
-    "weight": "0.350 kg",
-    "sold_by": "Loot only",
+    "weight": "0.35 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$935",
     "manufacturer": "SIG Sauer",
-    "recoil_control": "+9 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+3 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+4 %",
+    "ergonomics": "+11 %",
     "numeric_values": {
       "weight": {
         "value": 0.35,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 9.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 2.0,
+        "value": 4.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 3.0,
+        "value": 11.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "MCX/MPX Minimalist Folding Stock",
@@ -877,77 +2023,65 @@
     "type": "Stock",
     "weight": "0.311 kg",
     "sold_by": "Banshee R.4",
-    "buy_price": "$405",
+    "buy_price": "$884",
     "manufacturer": "SIG Sauer",
-    "recoil_control": "+4 %",
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/81/MCX_Min_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620104210",
+    "recoil_control": "+2 %",
+    "ergonomics": "+13 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/07/MCX_MPX_Minimalist_Folding_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620104210",
     "numeric_values": {
       "weight": {
         "value": 0.311,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 4.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
         "value": 2.0,
         "unit": "%"
+      },
+      "ergonomics": {
+        "value": 13.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "MCX/MPX Skel Folding Stock",
     "id": "mcx/mpx-skel-folding-stock",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
     "manufacturer": "SIG Sauer",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "recoil_control": "+3 %",
+    "ergonomics": "+7 %",
     "numeric_values": {
       "weight": {
         "value": 0.3,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 7.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
   },
   {
     "name": "MCX/MPX Standard Folding Stock",
     "id": "mcx/mpx-standard-folding-stock",
     "type": "Stock",
     "weight": "0.385 kg",
-    "sold_by": "Loot only",
-    "manufacturer": "SIG Sauer",
-    "recoil_control": "+6 %",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/8a/MCX_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614023207",
-    "numeric_values": {
-      "weight": {
-        "value": 0.385,
-        "unit": "kg"
-      },
-      "recoil_control": {
-        "value": 6.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "MCX/MPX Telescoping Stock",
-    "id": "mcx/mpx-telescoping-stock",
-    "type": "Stock",
-    "weight": "0.385 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$455",
+    "buy_price": "$408",
     "manufacturer": "SIG Sauer",
     "recoil_control": "+8 %",
-    "ergonomics": "+3 %",
-    "size_change_horizontal": "+1",
+    "ergonomics": "+2 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/3d/MCX_MPX_Standard_Folding_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614023207",
     "numeric_values": {
       "weight": {
         "value": 0.385,
@@ -958,22 +2092,101 @@
         "unit": "%"
       },
       "ergonomics": {
-        "value": 3.0,
+        "value": 2.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
+  },
+  {
+    "name": "MCX/MPX Standard Folding Stock (FDE)",
+    "id": "mcx/mpx-standard-folding-stock-fde"
+  },
+  {
+    "name": "MCX/MPX Telescoping Stock",
+    "id": "mcx/mpx-telescoping-stock",
+    "type": "Stock",
+    "weight": "0.385 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$425",
+    "manufacturer": "SIG Sauer",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.385,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    },
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "MCX/MPX Telescoping Stock (Ghost Nomad)",
+    "id": "mcx/mpx-telescoping-stock-ghost-nomad",
+    "type": "Stock",
+    "weight": "0.385 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SIG Sauer",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.385,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
         "unit": "%"
       }
     }
   },
   {
+    "name": "MOE SL-S Carbine Stock",
+    "id": "moe-sl-s-carbine-stock",
+    "type": "Stock",
+    "weight": "0.377 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$510",
+    "manufacturer": "Norinco",
+    "recoil_control": "+10 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.377,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MOE SL-S Carbine Stock (FDE)",
+    "id": "moe-sl-s-carbine-stock-fde"
+  },
+  {
     "name": "Mosin-Nagant Archangel Stock",
     "id": "mosin-nagant-archangel-stock",
     "type": "Stock",
-    "weight": "1.620 kg",
+    "weight": "1.62 kg",
     "sold_by": "Artisan R.3",
-    "buy_price": "$284",
+    "buy_price": "$935",
     "manufacturer": "Promag Industries",
-    "recoil_control": "+12 %",
-    "weapon_handling": "+4 %",
-    "ergonomics": "+9 %",
+    "recoil_control": "+9 %",
+    "ergonomics": "+1 %",
     "size_change_horizontal": "+2",
     "numeric_values": {
       "weight": {
@@ -981,18 +2194,15 @@
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 12.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 4.0,
+        "value": 9.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 9.0,
+        "value": 1.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+4 %"
   },
   {
     "name": "Mosin-Nagant Folding Stock",
@@ -1000,12 +2210,11 @@
     "type": "Stock",
     "weight": "1.076 kg",
     "sold_by": "Loot only",
-    "manufacturer": "Kalashnikov Concern",
-    "recoil_control": "-8.0%",
-    "weapon_handling": "+4.0%",
-    "ergonomics": "+1.0%",
-    "size_change_horizontal": "???",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/26/Mosin_Stock_F_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307190226",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "-8 %",
+    "ergonomics": "+4 %",
+    "size_change_horizontal": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/85/Mosin-Nagant_Folding_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307190226",
     "numeric_values": {
       "weight": {
         "value": 1.076,
@@ -1015,33 +2224,35 @@
         "value": -8.0,
         "unit": "%"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": 4.0,
         "unit": "%"
-      },
-      "ergonomics": {
-        "value": 1.0,
-        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+4.0%"
   },
   {
     "name": "Mosin-Nagant Wooden Stock (Carbine)",
     "id": "mosin-nagant-wooden-stock-carbine",
     "type": "Stock",
-    "weight": "1.200 kg",
-    "sold_by": "Artisan R.1",
-    "buy_price": "$114",
+    "weight": "1.2 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$340",
     "manufacturer": "Kalashnikov concern",
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+2 %",
+    "ergonomics": "-4 %",
+    "size_change_horizontal": "+2",
     "numeric_values": {
       "weight": {
         "value": 1.2,
         "unit": "kg"
       },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
       "ergonomics": {
-        "value": 1.0,
+        "value": -4.0,
         "unit": "%"
       }
     }
@@ -1050,75 +2261,107 @@
     "name": "Mosin-Nagant Wooden Stock (Rifle)",
     "id": "mosin-nagant-wooden-stock-rifle",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "weight": "1.13 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$357",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+2 %",
+    "size_change_horizontal": "+3",
     "numeric_values": {
       "weight": {
         "value": 1.13,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "???%"
   },
   {
     "name": "Mosin-Nagant Wooden Stock (Sniper)",
     "id": "mosin-nagant-wooden-stock-sniper",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "weight": "1.13 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$442",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
+    "size_change_horizontal": "+3",
     "numeric_values": {
       "weight": {
         "value": 1.13,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "???%"
   },
   {
     "name": "MP5 A2 Stock",
     "id": "mp5-a2-stock",
     "type": "Stock",
     "weight": "0.453 kg",
-    "sold_by": "Gunny R.1",
+    "sold_by": "Gunny R.1 Green: Loot only",
+    "buy_price": "$340",
     "manufacturer": "Heckler & Koch",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
     "numeric_values": {
       "weight": {
         "value": 0.453,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
       }
-    }
+    },
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "MP5 A2 Stock (Green)",
+    "id": "mp5-a2-stock-green"
   },
   {
     "name": "MP5 A3 Stock",
     "id": "mp5-a3-stock",
     "type": "Stock",
     "weight": "0.307 kg",
-    "sold_by": "Gunny R.1",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$340",
     "manufacturer": "Heckler & Koch",
-    "recoil_control": "-2 %",
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+2 %",
+    "ergonomics": "+4 %",
     "numeric_values": {
       "weight": {
         "value": 0.307,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": -2.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
         "value": 2.0,
         "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "MP5/HK33/53 Stock",
@@ -1126,123 +2369,164 @@
     "type": "Stock",
     "weight": "0.455 kg",
     "sold_by": "Gunny R.4",
-    "buy_price": "$448",
+    "buy_price": "$935",
     "manufacturer": "Spuhr",
-    "recoil_control": "+14 %",
-    "weapon_handling": "+1 %",
-    "ergonomics": "+4 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+6 %",
+    "ergonomics": "+9 %",
     "numeric_values": {
       "weight": {
         "value": 0.455,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 14.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 1.0,
+        "value": 6.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 4.0,
+        "value": 9.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+1 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "MP7A1 Retractable Stock",
     "id": "mp7a1-retractable-stock",
     "type": "Stock",
-    "weight": "0.200 kg",
-    "sold_by": "Banshee R.2",
-    "buy_price": "$432",
+    "weight": "0.2 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$595",
     "manufacturer": "Heckler & Koch",
-    "recoil_control": "+4 %",
-    "ergonomics": "+3 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
     "numeric_values": {
       "weight": {
         "value": 0.2,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 4.0,
+        "value": 2.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 3.0,
+        "value": 8.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_horizontal": "+1"
   },
   {
     "name": "MP7A2 Retractable Stock",
     "id": "mp7a2-retractable-stock",
     "type": "Stock",
-    "weight": "0.200 kg",
-    "sold_by": "Loot Only",
+    "weight": "0.2 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$595",
     "manufacturer": "Heckler & Koch",
-    "recoil_control": "+4.0 %",
-    "ergonomics": "+3.0 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
     "numeric_values": {
       "weight": {
         "value": 0.2,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 4.0,
+        "value": 2.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 3.0,
+        "value": 8.0,
+        "unit": "%"
+      }
+    },
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "MP7A2 Retractable Stock (Sentinel Company)",
+    "id": "mp7a2-retractable-stock-sentinel-company",
+    "type": "Stock",
+    "weight": "0.2 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
         "unit": "%"
       }
     }
   },
   {
+    "name": "PRS GEN3 Precision-Adjustable Stock",
+    "id": "prs-gen3-precision-adjustable-stock",
+    "type": "Stock",
+    "weight": "0.788 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$1,020",
+    "manufacturer": "Magpul",
+    "recoil_control": "+15 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.788,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 15.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "PRS GEN3 Precision-Adjustable Stock (FDE)",
+    "id": "prs-gen3-precision-adjustable-stock-fde"
+  },
+  {
     "name": "Ratnik Foldable Stock",
     "id": "ratnik-foldable-stock",
     "type": "Stock",
-    "weight": "0.400 kg",
-    "sold_by": "Artisan R.3",
-    "manufacturer": "Kalashnikov Concern",
-    "recoil_control": "+10 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+5 %",
-    "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c6/Ratnik_Folding_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615191820",
+    "weight": "0.4 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$510",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+4 %",
+    "ergonomics": "+6 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/8e/Ratnik_Foldable_Stock_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615191820",
     "numeric_values": {
       "weight": {
         "value": 0.4,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 10.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 2.0,
+        "value": 4.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 5.0,
+        "value": 6.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "Recoil Reducing Pad",
     "id": "recoil-reducing-pad",
     "type": "Stock",
     "weight": "0.164 kg",
-    "sold_by": "Artisan R.1",
-    "buy_price": "$141",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$102",
     "manufacturer": "Kalashnikov concern",
     "recoil_control": "+2 %",
-    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.164,
@@ -1251,10 +2535,88 @@
       "recoil_control": {
         "value": 2.0,
         "unit": "%"
+      }
+    },
+    "ergonomics": "+2 %"
+  },
+  {
+    "name": "Remington 788 Stock",
+    "id": "remington-788-stock",
+    "type": "Stock",
+    "weight": "1.22 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$272",
+    "manufacturer": "Remington",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 1.22,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Folding Stock",
+    "id": "sa-vz.-58-folding-stock",
+    "type": "Stock",
+    "weight": "0.353 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$204",
+    "manufacturer": "CZ",
+    "recoil_control": "-4 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.353,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": -4.0,
+        "unit": "%"
       },
       "ergonomics": {
-        "value": 2.0,
+        "value": 4.0,
         "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Polymer Stock",
+    "id": "sa-vz.-58-polymer-stock",
+    "type": "Stock",
+    "weight": "0.152 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$170",
+    "manufacturer": "Czech Small Arms, s.r.o.",
+    "recoil_control": "+3 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.152,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Wooden Stock",
+    "id": "sa-vz.-58-wooden-stock",
+    "type": "Stock",
+    "weight": "0.36 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$153",
+    "manufacturer": "CZ",
+    "numeric_values": {
+      "weight": {
+        "value": 0.36,
+        "unit": "kg"
       }
     }
   },
@@ -1264,9 +2626,10 @@
     "type": "Stock",
     "weight": "0.997 kg",
     "sold_by": "Artisan R.3",
+    "buy_price": "$595",
     "manufacturer": "Matador Arms",
     "recoil_control": "+8 %",
-    "weapon_handling": "+5 %",
+    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.997,
@@ -1276,54 +2639,312 @@
         "value": 8.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 5.0,
+      "ergonomics": {
+        "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+5 %"
+  },
+  {
+    "name": "SKS Sabertooth MKII Stock (FDE)",
+    "id": "sks-sabertooth-mkii-stock-fde"
   },
   {
     "name": "SKS Stock",
     "id": "sks-stock",
     "type": "Stock",
-    "weight": "0.760 kg",
+    "weight": "0.76 kg",
     "sold_by": "Artisan R.1",
+    "buy_price": "$255",
     "manufacturer": "Kalashnikov concern",
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.76,
         "unit": "kg"
-      },
-      "ergonomics": {
-        "value": 1.0,
-        "unit": "%"
       }
-    }
+    },
+    "ergonomics": "+1 %",
+    "size_change_horizontal": "+1"
   },
   {
     "name": "SKS Strikeforce TactLite Stock",
     "id": "sks-strikeforce-tactlite-stock",
     "type": "Stock",
-    "weight": "1.260 kg",
+    "weight": "1.26 kg",
     "sold_by": "Artisan R.2",
-    "buy_price": "$206",
+    "buy_price": "$442",
     "manufacturer": "ATI outdoors",
-    "recoil_control": "+4 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+6 %",
-    "size_change_horizontal": "+1",
+    "recoil_control": "+5 %",
+    "ergonomics": "+1 %",
     "numeric_values": {
       "weight": {
         "value": 1.26,
         "unit": "kg"
       },
       "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "SKS Strikeforce TactLite Stock (FDE)",
+    "id": "sks-strikeforce-tactlite-stock-fde"
+  },
+  {
+    "name": "Spuhr G3 Stock",
+    "id": "spuhr-g3-stock",
+    "type": "Stock",
+    "weight": "0.385 kg",
+    "sold_by": "Artisan R.4 FDE: Loot only Green: Loot only",
+    "buy_price": "$980",
+    "manufacturer": "Spuhr",
+    "recoil_control": "+3 %",
+    "ergonomics": "+12 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.385,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Spuhr G3 Stock (FDE)",
+    "id": "spuhr-g3-stock-fde"
+  },
+  {
+    "name": "Spuhr G3 Stock (Green)",
+    "id": "spuhr-g3-stock-green"
+  },
+  {
+    "name": "Spuhr G3 Stock (Zero Hour)",
+    "id": "spuhr-g3-stock-zero-hour",
+    "type": "Stock",
+    "weight": "0.385 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Spuhr",
+    "recoil_control": "+4 %",
+    "ergonomics": "+14 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.385,
+        "unit": "kg"
+      },
+      "recoil_control": {
         "value": 4.0,
         "unit": "%"
       },
-      "weapon_handling": {
+      "ergonomics": {
+        "value": 14.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr Aug Stock",
+    "id": "steyr-aug-stock",
+    "type": "Stock",
+    "weight": "0.907 kg",
+    "sold_by": "Loot only Black: Loot only Tan: Loot only White: Loot only",
+    "manufacturer": "Steyr Arms",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.907,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr AUG Stock (Black)",
+    "id": "steyr-aug-stock-black"
+  },
+  {
+    "name": "Steyr AUG Stock (Desert Storm)",
+    "id": "steyr-aug-stock-desert-storm",
+    "type": "Stock",
+    "weight": "0.907 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Steyr Arms",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 0.907,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr AUG Stock (Tan)",
+    "id": "steyr-aug-stock-tan"
+  },
+  {
+    "name": "Steyr AUG Stock (White)",
+    "id": "steyr-aug-stock-white"
+  },
+  {
+    "name": "SVD Polymer Stock with Grip",
+    "id": "svd-polymer-stock-with-grip",
+    "type": "Stock",
+    "weight": "0.56 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$1,190",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+12 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.56,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 12.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+2 %",
+    "size_change_horizontal": "+1"
+  },
+  {
+    "name": "SVD Wooden Stock with Grip",
+    "id": "svd-wooden-stock-with-grip",
+    "type": "Stock",
+    "weight": "0.46 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$952",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+6 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.46,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
+  },
+  {
+    "name": "UMP APC Folding Stock",
+    "id": "ump-apc-folding-stock",
+    "type": "Stock",
+    "weight": "0.301 kg",
+    "sold_by": "Artisan R.2 FDE: Loot only",
+    "buy_price": "$400",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.301,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "UMP APC Folding Stock (FDE)",
+    "id": "ump-apc-folding-stock-fde"
+  },
+  {
+    "name": "UMP Folding Brace",
+    "id": "ump-folding-brace",
+    "type": "Stock",
+    "weight": "0.312 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.312,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "UMP Folding Brace (FDE)",
+    "id": "ump-folding-brace-fde"
+  },
+  {
+    "name": "UMP Folding Stock",
+    "id": "ump-folding-stock",
+    "type": "Stock",
+    "weight": "0.278 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+2 %",
+    "ergonomics": "+6 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.278,
+        "unit": "kg"
+      },
+      "recoil_control": {
         "value": 2.0,
         "unit": "%"
       },
@@ -1334,68 +2955,87 @@
     }
   },
   {
-    "name": "SVD Polymer Stock with Grip",
-    "id": "svd-polymer-stock-with-grip",
+    "name": "UMP Folding Stock (FDE)",
+    "id": "ump-folding-stock-fde"
+  },
+  {
+    "name": "UMP Stabilizing Brace",
+    "id": "ump-stabilizing-brace",
     "type": "Stock",
-    "weight": "0.560 kg",
-    "sold_by": "Artisan R.4",
-    "buy_price": "$591",
-    "manufacturer": "Kalashnikov concern",
-    "recoil_control": "+17 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+4 %",
-    "size_change_vertical": "+1",
-    "size_change_horizontal": "+1",
+    "weight": "0.265 kg",
+    "sold_by": "Artisan R.2 FDE: Loot only",
+    "buy_price": "$370",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
-        "value": 0.56,
+        "value": 0.265,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 17.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 2.0,
+        "value": 6.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 4.0,
+        "value": 2.0,
         "unit": "%"
       }
     }
   },
   {
-    "name": "SVD Wooden Stock with Grip",
-    "id": "svd-wooden-stock-with-grip",
-    "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
-    "numeric_values": {
-      "weight": {
-        "value": 0.46,
-        "unit": "kg"
-      }
-    }
+    "name": "UMP Stabilizing Brace (FDE)",
+    "id": "ump-stabilizing-brace-fde"
   },
   {
     "name": "Vz. 61 Wire Stock",
     "id": "vz.-61-wire-stock",
     "type": "Stock",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
+    "weight": "0.25 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$136",
+    "manufacturer": "CZ",
+    "recoil_control": "-4 %",
+    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.25,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": -4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "???%",
+    "size_change_horizontal": "???"
+  },
+  {
+    "name": "Yen's M700 Hunter Stock",
+    "id": "yens-m700-hunter-stock",
+    "type": "Stock",
+    "weight": "1.45 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+14 %",
+    "ergonomics": "+1 %",
+    "size_change_horizontal": "+2",
+    "numeric_values": {
+      "weight": {
+        "value": 1.45,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 14.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
     }
   }

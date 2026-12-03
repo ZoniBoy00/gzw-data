@@ -1,13 +1,33 @@
 [
   {
-    "name": "503CU Micro Sight",
-    "id": "503cu-micro-sight",
-    "type": "Collimator",
+    "name": "503CU Micro Sight (Circle 1-Dot Green)",
+    "id": "503cu-micro-sight-circle-1-dot-green",
+    "type": "Colimator",
     "weight": "0.085 kg",
-    "sold_by": "Gunny R.3",
+    "sold_by": "Loot only",
     "manufacturer": "Holosun",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2a/503CU_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615220947",
+    "numeric_values": {
+      "weight": {
+        "value": 0.085,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "503CU Micro Sight (Circle 1-Dot Red)",
+    "id": "503cu-micro-sight-circle-1-dot-red",
+    "type": "Colimator",
+    "weight": "0.085 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$935",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b7/503CU_Micro_Sight_%28Circle_1-Dot_Red%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615220947",
     "numeric_values": {
       "weight": {
         "value": 0.085,
@@ -22,13 +42,58 @@
   {
     "name": "510C Reflex Sight",
     "id": "510c-reflex-sight",
-    "type": "Collimator",
-    "weight": "0.140 kg",
-    "sold_by": "Gunny R.4",
+    "type": "Colimator",
+    "weight": "0.14 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,190",
     "manufacturer": "Holosun",
-    "magnification": "1x",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/05/510C_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615221345",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/47/510C_Reflex_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615221345",
+    "numeric_values": {
+      "weight": {
+        "value": 0.14,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    },
+    "magnification": "1x"
+  },
+  {
+    "name": "510C Reflex Sight (FDE)",
+    "id": "510c-reflex-sight-fde"
+  },
+  {
+    "name": "510C Reflex Sight (Raven Team)",
+    "id": "510c-reflex-sight-raven-team",
+    "type": "Colimator",
+    "weight": "0.14 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/87/510C_Reflex_Sight_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20250729001346",
+    "numeric_values": {
+      "weight": {
+        "value": 0.14,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "510C Reflex Sight (Sentinel Company)",
+    "id": "510c-reflex-sight-sentinel-company",
+    "type": "Colimator",
+    "weight": "0.14 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/87/510C_Reflex_Sight_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20250729001346",
     "numeric_values": {
       "weight": {
         "value": 0.14,
@@ -43,12 +108,35 @@
   {
     "name": "Aimpoint ACRO P-2",
     "id": "aimpoint-acro-p-2",
-    "type": "Collimator",
-    "weight": "0.060 kg",
+    "type": "Colimator",
+    "weight": "0.06 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$1,015",
+    "buy_price": "$1,360",
     "manufacturer": "Aimpoint",
-    "magnification": "1xx",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    },
+    "magnification": "1xx"
+  },
+  {
+    "name": "Aimpoint ACRO P-2 (FDE)",
+    "id": "aimpoint-acro-p-2-fde"
+  },
+  {
+    "name": "Aimpoint ACRO P-2 (Ghost Nomad)",
+    "id": "aimpoint-acro-p-2-ghost-nomad",
+    "type": "Colimator",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Aimpoint",
     "sighting_range": "300m",
     "numeric_values": {
       "weight": {
@@ -64,11 +152,11 @@
   {
     "name": "Aimpoint Micro H-2",
     "id": "aimpoint-micro-h-2",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.093 kg",
-    "sold_by": "Gunny R3",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$1,394",
     "manufacturer": "Aimpoint",
-    "magnification": "1x",
     "sighting_range": "300m",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/43/Aimpoint_Micro_H-2_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227152421",
     "numeric_values": {
@@ -80,20 +168,269 @@
         "value": 300.0,
         "unit": "m"
       }
+    },
+    "magnification": "1x"
+  },
+  {
+    "name": "BelOMO RS-M",
+    "id": "belomo-rs-m",
+    "type": "Colimator",
+    "weight": "0.2 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Belomo",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      }
     }
   },
   {
-    "name": "Aimpoint Micro T-2",
-    "id": "aimpoint-micro-t-2",
-    "type": "Collimator",
-    "weight": "0.084 kg",
-    "sold_by": "Banshee R2",
-    "manufacturer": "Aimpoint",
-    "magnification": "1x",
+    "name": "DP Micro",
+    "id": "dp-micro",
+    "type": "Colimator",
+    "weight": "0.098 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Leupold",
     "sighting_range": "300m",
     "numeric_values": {
       "weight": {
-        "value": 0.084,
+        "value": 0.098,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "DP Micro (Wolf Brigade)",
+    "id": "dp-micro-wolf-brigade",
+    "type": "Colimator",
+    "weight": "0.098 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Leupold",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.098,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun AEMS",
+    "id": "holosun-aems",
+    "type": "Colimator",
+    "weight": "0.11 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,400",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.11,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun AEMS (FDE)",
+    "id": "holosun-aems-fde"
+  },
+  {
+    "name": "Holosun AEMS (FDE, Green Reticle)",
+    "id": "holosun-aems-fde,-green-reticle"
+  },
+  {
+    "name": "Holosun AEMS (FDE, Yellow Reticle)",
+    "id": "holosun-aems-fde,-yellow-reticle"
+  },
+  {
+    "name": "Holosun AEMS (Green Reticle)",
+    "id": "holosun-aems-green-reticle",
+    "type": "Colimator",
+    "weight": "0.11 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.11,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun AEMS (Yellow Reticle)",
+    "id": "holosun-aems-yellow-reticle",
+    "type": "Colimator",
+    "weight": "0.11 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.11,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun ARO EVO SPR",
+    "id": "holosun-aro-evo-spr",
+    "type": "Colimator",
+    "weight": "0.044 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$1,400",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.044,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun ARO EVO SPR (Green Reticle)",
+    "id": "holosun-aro-evo-spr-green-reticle",
+    "type": "Colimator",
+    "weight": "0.044 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.044,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun ARO EVO SPR (Yellow Reticle)",
+    "id": "holosun-aro-evo-spr-yellow-reticle",
+    "type": "Colimator",
+    "weight": "0.044 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.044,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun HE512T",
+    "id": "holosun-he512t",
+    "type": "Colimator",
+    "weight": "0.248 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,250",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.248,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun HE512T (Desert Storm)",
+    "id": "holosun-he512t-desert-storm",
+    "type": "Colimator",
+    "weight": "0.248 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.248,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun HE512T (Green Reticle)",
+    "id": "holosun-he512t-green-reticle",
+    "type": "Colimator",
+    "weight": "0.248 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.248,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Holosun HE512T (Yellow Reticle)",
+    "id": "holosun-he512t-yellow-reticle",
+    "type": "Colimator",
+    "weight": "0.248 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.248,
         "unit": "kg"
       },
       "sighting_range": {
@@ -105,12 +442,11 @@
   {
     "name": "HS507C X2 Reflex Sight",
     "id": "hs507c-x2-reflex-sight",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.045 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$989",
+    "buy_price": "$1,224",
     "manufacturer": "Holosun",
-    "magnification": "2x",
     "sighting_range": "100m",
     "numeric_values": {
       "weight": {
@@ -121,18 +457,19 @@
         "value": 100.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "2x"
   },
   {
     "name": "HWS EXPS2 Holographic Sight (1-Dot)",
     "id": "hws-exps2-holographic-sight-1-dot",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.318 kg",
     "sold_by": "Gunny R.2",
+    "buy_price": "$1,105",
     "manufacturer": "Eotech",
-    "magnification": "1xx",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/85/EXPS2_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615220654",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/12/HWS_EXPS2_Holographic_Sight_%281-Dot%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615220654",
     "numeric_values": {
       "weight": {
         "value": 0.318,
@@ -142,18 +479,39 @@
         "value": 300.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1xx"
   },
   {
     "name": "HWS EXPS2 Holographic Sight (Circle 1-Dot)",
     "id": "hws-exps2-holographic-sight-circle-1-dot",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.318 kg",
-    "sold_by": "???",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$1,105",
     "manufacturer": "Eotech",
-    "magnification": "1x",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/e9/EXPS2_%28Circle_1-Dot%29_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20250729001837",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/12/HWS_EXPS2_Holographic_Sight_%281-Dot%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615220654",
+    "numeric_values": {
+      "weight": {
+        "value": 0.318,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    },
+    "magnification": "1x"
+  },
+  {
+    "name": "HWS EXPS2 Holographic Sight (FDE, Circle 2-Dot)",
+    "id": "hws-exps2-holographic-sight-fde,-circle-2-dot",
+    "type": "Colimator",
+    "weight": "0.318 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Eotech",
+    "sighting_range": "300m",
     "numeric_values": {
       "weight": {
         "value": 0.318,
@@ -164,29 +522,17 @@
         "unit": "m"
       }
     }
-  },
-  {
-    "name": "HWS EXPS2 Holographic Sight (Circle 2-Dot) (FDE)",
-    "id": "hws-exps2-holographic-sight-circle-2-dot-fde",
-    "type": "Collimator",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "EOTECH",
-    "weapon_handling": "??? %",
-    "magnification": "1xx",
-    "sighting_range": "???m"
   },
   {
     "name": "HWS EXPS3 Holographic Sight (Circle 1-Dot)",
     "id": "hws-exps3-holographic-sight-circle-1-dot",
-    "type": "Collimator",
-    "weight": ".318 kg",
+    "type": "Colimator",
+    "weight": "0.318 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$1,043",
-    "manufacturer": "EOTECH",
-    "magnification": "1x",
+    "buy_price": "$1,360",
+    "manufacturer": "Eotech",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/59/EXPS3_inspect.png/revision/latest?cb=20240509143204",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/e3/HWS_EXPS3_Holographic_Sight_%28Circle_1-Dot%29_inspect.png/revision/latest?cb=20240509143204",
     "numeric_values": {
       "weight": {
         "value": 0.318,
@@ -196,18 +542,18 @@
         "value": 300.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1x"
   },
   {
     "name": "HWS EXPS3 Holographic Sight (Circle 2-Dot)",
     "id": "hws-exps3-holographic-sight-circle-2-dot",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.318 kg",
     "sold_by": "Loot only",
     "manufacturer": "Eotech",
-    "magnification": "1xx",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/35/EXPS3_%28Circle_2-Dot%29_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227153514",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/e3/HWS_EXPS3_Holographic_Sight_%28Circle_1-Dot%29_inspect.png/revision/latest?cb=20240509143204",
     "numeric_values": {
       "weight": {
         "value": 0.318,
@@ -217,17 +563,20 @@
         "value": 300.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1xx"
+  },
+  {
+    "name": "HWS EXPS3 Holographic Sight (Tan, Circle 1-Dot)",
+    "id": "hws-exps3-holographic-sight-tan,-circle-1-dot"
   },
   {
     "name": "Kobra EKP-1S-03 Red Dot Sight",
     "id": "kobra-ekp-1s-03-red-dot-sight",
-    "type": "Collimator",
-    "weight": "0.410 kg",
-    "sold_by": "Turncoat R.2",
-    "buy_price": "$678",
+    "type": "Colimator",
+    "weight": "0.41 kg",
+    "sold_by": "Loot only",
     "manufacturer": "Kobra Axion",
-    "magnification": "1xx",
     "sighting_range": "300m",
     "numeric_values": {
       "weight": {
@@ -238,21 +587,83 @@
         "value": 300.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1xx"
   },
   {
     "name": "Kobra EKP-8-18 Red Dot Sight",
     "id": "kobra-ekp-8-18-red-dot-sight",
-    "type": "Collimator",
-    "weight": "0.410 kg",
-    "sold_by": "Loot only",
+    "type": "Colimator",
+    "weight": "0.41 kg",
+    "sold_by": "Turncoat R.2",
+    "buy_price": "$680",
     "manufacturer": "Kobra Axion",
-    "magnification": "1x",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c4/EKP-8-18_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227152926",
     "numeric_values": {
       "weight": {
         "value": 0.41,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    },
+    "magnification": "1x",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c4/EKP-8-18_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227152926"
+  },
+  {
+    "name": "Laugo Arms Red Dot",
+    "id": "laugo-arms-red-dot",
+    "type": "Colimator",
+    "weight": "0.045 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Laugo Arms",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "LCO Pro F2",
+    "id": "lco-pro-f2",
+    "type": "Colimator",
+    "weight": "0.203 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,250",
+    "manufacturer": "Leupold",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.203,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "LCO Pro F2 (Riot Echo)",
+    "id": "lco-pro-f2-riot-echo",
+    "type": "Colimator",
+    "weight": "0.203 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Leupold",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.203,
         "unit": "kg"
       },
       "sighting_range": {
@@ -264,13 +675,13 @@
   {
     "name": "Micro T-1 Red Dot Sight",
     "id": "micro-t-1-red-dot-sight",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.086 kg",
-    "sold_by": "Gunny R.2",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$1,020",
     "manufacturer": "Aimpoint",
-    "magnification": "1xx",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/7a/T-1_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616004427",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/07/Micro_T-1_Red_Dot_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616004427",
     "numeric_values": {
       "weight": {
         "value": 0.086,
@@ -280,16 +691,17 @@
         "value": 300.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1xx"
   },
   {
     "name": "Micro T-2 Red Dot Sight",
     "id": "micro-t-2-red-dot-sight",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.084 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$1,020",
     "manufacturer": "Aimpoint",
-    "magnification": "2x",
     "sighting_range": "300m",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/88/Micro_T-2_Red_Dot_Sight_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227152607",
     "numeric_values": {
@@ -301,18 +713,37 @@
         "value": 300.0,
         "unit": "m"
       }
+    },
+    "magnification": "2x"
+  },
+  {
+    "name": "Micro T-2 Red Dot Sight (FDE)",
+    "id": "micro-t-2-red-dot-sight-fde"
+  },
+  {
+    "name": "NPZ PK-4",
+    "id": "npz-pk-4",
+    "type": "Colimator",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      }
     }
   },
   {
     "name": "OKP7 Red Dot Sight",
     "id": "okp7-red-dot-sight",
-    "type": "Collimator",
-    "weight": "0.340 kg",
-    "sold_by": "Artisan R.2",
+    "type": "Colimator",
+    "weight": "0.34 kg",
+    "sold_by": "Turncoat R.2",
+    "buy_price": "$850",
     "manufacturer": "General East",
-    "magnification": "1xx",
     "sighting_range": "300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f2/OKP7_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20251114142042",
     "numeric_values": {
       "weight": {
         "value": 0.34,
@@ -322,17 +753,38 @@
         "value": 300.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1xx",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f2/OKP7_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20251114142042"
   },
   {
     "name": "Pilad P1x42 Red Dot Sight",
     "id": "pilad-p1x42-red-dot-sight",
-    "type": "Collimator",
-    "weight": "0.160 kg",
-    "sold_by": "???",
+    "type": "Colimator",
+    "weight": "0.16 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$1,190",
     "manufacturer": "VOMZ",
-    "weapon_handling": "??? %",
-    "magnification": "1xx",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.16,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    },
+    "magnification": "1xx"
+  },
+  {
+    "name": "Pilad P1x42 Red Dot Sight (Jackal Company)",
+    "id": "pilad-p1x42-red-dot-sight-jackal-company",
+    "type": "Colimator",
+    "weight": "0.16 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "VOMZ",
     "sighting_range": "300m",
     "numeric_values": {
       "weight": {
@@ -346,35 +798,13 @@
     }
   },
   {
-    "name": "Pilad Р2.5х24L Brevis Assault Scope",
-    "id": "pilad-р2.5х24l-brevis-assault-scope",
-    "type": "Collimator",
-    "weight": "0.290 kg",
-    "sold_by": "Turncoat R.2",
-    "buy_price": "$468",
-    "manufacturer": "VOMZ",
-    "magnification": "2.5xx",
-    "sighting_range": "600m",
-    "numeric_values": {
-      "weight": {
-        "value": 0.29,
-        "unit": "kg"
-      },
-      "sighting_range": {
-        "value": 600.0,
-        "unit": "m"
-      }
-    }
-  },
-  {
     "name": "PK-01 VS Red Dot Sight",
     "id": "pk-01-vs-red-dot-sight",
-    "type": "Collimator",
-    "weight": "0.900 kg",
-    "sold_by": "Artisan R.2",
-    "buy_price": "$386",
+    "type": "Colimator",
+    "weight": "0.9 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$731",
     "manufacturer": "Belomo",
-    "magnification": "2x",
     "sighting_range": "300m",
     "numeric_values": {
       "weight": {
@@ -385,17 +815,112 @@
         "value": 300.0,
         "unit": "m"
       }
+    },
+    "magnification": "2x"
+  },
+  {
+    "name": "Razor AMG UH-1 Gen II",
+    "id": "razor-amg-uh-1-gen-ii",
+    "type": "Colimator",
+    "weight": "0.328 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Vortex optics",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.328,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Razor AMG UH-1 Gen II (Blackwood Division)",
+    "id": "razor-amg-uh-1-gen-ii-blackwood-division",
+    "type": "Colimator",
+    "weight": "0.328 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Vortex optics",
+    "sighting_range": "300m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.328,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "RMR Type 2 Red Dot Sight",
+    "id": "rmr-type-2-red-dot-sight",
+    "type": "Colimator",
+    "weight": "0.034 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,275",
+    "manufacturer": "Trijicon",
+    "sighting_range": "200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.034,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 200.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Trijicon MRO",
+    "id": "trijicon-mro",
+    "type": "Colimator",
+    "weight": "0.173 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$1,700",
+    "manufacturer": "Trijicon",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.173,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Valday PK122",
+    "id": "valday-pk122",
+    "type": "Colimator",
+    "weight": "0.298 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.298,
+        "unit": "kg"
+      }
     }
   },
   {
     "name": "Viper Red Dot Sight",
     "id": "viper-red-dot-sight",
-    "type": "Collimator",
+    "type": "Colimator",
     "weight": "0.031 kg",
     "sold_by": "Banshee R.2",
-    "buy_price": "$578",
+    "buy_price": "$850",
     "manufacturer": "Vortex optics",
-    "magnification": "1xx",
     "sighting_range": "100m",
     "numeric_values": {
       "weight": {
@@ -406,6 +931,7 @@
         "value": 100.0,
         "unit": "m"
       }
-    }
+    },
+    "magnification": "1xx"
   }
 ]

@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Aimpoint 3X-P Magnifier",
+    "id": "aimpoint-3x-p-magnifier",
+    "type": "Magnifier",
+    "weight": "0.203 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$1,360",
+    "manufacturer": "Aimpoint",
+    "magnification": "1x - 3xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.203,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Eotech G33 Magnifier",
+    "id": "eotech-g33-magnifier",
+    "type": "Magnifier",
+    "weight": "0.221 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$1,360",
+    "manufacturer": "Eotech",
+    "magnification": "1x - 3xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.221,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Eotech G33 Magnifier (Tan)",
+    "id": "eotech-g33-magnifier-tan"
+  },
+  {
+    "name": "Eotech G45 Magnifier",
+    "id": "eotech-g45-magnifier",
+    "type": "Magnifier",
+    "weight": "0.269 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Eotech",
+    "magnification": "1x - 5xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.269,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Eotech G45 Magnifier (Tan)",
+    "id": "eotech-g45-magnifier-tan"
+  },
+  {
+    "name": "HM6X Magnifier",
+    "id": "hm6x-magnifier",
+    "type": "Magnifier",
+    "weight": "0.328 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "magnification": "1x - 6xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.328,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "HM6X Magnifier (Blackwood Division)",
+    "id": "hm6x-magnifier-blackwood-division",
+    "type": "Magnifier",
+    "weight": "0.328 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "magnification": "1x - 6xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.328,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "HM6X Magnifier (Desert Storm)",
+    "id": "hm6x-magnifier-desert-storm",
+    "type": "Magnifier",
+    "weight": "0.328 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Holosun",
+    "magnification": "1x - 6xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.328,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "JULIET4 4X Magnifier",
+    "id": "juliet4-4x-magnifier",
+    "type": "Magnifier",
+    "weight": "0.354 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "SIG Sauer",
+    "magnification": "1x - 4xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.354,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "JULIET4 4X Magnifier (FDE)",
+    "id": "juliet4-4x-magnifier-fde"
+  }
+]

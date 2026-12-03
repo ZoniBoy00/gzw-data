@@ -313,6 +313,15 @@
     "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
   },
   {
+    "name": "Controlled Substances",
+    "id": "controlled-substances",
+    "vendor": "Handshake",
+    "location": "Ground Zero",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
+    "briefing": "An old source from Lakevale Sanctuary may have uncovered something important before suddenly going silent. Investigate the nurse's accommodations, follow the trail she left behind, and uncover what is really happening inside the asylum. Report your findings to Handshake..",
+    "objectives": "Ensure your survival Investigate the nurse's accommodations at Lakevale Sanctuary Search the nurse's accommodations for hidden intel Read the nurse's journal and report your findings Search Dr. Khae's office for intel ... ..."
+  },
+  {
     "name": "Covert Research",
     "id": "covert-research",
     "vendor": "Lab Rat",
@@ -363,9 +372,10 @@
     "name": "Deal of the Century",
     "id": "deal-of-the-century",
     "vendor": "Banshee",
+    "task_type": "Side Task",
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
-    "briefing": "Ah, it's good to see you again. Listen, do you remember the Jets and how shitty they looked? I can't stop thinking about them. You see, I've heard some interesting rumors about a deal to modernize the Lamangese air forces... well, and the description you brought doesn't add up. I'm really curious. I want you to go to Fort Narith Air Control Tower and look for documents that might shed some light on this mystery. It is obvious that someone fucked up... be it on purpose or by mistake we better find out. You know how it is in this business; every bit of dirt matters, and if I could get my hands on some... You know what? I had a good enough tough-guy reason prepared, but fuck it. Let's start with a clean slate. This is probably a hard pill to swallow, but I'm an Interpol agent named James Miller, and I'm not looking for this kind of Information because I want to blackmail people, but because I want to arrest them. In fact, everything you've done for me has been for the greater good. I've checked your background and tested you enough times to make an educated decision; you won't rat me out. It's not in your nature. You keep quiet when it comes to your clients. I would really appreciate it if you would help me find enough evidence to take down the big shots that are exploiting this country. Ah, it's good to see you again. Listen, do you remember the Jets and how shitty they looked? I can't stop thinking about them. You see, I've heard some interesting rumors about a deal to modernize the Lamangese air forces... well, and the description you brought doesn't add up. I'm really curious. I want you to go to Fort Narith Air Control Tower and look for documents that might shed some light on this mystery. It is obvious that someone fucked up... be it on purpose or by mistake we better find out. You know how it is in this business; every bit of dirt matters, and if I could get my hands on some... You know what? I had a good enough tough-guy reason prepared, but fuck it. Let's start with a clean slate. This is probably a hard pill to swallow, but I'm an Interpol agent named James Miller, and I'm not looking for this kind of Information because I want to blackmail people, but because I want to arrest them. In fact, everything you've done for me has been for the greater good. I've checked your background and tested you enough times to make an educated decision; you won't rat me out. It's not in your nature. You keep quiet when it comes to your clients. I would really appreciate it if you would help me find enough evidence to take down the big shots that are exploiting this country.",
+    "briefing": "Investigate the Fort Narith air control tower for documents related to the purchase of fighter jets by the LAF. Secure any relevant records, then report your findings to Banshee",
     "objectives": "Retrieve the evidence and report back to Banshee Locate the Evidence Locate the Evidence"
   },
   {
@@ -1270,7 +1280,7 @@
     "name": "Market Research III",
     "id": "market-research-iii",
     "vendor": "Vulture",
-    "location": "[Blue Lagoon]]",
+    "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
     "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"

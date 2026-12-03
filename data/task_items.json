@@ -1,50 +1,12 @@
 [
   {
-    "name": "Appeal to the Rebels",
-    "id": "appeal-to-the-rebels",
-    "weight": "0.01 kg",
-    "grid_size": "1x1",
-    "weight_source": "gzwitems.com",
-    "numeric_values": {
-      "weight": {
-        "value": 0.01,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "Army Codebook",
-    "id": "army-codebook",
-    "weight": "0.300kg",
-    "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/de/Army_Codebook_icon.png/revision/latest/scale-to-width-down/46?cb=20250128181133",
-    "numeric_values": {
-      "weight": {
-        "value": 0.3,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "Arrest Warrant",
-    "id": "arrest-warrant",
-    "weight": "0.05 kg",
-    "grid_size": "1x1",
-    "weight_source": "gzwitems.com",
-    "numeric_values": {
-      "weight": {
-        "value": 0.05,
-        "unit": "kg"
-      }
-    }
-  },
-  {
     "name": "Artisan's Toolbox",
     "id": "artisans-toolbox",
-    "weight": "5.000kg",
+    "type": "Task Item",
+    "weight": "5kg",
     "grid_size": "2x2",
+    "sell_price": "$0",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/65/Artisan%27s_Toolbox_inspect.png/revision/latest/scale-to-width-down/268?cb=20240505170209",
-    "grid_size_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 5.0,
@@ -55,10 +17,11 @@
   {
     "name": "Avian Tissue Samples",
     "id": "avian-tissue-samples",
-    "type": "Tool",
-    "weight": "0.100kg",
+    "type": "Task Item",
+    "weight": "0.1kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
+    "sell_price": "$0",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/56/Avian_Tissue_Samples_inspect.png/revision/latest?cb=20250621182759",
     "numeric_values": {
       "weight": {
         "value": 0.1,
@@ -67,28 +30,29 @@
     }
   },
   {
-    "name": "Blue Lagoon Intel",
-    "id": "blue-lagoon-intel",
-    "weight": "0.1 kg",
+    "name": "Biological Samples",
+    "id": "biological-samples",
+    "type": "Task Item",
+    "weight": "0.05kg",
     "grid_size": "1x1",
-    "weight_source": "gzwitems.com",
+    "sell_price": "$0",
     "numeric_values": {
       "weight": {
-        "value": 0.1,
+        "value": 0.05,
         "unit": "kg"
       }
     }
   },
   {
-    "name": "Box of Food Supplies",
-    "id": "box-of-food-supplies",
-    "type": "Tool",
-    "weight": "2kg",
-    "grid_size": "2x2",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ea/Box_of_Supplies_inspect.png/revision/latest/scale-to-width-down/268?cb=20250503151433",
+    "name": "Biological Samples (Lethal Dose)",
+    "id": "biological-samples-lethal-dose",
+    "type": "Task Item",
+    "weight": "0.1kg",
+    "grid_size": "1x1",
+    "sell_price": "$0",
     "numeric_values": {
       "weight": {
-        "value": 2.0,
+        "value": 0.1,
         "unit": "kg"
       }
     }
@@ -110,13 +74,57 @@
   {
     "name": "Box of Passports",
     "id": "box-of-passports",
-    "weight": "1.5 kg",
+    "type": "Task Item",
+    "weight": "1.5kg",
     "grid_size": "2x2",
-    "weight_source": "gzwitems.com",
-    "grid_size_source": "gzwitems.com",
+    "sell_price": "$0",
     "numeric_values": {
       "weight": {
         "value": 1.5,
+        "unit": "kg"
+      }
+    },
+    "weight_source": "gzwitems.com"
+  },
+  {
+    "name": "Box of Supplies",
+    "id": "box-of-supplies",
+    "type": "Task Item",
+    "weight": "2kg",
+    "grid_size": "2x2",
+    "sell_price": "$15",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ea/Box_of_Supplies_inspect.png/revision/latest/scale-to-width-down/268?cb=20250503151433",
+    "numeric_values": {
+      "weight": {
+        "value": 2.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "BR-417 Analysis Data Drive",
+    "id": "br-417-analysis-data-drive",
+    "type": "Task Item",
+    "weight": "0.3kg",
+    "grid_size": "1x1",
+    "sell_price": "$0",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6e/BR-417_Analysis_Data_Drive_icon.png/revision/latest/scale-to-width-down/53?cb=20261113153802",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "BR-417 Hardware Key",
+    "id": "br-417-hardware-key",
+    "type": "Task Item",
+    "weight": "0.1kg",
+    "grid_size": "1x1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
         "unit": "kg"
       }
     }
@@ -124,8 +132,10 @@
   {
     "name": "Briefcase",
     "id": "briefcase",
-    "weight": "5.000kg",
+    "type": "Task Item",
+    "weight": "5kg",
     "grid_size": "2x2",
+    "sell_price": "$150",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/7b/Briefcase_inspect.png/revision/latest/scale-to-width-down/268?cb=20240505154632",
     "numeric_values": {
       "weight": {
@@ -137,12 +147,29 @@
   {
     "name": "Bunker Computer Data",
     "id": "bunker-computer-data",
-    "weight": "0.050kg",
+    "type": "Task Item",
+    "weight": "0.05kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/12/Bunker_Computer_Data_icon.png/revision/latest/scale-to-width-down/48?cb=20260403235658",
+    "sell_price": "$15",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/12/Bunker_Computer_Data_icon.png/revision/latest/scale-to-width-down/54?cb=20260403235658",
     "numeric_values": {
       "weight": {
         "value": 0.05,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Camera Wiretap",
+    "id": "camera-wiretap",
+    "type": "Task Item",
+    "weight": "0.01kg",
+    "grid_size": "1x1",
+    "sell_price": "$45",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1a/Camera_Wiretap_inspect.png/revision/latest/scale-to-width-down/268?cb=20250508234029",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
         "unit": "kg"
       }
     }
@@ -150,70 +177,64 @@
   {
     "name": "Case with a Revolver",
     "id": "case-with-a-revolver",
-    "weight": "2 kg",
+    "type": "Task Item",
+    "weight": "2kg",
     "grid_size": "2x2",
-    "weight_source": "gzwitems.com",
+    "sell_price": "$128",
     "numeric_values": {
       "weight": {
         "value": 2.0,
         "unit": "kg"
       }
-    }
+    },
+    "weight_source": "gzwitems.com"
   },
   {
     "name": "Client's Passport",
     "id": "clients-passport",
-    "weight": "0.05 kg",
+    "type": "Task Item",
+    "weight": "0.05kg",
     "grid_size": "1x1",
-    "weight_source": "gzwitems.com",
+    "sell_price": "$0",
     "numeric_values": {
       "weight": {
         "value": 0.05,
         "unit": "kg"
       }
-    }
+    },
+    "weight_source": "gzwitems.com"
   },
   {
     "name": "Client's Phone",
     "id": "clients-phone",
-    "weight": "0.3 kg",
+    "type": "Task Item",
+    "weight": "0.3kg",
     "grid_size": "1x1",
+    "sell_price": "$128",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6e/Client%27s_Phone_inspect.png/revision/latest/scale-to-width-down/268?cb=20250503115550",
-    "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.3,
         "unit": "kg"
       }
-    }
-  },
-  {
-    "name": "Commander Details Folder",
-    "id": "commander-details-folder",
-    "weight": "0.1 kg",
-    "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/84/Commander_Details_Folder_icon.png/revision/latest/scale-to-width-down/47?cb=20250210124703",
-    "weight_source": "gzwitems.com",
-    "numeric_values": {
-      "weight": {
-        "value": 0.1,
-        "unit": "kg"
-      }
-    }
+    },
+    "weight_source": "gzwitems.com"
   },
   {
     "name": "Compromising Materials",
     "id": "compromising-materials",
-    "weight": "0.01 kg",
+    "type": "Task Item",
+    "weight": "0.01kg",
     "grid_size": "1x1",
+    "sell_price": "$0",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/4b/Compromising_Materials_inspect.png/revision/latest/scale-to-width-down/268?cb=20260630032203",
-    "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.01,
         "unit": "kg"
       }
-    }
+    },
+    "weight_source": "gzwitems.com"
   },
   {
     "name": "Convict's Notepad",
@@ -388,14 +409,14 @@
     "id": "fn-infirmary-samples",
     "weight": "0.1 kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
     "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       }
-    }
+    },
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759"
   },
   {
     "name": "Goodbye Letter",
@@ -429,14 +450,14 @@
     "id": "ground-samples",
     "weight": "0.1 kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
     "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       }
-    }
+    },
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759"
   },
   {
     "name": "Guest List",
@@ -470,14 +491,14 @@
     "id": "hp-bio-samples",
     "weight": "0.1 kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
     "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       }
-    }
+    },
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759"
   },
   {
     "name": "Industrial Air Filter",
@@ -1268,14 +1289,14 @@
     "id": "unlra-bio-samples",
     "weight": "0.1 kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
     "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       }
-    }
+    },
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759"
   },
   {
     "name": "UNLRA Details",
@@ -1350,14 +1371,14 @@
     "id": "unlra-peacekeeper-bio-samples",
     "weight": "0.1 kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
     "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       }
-    }
+    },
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759"
   },
   {
     "name": "UNLRA USB Drive",
@@ -1406,13 +1427,13 @@
     "type": "Tool",
     "weight": "0.100kg",
     "grid_size": "1x1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       }
-    }
+    },
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/HP_Bio_Samples_inspect.png/revision/latest?cb=20250621182759"
   },
   {
     "name": "Weird book",

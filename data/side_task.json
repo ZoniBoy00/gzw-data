@@ -588,7 +588,7 @@
     "name": "Market Research III",
     "id": "market-research-iii",
     "vendor": "Vulture",
-    "location": "[Blue Lagoon]]",
+    "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
     "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"

@@ -4,17 +4,18 @@
     "id": "ade-advanced-red-laser",
     "type": "Tactical Device",
     "weight": "0.032 kg",
-    "sold_by": "Gunny R.2",
-    "manufacturer": "ADE Advanced Optics",
-    "weapon_handling": "-1 %",
-    "modes": "Red laser",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/87/ADE_Laser_inspect.png/revision/latest/scale-to-width-down/268?cb=20250530015732",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$250",
+    "manufacturer": "Ade Advanced Optics",
+    "ergonomics": "-1 %",
+    "modes": "Laser",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/37/ADE_Advanced_Red_Laser_inspect.png/revision/latest/scale-to-width-down/268?cb=20250530015732",
     "numeric_values": {
       "weight": {
         "value": 0.032,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -1.0,
         "unit": "%"
       }
@@ -28,12 +29,38 @@
     "sold_by": "Banshee R.2",
     "buy_price": "$900",
     "manufacturer": "Steiner",
-    "modes": "Red Laser IR Laser",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/88/DBAL-I2.png/revision/latest/scale-to-width-down/268?cb=20260513195512",
+    "ergonomics": "-3 %",
+    "modes": "IR Laser Laser",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/DBAL-I2_inspect.png/revision/latest/scale-to-width-down/268?cb=20260513195512",
     "numeric_values": {
       "weight": {
         "value": 0.227,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MAWL-C1",
+    "id": "mawl-c1",
+    "type": "Tactical Device",
+    "weight": "0.294 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$2,500",
+    "manufacturer": "B.E. Meyers & Co., Inc.",
+    "ergonomics": "-8 %",
+    "modes": "Laser IR Laser Flashlight IR",
+    "numeric_values": {
+      "weight": {
+        "value": 0.294,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
       }
     }
   },
@@ -45,15 +72,15 @@
     "sold_by": "Gunny R.2",
     "buy_price": "$350",
     "manufacturer": "NcStar",
-    "weapon_handling": "-1 %",
-    "modes": "Green laser",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/96/NcStar_Laser_inspect.png/revision/latest/scale-to-width-down/267?cb=20250530022219",
+    "ergonomics": "-1 %",
+    "modes": "Laser",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/3f/NcStar_Compact_Green_Laser_inspect.png/revision/latest/scale-to-width-down/267?cb=20250530022219",
     "numeric_values": {
       "weight": {
         "value": 0.093,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -1.0,
         "unit": "%"
       }
@@ -68,7 +95,7 @@
     "buy_price": "$200",
     "manufacturer": "NcStar",
     "modes": "Flashlight",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/06/NcStar_Light_inspect.png/revision/latest/scale-to-width-down/268?cb=20250530002005",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/30/NcStar_LED_FlashLight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250530002005",
     "numeric_values": {
       "weight": {
         "value": 0.085,
@@ -77,17 +104,85 @@
     }
   },
   {
+    "name": "Olight Odin",
+    "id": "olight-odin",
+    "type": "Tactical Device",
+    "weight": "0.29 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$650",
+    "manufacturer": "Olight",
+    "ergonomics": "-4 %",
+    "modes": "Flashlight",
+    "numeric_values": {
+      "weight": {
+        "value": 0.29,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Steiner AN/PEQ-15A DBAL-A2",
     "id": "steiner-an/peq-15a-dbal-a2",
     "type": "Tactical Device",
     "weight": "0.227 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$1,900",
     "manufacturer": "Steiner",
-    "modes": "Red Laser IR Laser IR Illuminator",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2a/AN-PEQ-15A_inspect.png/revision/latest/scale-to-width-down/268?cb=20250718014659",
+    "ergonomics": "-4 %",
+    "modes": "Laser IR Laser Flashlight IR",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5a/Steiner_AN_PEQ-15A_DBAL-A2_inspect.png/revision/latest/scale-to-width-down/268?cb=20250718014659",
     "numeric_values": {
       "weight": {
         "value": 0.227,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steiner AN/PEQ-15A DBAL-A2 (Riot Echo)",
+    "id": "steiner-an/peq-15a-dbal-a2-riot-echo",
+    "type": "Tactical Device",
+    "weight": "0.227 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Steiner",
+    "ergonomics": "-2 %",
+    "modes": "Laser IR Laser Flashlight IR",
+    "numeric_values": {
+      "weight": {
+        "value": 0.227,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steiner AN/PEQ-15A DBAL-A2 (Serpent Guard)",
+    "id": "steiner-an/peq-15a-dbal-a2-serpent-guard",
+    "type": "Tactical Device",
+    "weight": "0.227 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Steiner",
+    "ergonomics": "-2 %",
+    "modes": "Laser IR Laser Flashlight IR",
+    "numeric_values": {
+      "weight": {
+        "value": 0.227,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
       }
     }
   },
@@ -96,32 +191,103 @@
     "id": "steiner-cqbl-1",
     "type": "Tactical Device",
     "weight": "0.159 kg",
-    "sold_by": "Gunny R.2 and Banshee R.3",
-    "buy_price": "$964",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$1,400",
     "manufacturer": "Steiner",
-    "modes": "Infrared laser Red Laser",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a1/CQBL-1_inspect.png/revision/latest/scale-to-width-down/268?cb=20250528002045",
+    "ergonomics": "-2 %",
+    "modes": "Laser IR Laser",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d8/Steiner_CQBL-1_inspect.png/revision/latest/scale-to-width-down/268?cb=20250528002045",
     "numeric_values": {
       "weight": {
         "value": 0.159,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
       }
     }
   },
   {
-    "name": "Surefire M600 Scout light",
+    "name": "Steiner CQBL-1 (Ghost Nomad)",
+    "id": "steiner-cqbl-1-ghost-nomad",
+    "type": "Tactical Device",
+    "weight": "0.159 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Steiner",
+    "ergonomics": "-1 %",
+    "modes": "Laser IR Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.159,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steiner DBAL-PL",
+    "id": "steiner-dbal-pl",
+    "type": "Tactical Device",
+    "weight": "0.153 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$2,200",
+    "manufacturer": "Steiner",
+    "ergonomics": "-2 %",
+    "modes": "Flashlight Flashlight IR Laser IR Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.153,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Surefire M600 Scout Light",
     "id": "surefire-m600-scout-light",
     "type": "Tactical Device",
     "weight": "0.147 kg",
-    "sold_by": "Gunny R.3",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$420",
     "manufacturer": "Surefire",
-    "weapon_handling": "+??? %",
+    "ergonomics": "-2 %",
     "modes": "Flashlight",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/37/M600IB_inspect.png/revision/latest/scale-to-width-down/268?cb=20250602131118",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1f/Surefire_M600_Scout_Light_inspect.png/revision/latest/scale-to-width-down/268?cb=20250602131118",
     "numeric_values": {
       "weight": {
         "value": 0.147,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Surefire M600 Scout Light (Ghost Nomad)",
+    "id": "surefire-m600-scout-light-ghost-nomad",
+    "type": "Tactical Device",
+    "weight": "0.147 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Surefire",
+    "ergonomics": "-1 %",
+    "modes": "Flashlight",
+    "numeric_values": {
+      "weight": {
+        "value": 0.147,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
       }
     }
   },
@@ -130,18 +296,39 @@
     "id": "surefire-p1r-peacekeeper",
     "type": "Tactical Device",
     "weight": "0.176 kg",
-    "sold_by": "Banshee R.1",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$500",
     "manufacturer": "Surefire",
-    "weapon_handling": "-3.0 %",
+    "ergonomics": "-3 %",
     "modes": "Flashlight",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/20/P1R_inspect.png/revision/latest/scale-to-width-down/268?cb=20250529235203",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6a/Surefire_P1R_Peacekeeper_inspect.png/revision/latest/scale-to-width-down/268?cb=20250529235203",
     "numeric_values": {
       "weight": {
         "value": 0.176,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Surefire X300U-A",
+    "id": "surefire-x300u-a",
+    "type": "Tactical Device",
+    "weight": "0.113 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Surefire",
+    "ergonomics": "-1 %",
+    "modes": "Flashlight",
+    "numeric_values": {
+      "weight": {
+        "value": 0.113,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
         "unit": "%"
       }
     }
@@ -151,13 +338,60 @@
     "id": "surefire-x400v-b-irc",
     "type": "Tactical Device",
     "weight": "0.136 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$800",
     "manufacturer": "Surefire",
-    "modes": "Flashlight Green laser",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/dd/X400_inspect.png/revision/latest/scale-to-width-down/268?cb=20250610110856",
+    "ergonomics": "-2 %",
+    "modes": "Flashlight IR Laser",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d2/Surefire_X400V-B-IRC_inspect.png/revision/latest/scale-to-width-down/268?cb=20250610110856",
     "numeric_values": {
       "weight": {
         "value": 0.136,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Surefire X400V-B-IRC (Hunter Team)",
+    "id": "surefire-x400v-b-irc-hunter-team",
+    "type": "Tactical Device",
+    "weight": "0.113 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Surefire",
+    "ergonomics": "-1 %",
+    "modes": "Flashlight IR Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.113,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Surefire X400V-B-IRC (Wolf Brigade)",
+    "id": "surefire-x400v-b-irc-wolf-brigade",
+    "type": "Tactical Device",
+    "weight": "0.136 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Surefire",
+    "ergonomics": "-1 %",
+    "modes": "Flashlight IR Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.136,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
       }
     }
   },
@@ -166,15 +400,20 @@
     "id": "zenitco-klesch-1",
     "type": "Tactical Device",
     "weight": "0.082 kg",
-    "sold_by": "???",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$300",
     "manufacturer": "Zenitco",
-    "weapon_handling": "+??? %",
+    "ergonomics": "-1 %",
     "modes": "Flashlight",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/dd/Klesch-1_inspect.png/revision/latest/scale-to-width-down/268?cb=20250530001021",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/97/Zenitco_Klesch-1_inspect.png/revision/latest/scale-to-width-down/268?cb=20250530001021",
     "numeric_values": {
       "weight": {
         "value": 0.082,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
       }
     }
   },
@@ -182,9 +421,9 @@
     "name": "Zenitco Klesch-2",
     "id": "zenitco-klesch-2",
     "type": "Tactical Device",
-    "weight": "0.300 kg",
-    "sold_by": "Turncoat R.2",
-    "buy_price": "$260",
+    "weight": "0.3 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$350",
     "manufacturer": "Zenitco",
     "modes": "Flashlight",
     "numeric_values": {
@@ -195,18 +434,144 @@
     }
   },
   {
+    "name": "ZenitCo Klesch-2IKS",
+    "id": "zenitco-klesch-2iks",
+    "type": "Tactical Device",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "ergonomics": "-1 %",
+    "modes": "Flashlight Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "ZenitCo Klesch-2PS",
+    "id": "zenitco-klesch-2ps",
+    "type": "Tactical Device",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "ergonomics": "-1 %",
+    "modes": "Flashlight Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -1.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "ZenitCo Perst Leader",
+    "id": "zenitco-perst-leader",
+    "type": "Tactical Device",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "ergonomics": "-4 %",
+    "modes": "Flashlight IR Laser Laser Flashlight IR",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "ZenitCo Perst Leader (Blackwood Division)",
+    "id": "zenitco-perst-leader-blackwood-division",
+    "type": "Tactical Device",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "ergonomics": "-3 %",
+    "modes": "Flashlight IR Laser Laser Flashlight IR",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Zenitco PERST-4",
     "id": "zenitco-perst-4",
     "type": "Tactical Device",
-    "weight": "0.210 kg",
-    "sold_by": "???",
+    "weight": "0.21 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$2,200",
     "manufacturer": "Zenitco",
-    "modes": "IR laser Green laser",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/4a/PERST-4_inspect.png/revision/latest/scale-to-width-down/268?cb=20250204123638",
+    "ergonomics": "-4 %",
+    "modes": "IR Laser Laser",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/54/Zenitco_PERST-4_inspect.png/revision/latest/scale-to-width-down/268?cb=20250204123638",
     "numeric_values": {
       "weight": {
         "value": 0.21,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Zenitco PERST-4 (Hunter Team)",
+    "id": "zenitco-perst-4-hunter-team",
+    "type": "Tactical Device",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "ergonomics": "-3 %",
+    "modes": "IR Laser Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Zenitco PERST-4 (Silent Watch)",
+    "id": "zenitco-perst-4-silent-watch",
+    "type": "Tactical Device",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "ergonomics": "-3 %",
+    "modes": "IR Laser Laser",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -3.0,
+        "unit": "%"
       }
     }
   }

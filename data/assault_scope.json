@@ -1,0 +1,340 @@
+[
+  {
+    "name": "ACOG TA01NSN 4x32 Assault Scope",
+    "id": "acog-ta01nsn-4x32-assault-scope",
+    "type": "Assault Scope",
+    "weight": "0.424 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$2,380",
+    "manufacturer": "Trijicon",
+    "ergonomics": "-8 %",
+    "magnification": "4x - 4xx",
+    "sighting_range": "600m",
+    "size_change_horizontal": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/46/ACOG_TA01NSN_4x32_Assault_Scope_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616010150",
+    "numeric_values": {
+      "weight": {
+        "value": 0.424,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "ACOG TA01NSN 4x32 Assault Scope (FDE, Chevron)",
+    "id": "acog-ta01nsn-4x32-assault-scope-fde,-chevron"
+  },
+  {
+    "name": "AUG Optic 1.5x",
+    "id": "aug-optic-1.5x",
+    "type": "Assault Scope",
+    "weight": "0.45 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Steyr Arms",
+    "ergonomics": "-2 %",
+    "sighting_range": "500m",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.45,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -2.0,
+        "unit": "%"
+      },
+      "sighting_range": {
+        "value": 500.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "G36 3X Carry Handle Optic",
+    "id": "g36-3x-carry-handle-optic",
+    "type": "Assault Scope",
+    "weight": "0.005 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "ergonomics": "-4 %",
+    "magnification": "3x - 3xx",
+    "numeric_values": {
+      "weight": {
+        "value": 0.005,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Pilad Р2.5х24L Brevis Assault Scope",
+    "id": "pilad-р2.5х24l-brevis-assault-scope",
+    "type": "Assault Scope",
+    "weight": "0.29 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$1,530",
+    "manufacturer": "VOMZ",
+    "ergonomics": "-4 %",
+    "magnification": "2.5x - 2.5xx",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.29,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "RAZOR 1-6x Rifle Scope",
+    "id": "razor-1-6x-rifle-scope",
+    "type": "Assault Scope",
+    "weight": "0.61 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$4,420",
+    "manufacturer": "Vortex optics",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 6xx",
+    "sighting_range": "1,000m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/3e/RAZOR_1-6x_Rifle_Scope_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616234259",
+    "numeric_values": {
+      "weight": {
+        "value": 0.61,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "RAZOR 1-6x Rifle Scope (Phantom Lance)",
+    "id": "razor-1-6x-rifle-scope-phantom-lance",
+    "type": "Assault Scope",
+    "weight": "0.61 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Vortex optics",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 6xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.61,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "SAI 6",
+    "id": "sai-6",
+    "type": "Assault Scope",
+    "weight": "0.51 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$2,550",
+    "manufacturer": "Armament Technology",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 6xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.51,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "SpecterDR 1-4x Assault Scope",
+    "id": "specterdr-1-4x-assault-scope",
+    "type": "Assault Scope",
+    "weight": "0.45 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$3,400",
+    "manufacturer": "ELCAN",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 4xx",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/e9/SpecterDR_1-4x_Assault_Scope_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616010807",
+    "numeric_values": {
+      "weight": {
+        "value": 0.45,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "SpecterDR 1-4x Assault Scope (Black Hawk)",
+    "id": "specterdr-1-4x-assault-scope-black-hawk",
+    "type": "Assault Scope",
+    "weight": "0.45 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "ELCAN",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 4xx",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.45,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "SpecterDR 1-4x Assault Scope (FDE)",
+    "id": "specterdr-1-4x-assault-scope-fde"
+  },
+  {
+    "name": "Vortex Spitfire HD Gen II 5x",
+    "id": "vortex-spitfire-hd-gen-ii-5x",
+    "type": "Assault Scope",
+    "weight": "0.292 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Vortex optics",
+    "ergonomics": "-5 %",
+    "magnification": "5x - 5xx",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/21/Vortex_Spitfire_HD_Gen_II_5x_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615221730",
+    "numeric_values": {
+      "weight": {
+        "value": 0.292,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Vudu 1-6x24 FFP Rifle Scope",
+    "id": "vudu-1-6x24-ffp-rifle-scope",
+    "type": "Assault Scope",
+    "weight": "0.57 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$3,910",
+    "manufacturer": "Eotech",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 6xx",
+    "sighting_range": "1,000m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f7/Vudu_1-6x24_FFP_Rifle_Scope_inspect.png/revision/latest/scale-to-width-down/268?cb=20250515042048",
+    "numeric_values": {
+      "weight": {
+        "value": 0.57,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Vudu 1-6x24 FFP Rifle Scope (Green Reticle)",
+    "id": "vudu-1-6x24-ffp-rifle-scope-green-reticle",
+    "type": "Assault Scope",
+    "weight": "0.57 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Eotech",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 6xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.57,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Vudu 1-6x24 FFP Rifle Scope (Zero Hour, Green Reticle)",
+    "id": "vudu-1-6x24-ffp-rifle-scope-zero-hour,-green-reticle",
+    "type": "Assault Scope",
+    "weight": "0.57 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Eotech",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 6xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.57,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Vudu 3-9x32 SFP",
+    "id": "vudu-3-9x32-sfp",
+    "type": "Assault Scope",
+    "weight": "0.454 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$4,080",
+    "manufacturer": "Eotech",
+    "ergonomics": "-4 %",
+    "magnification": "3x - 9xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.454,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -4.0,
+        "unit": "%"
+      }
+    }
+  }
+]

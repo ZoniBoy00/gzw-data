@@ -23,8 +23,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %"
+    }
   },
   {
     "name": "AK 308 Handguard (Hunter Team)",
@@ -74,8 +73,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "AK B10M + B19 Handguard (Golden Khaki)",
@@ -104,8 +102,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-6 %"
+    }
   },
   {
     "name": "AK B30 + B31S Handguard (Golden Khaki)",
@@ -113,58 +110,6 @@
   },
   {
     "name": "AK Handguard \"Romanian Dong\"",
-    "id": "ak-handguard-\"romanian-dong\"",
-    "type": "Handguard",
-    "weight": "0.250 kg",
-    "sold_by": "Loot Only",
-    "manufacturer": "General East",
-    "recoil_control": "+4.0%",
-    "weapon_handling": "-2.0%",
-    "size_change_horizontal": "???",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Dong_HG_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307145607",
-    "numeric_values": {
-      "weight": {
-        "value": 0.25,
-        "unit": "kg"
-      },
-      "recoil_control": {
-        "value": 4.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": -2.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "AK Handguard \"Romanian Shark\"",
-    "id": "ak-handguard-\"romanian-shark\"",
-    "type": "Handguard",
-    "weight": "0.245 kg",
-    "sold_by": "Loot only",
-    "manufacturer": "General East",
-    "recoil_control": "+2.0%",
-    "weapon_handling": "-2.0%",
-    "size_change_horizontal": "???",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/35/Shark_HG_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307145747",
-    "numeric_values": {
-      "weight": {
-        "value": 0.245,
-        "unit": "kg"
-      },
-      "recoil_control": {
-        "value": 2.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": -2.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "AK Handguard Romanian Dong",
     "id": "ak-handguard-romanian-dong",
     "type": "Handguard",
     "weight": "0.25 kg",
@@ -173,6 +118,7 @@
     "manufacturer": "General East",
     "recoil_control": "+4 %",
     "ergonomics": "-2 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/ae/AK_Handguard_%22Romanian_Dong%22_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307145607",
     "numeric_values": {
       "weight": {
         "value": 0.25,
@@ -189,7 +135,7 @@
     }
   },
   {
-    "name": "AK Handguard Romanian Shark",
+    "name": "AK Handguard \"Romanian Shark\"",
     "id": "ak-handguard-romanian-shark",
     "type": "Handguard",
     "weight": "0.245 kg",
@@ -197,6 +143,7 @@
     "manufacturer": "General East",
     "recoil_control": "-2 %",
     "ergonomics": "+4 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/52/AK_Handguard_%22Romanian_Shark%22_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307145747",
     "numeric_values": {
       "weight": {
         "value": 0.245,
@@ -217,21 +164,17 @@
     "id": "ak-moe-handguard",
     "type": "Handguard",
     "weight": "0.221 kg",
-    "sold_by": "Artisan R.2",
+    "sold_by": "Artisan R.2 Turncoat R.2 FDE: Loot only",
+    "buy_price": "$374",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "weapon_handling": "+4 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/80/AK_MOE_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306015522",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/AK_MOE_Handguard_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306015522",
     "numeric_values": {
       "weight": {
         "value": 0.221,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 4.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
         "value": 4.0,
         "unit": "%"
       }
@@ -245,8 +188,6 @@
     "sold_by": "Loot only",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "weapon_handling": "+4 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1b/AK_MOE%28FDE%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306015614",
     "numeric_values": {
       "weight": {
         "value": 0.221,
@@ -309,8 +250,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "AK Ratnik Handguard",
@@ -336,8 +276,7 @@
         "value": 9.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %"
+    }
   },
   {
     "name": "AK Ratnik Handguard Long",
@@ -361,8 +300,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+4 %"
+    }
   },
   {
     "name": "AK Rotor M-LOK Handguard",
@@ -440,9 +378,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6.0%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "AK-74 Wooden Handguard",
@@ -467,9 +403,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "AKM Wooden Handguard",
@@ -547,8 +481,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-2 %"
+    }
   },
   {
     "name": "AKS-74U Wooden handguard",
@@ -595,8 +528,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/8e/Moe_MLOK_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306015937"
+    }
   },
   {
     "name": "AR-15 MOE M-LOK Carbine Handguard (FDE)",
@@ -605,7 +537,6 @@
     "weight": "0.184 kg",
     "sold_by": "Loot only",
     "manufacturer": "Magpul",
-    "size_change_horizontal": "+2",
     "numeric_values": {
       "weight": {
         "value": 0.184,
@@ -716,8 +647,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-1 %"
+    }
   },
   {
     "name": "B&T HK MP5 TL-99A1 3 Rail Handguard",
@@ -743,9 +673,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-1.0%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "Benelli M4 Handguard",
@@ -770,8 +698,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/17/M1014_HG_Inspect.png/revision/latest?cb=20261031205028"
+    }
   },
   {
     "name": "Benelli M4 M-LOK Handguard",
@@ -1093,8 +1020,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-8 %"
+    }
   },
   {
     "name": "DD RIS II 12 (MilSpec)",
@@ -1120,8 +1046,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-8 %"
+    }
   },
   {
     "name": "DD RIS II 12 (Phantom Lance)",
@@ -1173,8 +1098,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-8 %"
+    }
   },
   {
     "name": "DD RIS II 9.5",
@@ -1200,8 +1124,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-6 %"
+    }
   },
   {
     "name": "DD RIS II 9.5 (MilSpec)",
@@ -1228,8 +1151,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-6 %"
+    }
   },
   {
     "name": "EMA X5 Aluminum 5-rail MP5",
@@ -1255,9 +1177,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-2.0%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "F-1 Firearms C7M-14 Handguard",
@@ -1837,6 +1757,31 @@
     "id": "m1a-composite-handguard-olive"
   },
   {
+    "name": "M1A Scout Handguard",
+    "id": "m1a-scout-handguard",
+    "type": "Handguard",
+    "weight": "0.071 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$510",
+    "manufacturer": "Springfield",
+    "recoil_control": "+7 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.071,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 7.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "M1A Upper Handguard Walnut",
     "id": "m1a-upper-handguard-walnut",
     "type": "Handguard",
@@ -1912,8 +1857,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "M590 Forend",
@@ -1928,9 +1872,7 @@
         "unit": "kg"
       }
     },
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    "recoil_control": "???%"
   },
   {
     "name": "M590 MOE Forend",
@@ -1954,8 +1896,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6.0 %"
+    }
   },
   {
     "name": "M590 MOE Forend (FDE)",
@@ -2002,39 +1943,10 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
-  },
-  {
-    "name": "M700 MOD*X Handguard",
-    "id": "m700-mod*x-handguard",
-    "type": "Handguard",
-    "weight": "0.369 kg",
-    "sold_by": "Banshee R.4",
-    "buy_price": "$271",
-    "manufacturer": "General West",
-    "recoil_control": "+12 %",
-    "weapon_handling": "+8 %",
-    "size_change_horizontal": "+2",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/02/MODX_HG_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306015318",
-    "numeric_values": {
-      "weight": {
-        "value": 0.369,
-        "unit": "kg"
-      },
-      "recoil_control": {
-        "value": 12.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 8.0,
-        "unit": "%"
-      }
     }
   },
   {
-    "name": "M700 MODX Handguard",
+    "name": "M700 MOD*X Handguard",
     "id": "m700-modx-handguard",
     "type": "Handguard",
     "weight": "0.369 kg",
@@ -2044,6 +1956,7 @@
     "recoil_control": "+12 %",
     "ergonomics": "+2 %",
     "size_change_horizontal": "+2",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ef/M700_MOD%2AX_Handguard_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306015318",
     "numeric_values": {
       "weight": {
         "value": 0.369,
@@ -2067,8 +1980,6 @@
     "sold_by": "Gunny R.2",
     "manufacturer": "Hogue Inc.",
     "recoil_control": "+2 %",
-    "weapon_handling": "+2 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2d/M870_OD_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306021856",
     "numeric_values": {
       "weight": {
         "value": 0.254,
@@ -2108,9 +2019,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6.0%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "M870 MOE Handguard (FDE)",
@@ -2120,7 +2029,6 @@
     "sold_by": "Loot only",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "weapon_handling": "+6 %",
     "numeric_values": {
       "weight": {
         "value": 0.179,
@@ -2160,8 +2068,7 @@
         "value": 7.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %"
+    }
   },
   {
     "name": "M870 VOA Handguard (FDE)",
@@ -2207,8 +2114,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "Mk16 13.5\" (DDC)",
@@ -2235,8 +2141,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "MP5 Wide Forearm",
@@ -2564,8 +2469,7 @@
         "value": 7.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "SVD Chassis MK1 Handguard (Silent Watch)",
@@ -2666,8 +2570,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "X7M-13 Handguard",
@@ -2694,8 +2597,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "X7M-13 Handguard (Gray)",
@@ -2720,8 +2622,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%"
+    }
   },
   {
     "name": "X7M-15 Handguard",
@@ -2747,8 +2648,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-6 %"
+    }
   },
   {
     "name": "X7M-15 Handguard (Gray)",
@@ -2773,8 +2673,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%"
+    }
   },
   {
     "name": "X7M-7 Handguard",
@@ -2800,8 +2699,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-2 %"
+    }
   },
   {
     "name": "X7M-7 Handguard (Gray)",
@@ -2826,7 +2724,6 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%"
+    }
   }
 ]

@@ -4,63 +4,199 @@
     "id": "a2-pistol-grip",
     "type": "Pistol Grip",
     "weight": "0.093 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$170",
     "manufacturer": "COLT",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/7a/A2_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20240507135554",
+    "recoil_control": "+1 %",
+    "ergonomics": "+1 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/28/A2_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20240507135554",
     "numeric_values": {
       "weight": {
         "value": 0.093,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 1.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1"
   },
   {
     "name": "AK Bakelite Pistol Grip",
     "id": "ak-bakelite-pistol-grip",
     "type": "Pistol Grip",
     "weight": "0.065 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$102",
     "manufacturer": "Kalashnikov concern",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/49/AK_Bak._Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024301",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a0/AK_Bakelite_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024301",
     "numeric_values": {
       "weight": {
         "value": 0.065,
         "unit": "kg"
       }
+    },
+    "size_change_vertical": "+1"
+  },
+  {
+    "name": "AK CRC Pistol Grip",
+    "id": "ak-crc-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.117 kg",
+    "sold_by": "Turncoat R.4 FDE: Loot only Olive: Loot only",
+    "buy_price": "$405",
+    "manufacturer": "КРУК \"Crook\"",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.117,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
     }
+  },
+  {
+    "name": "AK CRC Pistol Grip (FDE)",
+    "id": "ak-crc-pistol-grip-fde"
+  },
+  {
+    "name": "AK CRC Pistol Grip (Olive)",
+    "id": "ak-crc-pistol-grip-olive"
+  },
+  {
+    "name": "AK GAkP Grip",
+    "id": "ak-gakp-grip",
+    "type": "Pistol Grip",
+    "weight": "0.106 kg",
+    "sold_by": "Turncoat R.3 FDE: Loot only",
+    "buy_price": "$340",
+    "manufacturer": "GPN",
+    "recoil_control": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.106,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK GAkP Grip (FDE)",
+    "id": "ak-gakp-grip-fde"
+  },
+  {
+    "name": "AK GPN Skeleton Pistol Grip",
+    "id": "ak-gpn-skeleton-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.205 kg",
+    "sold_by": "Turncoat R.4 FDE: Loot only Olive:Loot only",
+    "buy_price": "$410",
+    "manufacturer": "GPN",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.205,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK GPN Skeleton Pistol Grip (FDE)",
+    "id": "ak-gpn-skeleton-pistol-grip-fde"
+  },
+  {
+    "name": "AK GPN Skeleton Pistol Grip (Olive)",
+    "id": "ak-gpn-skeleton-pistol-grip-olive"
   },
   {
     "name": "AK Polymer Pistol Grip",
     "id": "ak-polymer-pistol-grip",
     "type": "Pistol Grip",
     "weight": "0.065 kg",
-    "sold_by": "Artisan R.1",
-    "buy_price": "$27",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$136",
     "manufacturer": "Kalashnikov concern",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d5/AK_Poly_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024202",
+    "recoil_control": "+1 %",
+    "ergonomics": "+1 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/02/AK_Polymer_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024202",
     "numeric_values": {
       "weight": {
         "value": 0.065,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 1.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1"
   },
   {
     "name": "AK Ratnik Grip",
     "id": "ak-ratnik-grip",
     "type": "Pistol Grip",
-    "weight": "0.170 kg",
-    "sold_by": "Artisan R.3 Turncoat R.2",
-    "buy_price": "$130",
+    "weight": "0.17 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$340",
+    "manufacturer": "Kalashnikov concern",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/4b/AK_Ratnik_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615191038",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+6 %",
+    "size_change_vertical": "+1"
+  },
+  {
+    "name": "AK Ratnik Grip (Hunter Team)",
+    "id": "ak-ratnik-grip-hunter-team",
+    "type": "Pistol Grip",
+    "weight": "0.17 kg",
+    "sold_by": "Loot only",
     "manufacturer": "Kalashnikov concern",
     "recoil_control": "+6 %",
-    "weapon_handling": "+6 %",
-    "ergonomics": "+2 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/43/Ratnik_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615191038",
+    "ergonomics": "+5 %",
     "numeric_values": {
       "weight": {
         "value": 0.17,
@@ -70,8 +206,68 @@
         "value": 6.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 6.0,
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK Skeleton Pistol Grip",
+    "id": "ak-skeleton-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.195 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$380",
+    "manufacturer": "Bullet Ammunition",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.195,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Alien Brass Grip",
+    "id": "alien-brass-grip",
+    "type": "Pistol Grip",
+    "weight": "0.17 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Laugo Arms",
+    "recoil_control": "+10 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Alien G10 Grip",
+    "id": "alien-g10-grip",
+    "type": "Pistol Grip",
+    "weight": "0.043 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$595",
+    "manufacturer": "Laugo Arms",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.043,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
         "unit": "%"
       },
       "ergonomics": {
@@ -81,18 +277,49 @@
     }
   },
   {
+    "name": "AR CRC Pistol Grip",
+    "id": "ar-crc-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.089 kg",
+    "sold_by": "Gunny R.4 FDE: Loot only Olive: Loot only",
+    "buy_price": "$500",
+    "manufacturer": "КРУК \"Crook\"",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.089,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AR CRC Pistol Grip (FDE)",
+    "id": "ar-crc-pistol-grip-fde"
+  },
+  {
+    "name": "AR CRC Pistol Grip (Olive)",
+    "id": "ar-crc-pistol-grip-olive"
+  },
+  {
     "name": "Archangel AK-Series Pistol Grip",
     "id": "archangel-ak-series-pistol-grip",
     "type": "Pistol Grip",
-    "weight": "0.080 kg",
+    "weight": "0.08 kg",
     "sold_by": "Artisan R.3",
-    "buy_price": "$70",
+    "buy_price": "$306",
     "manufacturer": "Promag Industries",
     "recoil_control": "+6 %",
-    "weapon_handling": "+6 %",
     "ergonomics": "+2 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/bf/Arch_AK_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306030002",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/ab/Archangel_AK-Series_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306030002",
     "numeric_values": {
       "weight": {
         "value": 0.08,
@@ -102,7 +329,106 @@
         "value": 6.0,
         "unit": "%"
       },
-      "weapon_handling": {
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+6 %",
+    "size_change_vertical": "+1"
+  },
+  {
+    "name": "Archangel AK-Series Pistol Grip (Tan)",
+    "id": "archangel-ak-series-pistol-grip-tan"
+  },
+  {
+    "name": "Bloodhound's M-201C Grip",
+    "id": "bloodhounds-m-201c-grip",
+    "type": "Pistol Grip",
+    "weight": "0.054 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.054,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Broker's M9A1 Grip",
+    "id": "brokers-m9a1-grip",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Buran's AK Bakelite Pistol Grip",
+    "id": "burans-ak-bakelite-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.065 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.065,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "CC3P Grip and Rail System",
+    "id": "cc3p-grip-and-rail-system",
+    "type": "Pistol Grip",
+    "weight": "0.06 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$255",
+    "manufacturer": "Recover Tactical",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      },
+      "recoil_control": {
         "value": 6.0,
         "unit": "%"
       },
@@ -113,16 +439,63 @@
     }
   },
   {
+    "name": "Chaonai's Type 51 Grip",
+    "id": "chaonais-type-51-grip",
+    "type": "Pistol Grip",
+    "weight": "0.051 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.051,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Colonel's Type 51 Wooden Grip",
+    "id": "colonels-type-51-wooden-grip",
+    "type": "Pistol Grip",
+    "weight": "0.054 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.054,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Colt 1911 \"The Hive\" Grip",
     "id": "colt-1911-\"the-hive\"-grip",
     "type": "Pistol Grip",
     "weight": "0.066 kg",
-    "sold_by": "Loot Only",
+    "sold_by": "Loot only",
     "manufacturer": "Valkyrie Dynamics",
     "recoil_control": "+2 %",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+1 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ee/1911_Hive_inspect.PNG/revision/latest?cb=20251107010941",
+    "ergonomics": "+2 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1b/Colt_1911_%22The_Hive%22_Grip_inspect.png/revision/latest?cb=20251107010941",
     "numeric_values": {
       "weight": {
         "value": 0.066,
@@ -132,13 +505,45 @@
         "value": 2.0,
         "unit": "%"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": 2.0,
         "unit": "%"
+      }
+    },
+    "weapon_handling": "+2 %"
+  },
+  {
+    "name": "Colt 1911 Plastic Grip",
+    "id": "colt-1911-plastic-grip",
+    "type": "Pistol Grip",
+    "weight": "0.023 kg",
+    "sold_by": "Artisan R.2 Vulture R.1",
+    "buy_price": "$102",
+    "manufacturer": "General West",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.023,
+        "unit": "kg"
       },
       "ergonomics": {
-        "value": 1.0,
+        "value": 2.0,
         "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Standard Grip",
+    "id": "colt-1911-standard-grip",
+    "type": "Pistol Grip",
+    "weight": "0.02 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$85",
+    "manufacturer": "COLT",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
       }
     }
   },
@@ -147,13 +552,11 @@
     "id": "dd-enhanced-ar-pistol-grip",
     "type": "Pistol Grip",
     "weight": "0.099 kg",
-    "sold_by": "Gunny R.3",
-    "buy_price": "$323",
+    "sold_by": "Normal: Loot only Milspec: Gunny R.3 Black: Loot only",
     "manufacturer": "Daniel Defense",
     "recoil_control": "+5 %",
     "ergonomics": "+3 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/77/DD_Grip_inspect.png/revision/latest?cb=20240509150148",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a9/DD_Enhanced_AR_Pistol_Grip_inspect.png/revision/latest?cb=20240509150148",
     "numeric_values": {
       "weight": {
         "value": 0.099,
@@ -167,7 +570,9 @@
         "value": 3.0,
         "unit": "%"
       }
-    }
+    },
+    "buy_price": "$323",
+    "size_change_vertical": "+1"
   },
   {
     "name": "DD Enhanced AR Pistol Grip (Black)",
@@ -196,20 +601,89 @@
     }
   },
   {
-    "name": "DD Enhanced AR Pistol Grip (MILSPEC)",
-    "id": "dd-enhanced-ar-pistol-grip-milspec",
+    "name": "DD Enhanced AR Pistol Grip (MilSpec)",
+    "id": "dd-enhanced-ar-pistol-grip-milspec"
+  },
+  {
+    "name": "DD Enhanced AR Pistol Grip (Silent Watch)",
+    "id": "dd-enhanced-ar-pistol-grip-silent-watch",
     "type": "Pistol Grip",
     "weight": "0.099 kg",
-    "sold_by": "Gunny R.3",
-    "buy_price": "$323",
+    "sold_by": "Loot only",
     "manufacturer": "Daniel Defense",
-    "recoil_control": "+5 %",
-    "ergonomics": "+3 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5b/DD_Grip%28MilSpec%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024749",
+    "recoil_control": "+6 %",
+    "ergonomics": "+4 %",
     "numeric_values": {
       "weight": {
         "value": 0.099,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "FAMAS Pistol Grip",
+    "id": "famas-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "MAS",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Firebrand's AK Polymer Pistol Grip",
+    "id": "firebrands-ak-polymer-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.065 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "ergonomics": "+8 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.065,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 8.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 HK-Style Pistol Grip",
+    "id": "g3-hk-style-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$280",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+5 %",
+    "ergonomics": "+3 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
         "unit": "kg"
       },
       "recoil_control": {
@@ -223,22 +697,209 @@
     }
   },
   {
-    "name": "M9A1 Rubber Grip",
-    "id": "m9a1-rubber-grip",
+    "name": "G3 HK-Style Pistol Grip (Zero Hour)",
+    "id": "g3-hk-style-pistol-grip-zero-hour",
     "type": "Pistol Grip",
-    "weight": "0.055 kg",
-    "sold_by": "Gunny R.2",
-    "buy_price": "$31",
-    "manufacturer": "Beretta",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+2 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b8/M9A1_Rub_Grip_inspect.png/revision/latest?cb=20260306025911",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+5 %",
+    "ergonomics": "+3 %",
     "numeric_values": {
       "weight": {
-        "value": 0.055,
+        "value": 0.08,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Pistol Grip",
+    "id": "g3-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Normal: Loot only FDE: Loot only Black: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Pistol Grip (Black)",
+    "id": "g3-pistol-grip-black"
+  },
+  {
+    "name": "G3 Pistol Grip (FDE)",
+    "id": "g3-pistol-grip-fde"
+  },
+  {
+    "name": "G3 Pistol Grip (Wood)",
+    "id": "g3-pistol-grip-wood",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Sniper-Style Pistol Grip",
+    "id": "g3-sniper-style-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.1 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+10 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 Sniper-Style Pistol Grip (FDE)",
+    "id": "g3-sniper-style-pistol-grip-fde"
+  },
+  {
+    "name": "G36 Pistol Grip",
+    "id": "g36-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 Pistol Grip (FDE)",
+    "id": "g36-pistol-grip-fde"
+  },
+  {
+    "name": "Golden Boy's Colt 1911 Grip",
+    "id": "golden-boys-colt-1911-grip",
+    "type": "Pistol Grip",
+    "weight": "0.023 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+10 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.023,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Grin's Colt 1911 Hel Grip",
+    "id": "grins-colt-1911-hel-grip",
+    "type": "Pistol Grip",
+    "weight": "0.066 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+8 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.066,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 8.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M-201C Pistol Grip",
+    "id": "m-201c-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.054 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Norinco",
+    "numeric_values": {
+      "weight": {
+        "value": 0.054,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M16A1 Pistol Grip",
+    "id": "m16a1-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.093 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$136",
+    "manufacturer": "Norinco",
+    "recoil_control": "+2 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.093,
+        "unit": "kg"
+      },
+      "recoil_control": {
         "value": 2.0,
         "unit": "%"
       },
@@ -247,44 +908,98 @@
         "unit": "%"
       }
     }
+  },
+  {
+    "name": "M9A1 Grip",
+    "id": "m9a1-grip",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$93",
+    "manufacturer": "Beretta",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M9A1 Rubber Grip",
+    "id": "m9a1-rubber-grip",
+    "type": "Pistol Grip",
+    "weight": "0.055 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$136",
+    "manufacturer": "Beretta",
+    "recoil_control": "+4 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/87/M9A1_Rubber_Grip_inspect.png/revision/latest?cb=20260306025911",
+    "numeric_values": {
+      "weight": {
+        "value": 0.055,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+2 %",
+    "ergonomics": "+2 %"
   },
   {
     "name": "M9A1 Wooden Grip",
     "id": "m9a1-wooden-grip",
     "type": "Pistol Grip",
     "weight": "0.055 kg",
-    "sold_by": "Gunny R.1",
-    "buy_price": "$50",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$110",
     "manufacturer": "Beretta",
-    "weapon_handling": "+2 %",
-    "ergonomics": "+1 %",
+    "ergonomics": "+4 %",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/43/M9A1_Wooden_Grip_inspect.png/revision/latest?cb=20260306025813",
     "numeric_values": {
       "weight": {
         "value": 0.055,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": 2.0,
-        "unit": "%"
-      },
       "ergonomics": {
-        "value": 1.0,
+        "value": 4.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2 %"
   },
   {
     "name": "MIAD Pistol Grip",
     "id": "miad-pistol-grip",
     "type": "Pistol Grip",
-    "weight": "0.080 kg",
-    "sold_by": "Gunny R.2",
-    "buy_price": "$204",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
     "manufacturer": "Magpul",
     "ergonomics": "+5 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ef/MIAD_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620110339",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a3/MIAD_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620110339",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    },
+    "buy_price": "$204",
+    "size_change_vertical": "+1"
+  },
+  {
+    "name": "MIAD Pistol Grip V2 (FDE)",
+    "id": "miad-pistol-grip-v2-fde",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$391",
+    "manufacturer": "Magpul",
+    "ergonomics": "+5 %",
     "numeric_values": {
       "weight": {
         "value": 0.08,
@@ -300,19 +1015,28 @@
     "name": "MOD Pistol Grip",
     "id": "mod-pistol-grip",
     "type": "Pistol Grip",
-    "weight": "??? kg",
-    "sold_by": "Loot only",
-    "manufacturer": "????",
-    "recoil_control": "???? %",
-    "weapon_handling": "???? %",
-    "ergonomics": "???? %",
-    "size_change_vertical": "+1",
+    "weight": "0.112 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$391",
+    "manufacturer": "General West",
+    "recoil_control": "+6 %",
+    "ergonomics": "+4 %",
     "numeric_values": {
       "weight": {
         "value": 0.112,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "???? %",
+    "size_change_vertical": "+1"
   },
   {
     "name": "MOD Pistol Grip (FDE)",
@@ -333,17 +1057,39 @@
     }
   },
   {
+    "name": "MOD Pistol Grip (Phantom Lance)",
+    "id": "mod-pistol-grip-phantom-lance",
+    "type": "Pistol Grip",
+    "weight": "0.112 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General West",
+    "recoil_control": "+7 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.112,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 7.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "MOE AK Pistol Grip",
     "id": "moe-ak-pistol-grip",
     "type": "Pistol Grip",
     "weight": "0.088 kg",
     "sold_by": "Artisan R.2",
-    "buy_price": "$41",
+    "buy_price": "$153",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "weapon_handling": "+4 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5f/MOE_AK_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024409",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/97/MOE_AK_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024409",
     "numeric_values": {
       "weight": {
         "value": 0.088,
@@ -352,12 +1098,10 @@
       "recoil_control": {
         "value": 4.0,
         "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 4.0,
-        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+4 %",
+    "size_change_vertical": "+1"
   },
   {
     "name": "MOE AK Pistol Grip (FDE)",
@@ -389,13 +1133,12 @@
     "name": "MOE Pistol Grip",
     "id": "moe-pistol-grip",
     "type": "Pistol Grip",
-    "weight": "0.080 kg",
-    "sold_by": "Gunny R.2",
+    "weight": "0.08 kg",
+    "sold_by": "Gunny R.2 FDE:Loot only Gray: Loot only",
     "buy_price": "$221",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c7/MOE_Grip%28Black%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620110652",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6f/MOE_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620110652",
     "numeric_values": {
       "weight": {
         "value": 0.08,
@@ -405,7 +1148,8 @@
         "value": 4.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1"
   },
   {
     "name": "MOE Pistol Grip (FDE)",
@@ -430,6 +1174,82 @@
     }
   },
   {
+    "name": "MOE Pistol Grip (Gray)",
+    "id": "moe-pistol-grip-gray"
+  },
+  {
+    "name": "MOE Pistol Grip (Raven Team)",
+    "id": "moe-pistol-grip-raven-team",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+4 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MOE Pistol Grip (Serpent Guard)",
+    "id": "moe-pistol-grip-serpent-guard",
+    "type": "Pistol Grip",
+    "weight": "0.08 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "recoil_control": "+4 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Naga's Type 51 Grip",
+    "id": "nagas-type-51-grip",
+    "type": "Pistol Grip",
+    "weight": "0.051 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+5 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.051,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 5.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Norinco CQA1 Pistol Grip",
     "id": "norinco-cqa1-pistol-grip",
     "type": "Pistol Grip",
@@ -437,75 +1257,200 @@
     "sold_by": "Gunny R.1",
     "buy_price": "$102",
     "manufacturer": "Norinco",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2f/CQA1_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614164544",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/44/Norinco_CQA1_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614164544",
     "numeric_values": {
       "weight": {
         "value": 0.093,
         "unit": "kg"
       }
-    }
+    },
+    "size_change_vertical": "+1"
   },
   {
     "name": "RK-3 Pistol Grip",
     "id": "rk-3-pistol-grip",
     "type": "Pistol Grip",
     "weight": "0.187 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Loot only Desert: Loot only Green: Loot only",
     "manufacturer": "Zenitco",
-    "recoil_control": "+10 %",
-    "weapon_handling": "+10 %",
-    "ergonomics": "+4 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/ad/RK-3_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024552",
+    "recoil_control": "+4 %",
+    "ergonomics": "+6 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b8/RK-3_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024552",
     "numeric_values": {
       "weight": {
         "value": 0.187,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 10.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 10.0,
+        "value": 4.0,
         "unit": "%"
       },
       "ergonomics": {
-        "value": 4.0,
+        "value": 6.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+10 %",
+    "size_change_vertical": "+1"
+  },
+  {
+    "name": "RK-3 Pistol Grip (Desert)",
+    "id": "rk-3-pistol-grip-desert"
+  },
+  {
+    "name": "RK-3 Pistol Grip (Green)",
+    "id": "rk-3-pistol-grip-green"
   },
   {
     "name": "RK-9 Pistol Grip",
     "id": "rk-9-pistol-grip",
     "type": "Pistol Grip",
-    "weight": "0.140 kg",
-    "sold_by": "Artisan R.4",
-    "buy_price": "$94",
+    "weight": "0.14 kg",
+    "sold_by": "Artisan R.4 Desert: Loot only Green: Loot only",
+    "buy_price": "$374",
     "manufacturer": "Zenitco",
-    "recoil_control": "+8 %",
-    "weapon_handling": "+8 %",
+    "recoil_control": "+6 %",
     "ergonomics": "+4 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/67/RK-9_Grip_inspect.png/revision/latest?cb=20260306025648",
     "numeric_values": {
       "weight": {
         "value": 0.14,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 8.0,
-        "unit": "%"
-      },
-      "weapon_handling": {
-        "value": 8.0,
+        "value": 6.0,
         "unit": "%"
       },
       "ergonomics": {
         "value": 4.0,
         "unit": "%"
+      }
+    },
+    "weapon_handling": "+8 %",
+    "size_change_vertical": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/67/RK-9_Grip_inspect.png/revision/latest?cb=20260306025648"
+  },
+  {
+    "name": "RK-9 Pistol Grip (Desert)",
+    "id": "rk-9-pistol-grip-desert"
+  },
+  {
+    "name": "RK-9 Pistol Grip (Green)",
+    "id": "rk-9-pistol-grip-green"
+  },
+  {
+    "name": "RK-9 Pistol Grip (Jackal Company)",
+    "id": "rk-9-pistol-grip-jackal-company",
+    "type": "Pistol Grip",
+    "weight": "0.14 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "recoil_control": "+7 %",
+    "ergonomics": "+5 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.14,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 7.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 FAB Grip",
+    "id": "sa-vz.-58-fab-grip",
+    "type": "Pistol Grip",
+    "weight": "0.114 kg",
+    "sold_by": "Banshee R.3 FDE: Loot only",
+    "buy_price": "$289",
+    "manufacturer": "F.A.B.",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.114,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 FAB Grip (Blackwood Division)",
+    "id": "sa-vz.-58-fab-grip-blackwood-division",
+    "type": "Pistol Grip",
+    "weight": "0.114 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "F.A.B.",
+    "recoil_control": "+6 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.114,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 6.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 FAB Grip (FDE)",
+    "id": "sa-vz.-58-fab-grip-fde"
+  },
+  {
+    "name": "Sa vz. 58 Polymer Grip",
+    "id": "sa-vz.-58-polymer-grip",
+    "type": "Pistol Grip",
+    "weight": "0.111 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$136",
+    "manufacturer": "Gunexpert",
+    "recoil_control": "+2 %",
+    "ergonomics": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.111,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Wooden Grip",
+    "id": "sa-vz.-58-wooden-grip",
+    "type": "Pistol Grip",
+    "weight": "0.047 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$119",
+    "manufacturer": "CZ",
+    "numeric_values": {
+      "weight": {
+        "value": 0.047,
+        "unit": "kg"
       }
     }
   },
@@ -536,20 +1481,41 @@
     }
   },
   {
-    "name": "Torque Pistol Grip",
-    "id": "torque-pistol-grip",
+    "name": "SIG MCX Pistol Grip (Ghost Nomad)",
+    "id": "sig-mcx-pistol-grip-ghost-nomad",
     "type": "Pistol Grip",
-    "weight": "0.156 kg",
-    "sold_by": "Gunny R.3",
-    "buy_price": "$314",
-    "manufacturer": "General West",
-    "recoil_control": "+2 %",
-    "ergonomics": "+6 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/15/Torque_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620111617",
+    "weight": "0.1 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SIG Sauer",
+    "recoil_control": "+4 %",
+    "ergonomics": "+4 %",
     "numeric_values": {
       "weight": {
-        "value": 0.156,
+        "value": 0.1,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr AUG Pistol Grip Wrap",
+    "id": "steyr-aug-pistol-grip-wrap",
+    "type": "Pistol Grip",
+    "weight": "0.007 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Talon Grips",
+    "recoil_control": "+2 %",
+    "ergonomics": "+6 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.007,
         "unit": "kg"
       },
       "recoil_control": {
@@ -563,21 +1529,119 @@
     }
   },
   {
+    "name": "Steyr AUG Pistol Grip Wrap (Desert Storm)",
+    "id": "steyr-aug-pistol-grip-wrap-desert-storm",
+    "type": "Pistol Grip",
+    "weight": "0.007 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Talon Grips",
+    "recoil_control": "+3 %",
+    "ergonomics": "+7 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.007,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 7.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Torque Pistol Grip",
+    "id": "torque-pistol-grip",
+    "type": "Pistol Grip",
+    "weight": "0.156 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$314",
+    "manufacturer": "General West",
+    "recoil_control": "+2 %",
+    "ergonomics": "+6 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/65/Torque_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620111617",
+    "numeric_values": {
+      "weight": {
+        "value": 0.156,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1"
+  },
+  {
+    "name": "Torque Pistol Grip (FDE)",
+    "id": "torque-pistol-grip-fde"
+  },
+  {
     "name": "Type 51 Grip",
     "id": "type-51-grip",
     "type": "Pistol Grip",
-    "slot": "Pistol Grip",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "????",
-    "recoil_control": "???? %",
-    "weapon_handling": "???? %",
-    "ergonomics": "???? %",
-    "size_change_vertical": "???",
+    "weight": "0.051 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$127",
+    "manufacturer": "Norinco",
+    "ergonomics": "+2 %",
     "numeric_values": {
       "weight": {
         "value": 0.051,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    },
+    "recoil_control": "???? %",
+    "weapon_handling": "???? %",
+    "size_change_vertical": "???"
+  },
+  {
+    "name": "Type 51 Wooden Grip",
+    "id": "type-51-wooden-grip",
+    "type": "Pistol Grip",
+    "weight": "0.054 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$85",
+    "manufacturer": "General East",
+    "numeric_values": {
+      "weight": {
+        "value": 0.054,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Viper's Colt 1911 \"The Hive\" Grip",
+    "id": "vipers-colt-1911-the-hive-grip",
+    "type": "Pistol Grip",
+    "weight": "0.066 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+9 %",
+    "ergonomics": "+1 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.066,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 9.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
     }
   },
@@ -585,33 +1649,34 @@
     "name": "Vz. 61 Polymer Pistol Grip",
     "id": "vz.-61-polymer-pistol-grip",
     "type": "Pistol Grip",
-    "slot": "Pistol Grip",
-    "weight": "0.100 kg",
-    "sold_by": "Loot only",
+    "weight": "0.1 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$27",
     "manufacturer": "CZ",
-    "weapon_handling": "+2.0 %",
-    "size_change_vertical": "???",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/11/Vz._61_Poly_Grip_inspect.png/revision/latest?cb=20260307185642",
+    "ergonomics": "+2 %",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/22/Vz._61_Polymer_Pistol_Grip_inspect.png/revision/latest?cb=20260307185642",
     "numeric_values": {
       "weight": {
         "value": 0.1,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": 2.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+2.0 %",
+    "size_change_vertical": "???"
   },
   {
     "name": "Vz. 61 Wooden Pistol Grip",
     "id": "vz.-61-wooden-pistol-grip",
     "type": "Pistol Grip",
-    "slot": "Pistol Grip",
-    "weight": "0.100 kg",
-    "sold_by": "Loot Only",
+    "weight": "0.1 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$35",
     "manufacturer": "CZ",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6b/Vz._61_Wood_Grip_inspect.png/revision/latest?cb=20260306025431",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f8/Vz._61_Wooden_Pistol_Grip_inspect.png/revision/latest?cb=20260306025431",
     "numeric_values": {
       "weight": {
         "value": 0.1,

@@ -1,0 +1,508 @@
+[
+  {
+    "name": "AK GPN Dust Cover",
+    "id": "ak-gpn-dust-cover",
+    "type": "Receiver",
+    "weight": "0.242 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$780",
+    "manufacturer": "GPN",
+    "numeric_values": {
+      "weight": {
+        "value": 0.242,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK GPN Dust Cover (FDE)",
+    "id": "ak-gpn-dust-cover-fde"
+  },
+  {
+    "name": "AK GPN Dust Cover (Green)",
+    "id": "ak-gpn-dust-cover-green"
+  },
+  {
+    "name": "AK Ratnik Dust Cover",
+    "id": "ak-ratnik-dust-cover",
+    "type": "Receiver",
+    "weight": "0.21 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$850",
+    "manufacturer": "Kalashnikov concern",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/4a/AK_Ratnik_Dust_Cover_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615191602",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK-100 Series Dust Cover",
+    "id": "ak-100-series-dust-cover",
+    "type": "Receiver",
+    "weight": "0.104 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$204",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.104,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK-308 Dust Cover",
+    "id": "ak-308-dust-cover",
+    "type": "Receiver",
+    "weight": "0.115 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$935",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.115,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK-308 Dust Cover (Hunter Team)",
+    "id": "ak-308-dust-cover-hunter-team",
+    "type": "Receiver",
+    "weight": "0.115 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.115,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK/AKM Dust Cover (Late)",
+    "id": "ak/akm-dust-cover-late",
+    "type": "Receiver",
+    "weight": "0.104 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$204",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.104,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AKS-74U Dust Cover",
+    "id": "aks-74u-dust-cover",
+    "type": "Receiver",
+    "weight": "0.104 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$170",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.104,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "B-33 Rail",
+    "id": "b-33-rail",
+    "type": "Receiver",
+    "weight": "0.215 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/47/B-33_Rail_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617215713",
+    "numeric_values": {
+      "weight": {
+        "value": 0.215,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Buran's AK-100 Series Dust Cover",
+    "id": "burans-ak-100-series-dust-cover",
+    "type": "Receiver",
+    "weight": "0.104 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "numeric_values": {
+      "weight": {
+        "value": 0.104,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "CQ A1 Upper Receiver",
+    "id": "cq-a1-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.24 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$425",
+    "manufacturer": "Norinco",
+    "numeric_values": {
+      "weight": {
+        "value": 0.24,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "DDMK18 Upper Receiver",
+    "id": "ddmk18-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.198 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$850",
+    "manufacturer": "Daniel Defense",
+    "numeric_values": {
+      "weight": {
+        "value": 0.198,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "DDMK18 Upper Receiver (Black)",
+    "id": "ddmk18-upper-receiver-black"
+  },
+  {
+    "name": "DDMK18 Upper Receiver (Phantom Lance)",
+    "id": "ddmk18-upper-receiver-phantom-lance",
+    "type": "Receiver",
+    "weight": "0.198 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Daniel Defense",
+    "numeric_values": {
+      "weight": {
+        "value": 0.198,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Dog Leg Rail",
+    "id": "dog-leg-rail",
+    "type": "Receiver",
+    "weight": "0.175 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$510",
+    "manufacturer": "Texas Weapon Systems",
+    "numeric_values": {
+      "weight": {
+        "value": 0.175,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "FAMAS Carry Handle",
+    "id": "famas-carry-handle",
+    "type": "Receiver",
+    "weight": "0.15 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "MAS",
+    "size_change_vertical": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.15,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Firebrand's AKS-74U Dust Cover",
+    "id": "firebrands-aks-74u-dust-cover",
+    "type": "Receiver",
+    "weight": "0.104 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "numeric_values": {
+      "weight": {
+        "value": 0.104,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "L403A1 Upper Receiver",
+    "id": "l403a1-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.198 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$1,190",
+    "manufacturer": "KAC",
+    "numeric_values": {
+      "weight": {
+        "value": 0.198,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "L403A1 Upper Receiver (Serpent Guard)",
+    "id": "l403a1-upper-receiver-serpent-guard",
+    "type": "Receiver",
+    "weight": "0.198 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "numeric_values": {
+      "weight": {
+        "value": 0.198,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M16A1 Upper Receiver",
+    "id": "m16a1-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.335 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "numeric_values": {
+      "weight": {
+        "value": 0.335,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M4 Upper Receiver",
+    "id": "m4-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.24 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$680",
+    "manufacturer": "COLT",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c6/M4_Upper_Receiver_inspect.png/revision/latest/scale-to-width-down/268?cb=20240509185726",
+    "numeric_values": {
+      "weight": {
+        "value": 0.24,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M4 Upper Receiver (FDE)",
+    "id": "m4-upper-receiver-fde"
+  },
+  {
+    "name": "MP5 Upper Receiver",
+    "id": "mp5-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.58 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$289",
+    "manufacturer": "Heckler & Koch",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.58,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "MP5SD Upper Receiver",
+    "id": "mp5sd-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.62 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$612",
+    "manufacturer": "Heckler & Koch",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.62,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Picatinny Dust Cover",
+    "id": "picatinny-dust-cover",
+    "type": "Receiver",
+    "weight": "0.194 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$850",
+    "manufacturer": "F.A.B.",
+    "numeric_values": {
+      "weight": {
+        "value": 0.194,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Picatinny Dust Cover (FDE)",
+    "id": "picatinny-dust-cover-fde"
+  },
+  {
+    "name": "Picatinny Dust Cover (Jackal Company)",
+    "id": "picatinny-dust-cover-jackal-company",
+    "type": "Receiver",
+    "weight": "0.194 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "F.A.B.",
+    "numeric_values": {
+      "weight": {
+        "value": 0.194,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Dust Cover",
+    "id": "sa-vz.-58-dust-cover",
+    "type": "Receiver",
+    "weight": "0.2 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$340",
+    "manufacturer": "CZ",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Expert Dust Cover",
+    "id": "sa-vz.-58-expert-dust-cover",
+    "type": "Receiver",
+    "weight": "0.275 kg",
+    "sold_by": "Banshee R.3 FDE: Loot only",
+    "buy_price": "$595",
+    "manufacturer": "Gunexpert",
+    "numeric_values": {
+      "weight": {
+        "value": 0.275,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Expert Dust Cover (Blackwood Division)",
+    "id": "sa-vz.-58-expert-dust-cover-blackwood-division",
+    "type": "Receiver",
+    "weight": "0.275 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Gunexpert",
+    "numeric_values": {
+      "weight": {
+        "value": 0.275,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Expert Dust Cover (FDE)",
+    "id": "sa-vz.-58-expert-dust-cover-fde"
+  },
+  {
+    "name": "SIG MCX Upper Receiver",
+    "id": "sig-mcx-upper-receiver",
+    "type": "Receiver",
+    "weight": "0.7 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$935",
+    "manufacturer": "SIG Sauer",
+    "numeric_values": {
+      "weight": {
+        "value": 0.7,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SIG MCX Upper Receiver (FDE)",
+    "id": "sig-mcx-upper-receiver-fde"
+  },
+  {
+    "name": "SIG MCX Upper Receiver (Ghost Nomad)",
+    "id": "sig-mcx-upper-receiver-ghost-nomad",
+    "type": "Receiver",
+    "weight": "0.7 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SIG Sauer",
+    "numeric_values": {
+      "weight": {
+        "value": 0.7,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SVD Chassis MK1 Receiver",
+    "id": "svd-chassis-mk1-receiver",
+    "type": "Receiver",
+    "weight": "0.09 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$680",
+    "manufacturer": "Sureshot Armament",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SVD Chassis MK1 Receiver (Silent Watch)",
+    "id": "svd-chassis-mk1-receiver-silent-watch",
+    "type": "Receiver",
+    "weight": "0.09 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Sureshot Armament",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SVD Dust Cover",
+    "id": "svd-dust-cover",
+    "type": "Receiver",
+    "weight": "0.256 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$595",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.256,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "UMP Upper Receiver",
+    "id": "ump-upper-receiver",
+    "type": "Receiver",
+    "weight": "2 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 2.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "UMP Upper Receiver (FDE)",
+    "id": "ump-upper-receiver-fde"
+  }
+]
