@@ -20,6 +20,26 @@
     "objectives": "Sabotage the drug production at the marked location"
   },
   {
+    "name": "Bad Batch III",
+    "id": "bad-batch-iii",
+    "vendor": "Banshee",
+    "task_type": "Contract",
+    "location": "YBL-1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
+    "briefing": "Banshee wants to quietly interfere with drug production across Lamang. Disrupt the operation without drawing attention.",
+    "objectives": "Sabotage the drug production at the marked location"
+  },
+  {
+    "name": "Bad Batch IV",
+    "id": "bad-batch-iv",
+    "vendor": "Banshee",
+    "task_type": "Contract",
+    "location": "Sawmill",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
+    "briefing": "Banshee wants to quietly interfere with drug production across Lamang. Disrupt the operation without drawing attention.",
+    "objectives": "Sabotage the drug production at the marked location"
+  },
+  {
     "name": "Bad Batch V",
     "id": "bad-batch-v",
     "vendor": "Banshee",

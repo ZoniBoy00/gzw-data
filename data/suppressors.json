@@ -5,103 +5,251 @@
     "type": "Suppressor",
     "weight": "0.652 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$1,961",
+    "buy_price": "$1,530",
     "manufacturer": "Advanced Armament Company",
-    "weapon_handling": "-6 %",
-    "accuracy_modifier": "+5 %",
-    "loudness_reduction": "+20 %",
-    "muzzle_device_efficiency": "+5 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/66/762-SD_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727204929",
+    "ergonomics": "-6 %",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/82/762-SD_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727204929",
     "numeric_values": {
       "weight": {
         "value": 0.652,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -6.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 5.0,
+        "value": -5.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 20.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-6 %"
   },
   {
     "name": "AK-12 Suppressor",
     "id": "ak-12-suppressor",
     "type": "Suppressor",
-    "weight": "0.620 kg",
+    "weight": "0.62 kg",
     "sold_by": "Turncoat R.3",
-    "buy_price": "$1,160",
+    "buy_price": "$1,190",
     "manufacturer": "Rotor 43",
-    "weapon_handling": "-2 %",
-    "accuracy_modifier": "+3 %",
-    "loudness_reduction": "+18 %",
-    "muzzle_device_efficiency": "+5 %",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.62,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -2.0,
+      "ergonomics": {
+        "value": -5.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 3.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 18.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-2 %"
   },
   {
     "name": "AK-15 Suppressor",
     "id": "ak-15-suppressor",
     "type": "Suppressor",
-    "weight": "0.620 kg",
-    "sold_by": "Artisan R.3",
-    "buy_price": "$1,160",
+    "weight": "0.62 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$1,275",
     "manufacturer": "Rotor 43",
-    "weapon_handling": "-2 %",
-    "accuracy_modifier": "+3 %",
-    "loudness_reduction": "+17 %",
-    "muzzle_device_efficiency": "+5 %",
+    "ergonomics": "-4 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.62,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -2.0,
+      "ergonomics": {
+        "value": -4.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 3.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 17.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 12.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "-2 %"
+  },
+  {
+    "name": "AK-19 Suppressor",
+    "id": "ak-19-suppressor",
+    "type": "Suppressor",
+    "weight": "0.62 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$2,720",
+    "manufacturer": "Kalashnikov concern",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+15 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.62,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 15.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK-308 Suppressor",
+    "id": "ak-308-suppressor",
+    "type": "Suppressor",
+    "weight": "0.62 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$3,400",
+    "manufacturer": "Kalashnikov concern",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.62,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 20.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "AK-308 Suppressor (Hunter Team)",
+    "id": "ak-308-suppressor-hunter-team",
+    "type": "Suppressor",
+    "weight": "0.62 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.62,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 20.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Alien Suppressor",
+    "id": "alien-suppressor",
+    "type": "Suppressor",
+    "weight": "0.221 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$3,400",
+    "manufacturer": "Laugo Arms",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.221,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 20.0,
         "unit": "%"
       }
     }
@@ -112,97 +260,214 @@
     "type": "Suppressor",
     "weight": "0.272 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$1,544",
+    "buy_price": "$1,700",
     "manufacturer": "Silencer Central",
-    "weapon_handling": "-5.0 %",
-    "accuracy_modifier": "+2 %",
-    "loudness_reduction": "+23 %",
-    "muzzle_device_efficiency": "+5.0 %",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.272,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -5.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 2.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 23.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-5.0 %"
   },
   {
     "name": "DTSS Suppressor",
     "id": "dtss-suppressor",
     "type": "Suppressor",
-    "weight": "0.450 kg",
-    "sold_by": "Loot only",
+    "weight": "0.45 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$2,210",
     "manufacturer": "Desert Tech",
-    "weapon_handling": "-5 %",
-    "loudness_reduction": "+22 %",
-    "muzzle_device_efficiency": "+7.0 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/8b/DTSS_inspect.png/revision/latest/scale-to-width-down/268?cb=20250612003701",
+    "ergonomics": "-8 %",
+    "accuracy_modifier": "-8 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+10 %",
+    "size_change_horizontal": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b1/DTSS_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20250612003701",
     "numeric_values": {
       "weight": {
         "value": 0.45,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -5.0,
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -8.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 22.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 10.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-5 %"
   },
   {
     "name": "HK MP5SD 9mm Suppressor",
     "id": "hk-mp5sd-9mm-suppressor",
     "type": "Suppressor",
-    "weight": ".476 kg",
-    "sold_by": "Gunny L3",
+    "weight": "0.476 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$2,040",
     "manufacturer": "Heckler & Koch",
-    "weapon_handling": "-3.0 %",
-    "accuracy_modifier": "+2.0 %",
-    "loudness_reduction": "+57 %",
-    "muzzle_device_efficiency": "+5.0 %",
+    "ergonomics": "-3 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+6 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.476,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -3.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 2.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 57.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 6.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "-3.0 %"
+  },
+  {
+    "name": "KAC QDC Suppressor",
+    "id": "kac-qdc-suppressor",
+    "type": "Suppressor",
+    "weight": "0.395 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$3,740",
+    "manufacturer": "KAC",
+    "ergonomics": "-8 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.395,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 20.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "KAC QDC Suppressor (Desert Storm)",
+    "id": "kac-qdc-suppressor-desert-storm",
+    "type": "Suppressor",
+    "weight": "0.395 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "ergonomics": "-8 %",
+    "accuracy_modifier": "-12 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+22 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.395,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -12.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 22.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "KAC QDC Suppressor (Serpent Guard)",
+    "id": "kac-qdc-suppressor-serpent-guard",
+    "type": "Suppressor",
+    "weight": "0.395 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "ergonomics": "-8 %",
+    "accuracy_modifier": "-12 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+22 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.395,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -12.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 22.0,
         "unit": "%"
       }
     }
@@ -213,34 +478,36 @@
     "type": "Suppressor",
     "weight": "0.765 kg",
     "sold_by": "Artisan R.3",
-    "buy_price": "$880",
+    "buy_price": "$1,020",
     "manufacturer": "General East",
-    "weapon_handling": "-4 %",
-    "accuracy_modifier": "+3 %",
-    "loudness_reduction": "+21 %",
-    "muzzle_device_efficiency": "+5 %",
+    "ergonomics": "-4 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.765,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -4.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 3.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 21.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-4 %"
   },
   {
     "name": "MP7 Rotex Suppressor",
@@ -248,22 +515,138 @@
     "type": "Suppressor",
     "weight": "0.607 kg",
     "sold_by": "Banshee R.4",
-    "buy_price": "$2,535",
+    "buy_price": "$2,380",
     "manufacturer": "B&T",
-    "loudness_reduction": "+21 %",
-    "muzzle_device_efficiency": "+7 %",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.607,
         "unit": "kg"
       },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
       "loudness_reduction": {
-        "value": 21.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 20.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MP7 Rotex Suppressor (Sentinel Company)",
+    "id": "mp7-rotex-suppressor-sentinel-company",
+    "type": "Suppressor",
+    "weight": "0.607 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$2,380",
+    "manufacturer": "B&T",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.607,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 20.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Nomad 30 Suppressor",
+    "id": "nomad-30-suppressor",
+    "type": "Suppressor",
+    "weight": "0.411 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Dead Air",
+    "ergonomics": "-8 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.411,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -3.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -45.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Osprey 45 Suppressor",
+    "id": "osprey-45-suppressor",
+    "type": "Suppressor",
+    "weight": "0.261 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SilencerCo",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-30 %",
+    "muzzle_device_efficiency": "+10 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.261,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -30.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 10.0,
         "unit": "%"
       }
     }
@@ -272,107 +655,115 @@
     "name": "PBS-01 Suppressor",
     "id": "pbs-01-suppressor",
     "type": "Suppressor",
-    "weight": "0.700 kg",
-    "sold_by": "Loot only",
+    "weight": "0.7 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$1,105",
     "manufacturer": "Kalashnikov concern",
-    "weapon_handling": "-4 %",
-    "accuracy_modifier": "+2 %",
-    "loudness_reduction": "+9 %",
-    "muzzle_device_efficiency": "+3 %",
+    "ergonomics": "-4 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
     "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/ad/PBS-01_Suppressor.png/revision/latest/scale-to-width-down/268?cb=20260416000810",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d1/PBS-01_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20260416000810",
     "numeric_values": {
       "weight": {
         "value": 0.7,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -4.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 2.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 9.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 3.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-4 %"
   },
   {
     "name": "PBS-04 Suppressor",
     "id": "pbs-04-suppressor",
     "type": "Suppressor",
-    "weight": "0.860 kg",
-    "sold_by": "Loot only",
+    "weight": "0.86 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$1,275",
     "manufacturer": "Kalashnikov concern",
-    "weapon_handling": "-5 %",
-    "accuracy_modifier": "+2 %",
-    "loudness_reduction": "+16 %",
-    "muzzle_device_efficiency": "+3 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a8/PBS-04_Suppressor.png/revision/latest/scale-to-width-down/268?cb=20260415190417",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c9/PBS-04_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20260415190417",
     "numeric_values": {
       "weight": {
         "value": 0.86,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -5.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 2.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 16.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 3.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-5 %"
   },
   {
     "name": "QDSS NT4 Suppressor",
     "id": "qdss-nt4-suppressor",
     "type": "Suppressor",
-    "weight": "0.620 kg",
-    "sold_by": "Gunny R.2",
+    "weight": "0.62 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$2,720",
     "manufacturer": "KAC",
-    "weapon_handling": "-4 %",
-    "accuracy_modifier": "+3 %",
-    "loudness_reduction": "+17 %",
-    "muzzle_device_efficiency": "+5 %",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a9/QDSS_NT4_Suppressor.png/revision/latest/scale-to-width-down/268?cb=20251110211546",
+    "ergonomics": "-4 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/41/QDSS_NT4_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20251110211546",
     "numeric_values": {
       "weight": {
         "value": 0.62,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -4.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 3.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 17.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 5.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-4 %"
   },
   {
     "name": "QDSS NT4 Suppressor (FDE)",
@@ -409,37 +800,158 @@
     }
   },
   {
+    "name": "Rotor 5.45x39mm Suppressor",
+    "id": "rotor-5.45x39mm-suppressor",
+    "type": "Suppressor",
+    "weight": "0.123 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Rotor 43",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+10 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.123,
+        "unit": "kg"
+      },
+      "accuracy_modifier": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -45.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Rotor 7.62x39mm Suppressor",
+    "id": "rotor-7.62x39mm-suppressor",
+    "type": "Suppressor",
+    "weight": "0.123 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Rotor 43",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+10 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.123,
+        "unit": "kg"
+      },
+      "accuracy_modifier": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -45.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Salvo 12 Suppressor",
     "id": "salvo-12-suppressor",
     "type": "Suppressor",
     "weight": "0.555 kg",
     "sold_by": "Gunny R.4",
-    "buy_price": "$2,390",
+    "buy_price": "$2,040",
     "manufacturer": "SilencerCo",
-    "weapon_handling": "-10 %",
-    "accuracy_modifier": "+5 %",
-    "loudness_reduction": "+15 %",
-    "muzzle_device_efficiency": "+7 %",
+    "ergonomics": "-20 %",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
     "size_change_horizontal": "+2",
     "numeric_values": {
       "weight": {
         "value": 0.555,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -10.0,
+      "ergonomics": {
+        "value": -20.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 5.0,
+        "value": -5.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 15.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 20.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "-10 %"
+  },
+  {
+    "name": "Salvo 12 Suppressor - 6\"",
+    "id": "salvo-12-suppressor---6",
+    "type": "Suppressor",
+    "weight": "0.555 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SilencerCo",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-30 %",
+    "muzzle_device_efficiency": "+10 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.555,
+        "unit": "kg"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -30.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Salvo 12 Suppressor - 6\" (Riot Echo)",
+    "id": "salvo-12-suppressor---6-riot-echo",
+    "type": "Suppressor",
+    "weight": "0.555 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SilencerCo",
+    "accuracy_modifier": "-11 %",
+    "loudness_reduction": "-32 %",
+    "muzzle_device_efficiency": "+11 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.555,
+        "unit": "kg"
+      },
+      "accuracy_modifier": {
+        "value": -11.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -32.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 11.0,
         "unit": "%"
       }
     }
@@ -448,31 +960,37 @@
     "name": "SIG Suppressor SRD556",
     "id": "sig-suppressor-srd556",
     "type": "Suppressor",
-    "weight": "0.411 Kg kg",
-    "sold_by": "N/A",
+    "weight": "0.411 kg",
+    "sold_by": "Loot only",
     "manufacturer": "SIG Sauer",
-    "weapon_handling": "-4.0 %",
-    "accuracy_modifier": "+5.0 %",
-    "loudness_reduction": "-18 %",
-    "muzzle_device_efficiency": "+7.0 %",
+    "ergonomics": "-4 %",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
     "numeric_values": {
-      "weapon_handling": {
+      "weight": {
+        "value": 0.411,
+        "unit": "kg"
+      },
+      "ergonomics": {
         "value": -4.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 5.0,
+        "value": -5.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": -18.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-4.0 %"
   },
   {
     "name": "SLH300TI-QD Suppressor",
@@ -480,23 +998,72 @@
     "type": "Suppressor",
     "weight": "0.453 kg",
     "sold_by": "Banshee R.4",
-    "buy_price": "$2,198",
+    "buy_price": "$2,720",
     "manufacturer": "SIG Sauer",
-    "loudness_reduction": "+28 %",
-    "muzzle_device_efficiency": "+7 %",
+    "ergonomics": "-15 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
     "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/6c/SLH300_QD_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620014405",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/e6/SLH300TI-QD_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620014405",
     "numeric_values": {
       "weight": {
         "value": 0.453,
         "unit": "kg"
       },
+      "ergonomics": {
+        "value": -15.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
       "loudness_reduction": {
-        "value": 28.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 20.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "SLH300TI-QD Suppressor (FDE)",
+    "id": "slh300ti-qd-suppressor-fde"
+  },
+  {
+    "name": "SLH300TI-QD Suppressor (Ghost Nomad)",
+    "id": "slh300ti-qd-suppressor-ghost-nomad",
+    "type": "Suppressor",
+    "weight": "0.453 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SIG Sauer",
+    "ergonomics": "-15 %",
+    "accuracy_modifier": "-11 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+21 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.453,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -15.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -11.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 21.0,
         "unit": "%"
       }
     }
@@ -506,32 +1073,73 @@
     "id": "slh762-qd-suppressor",
     "type": "Suppressor",
     "weight": "0.598 kg",
-    "sold_by": "Banshee R.4",
-    "buy_price": "$2,314",
+    "sold_by": "Banshee R.4 FDE: Loot only",
+    "buy_price": "$2,380",
     "manufacturer": "SIG Sauer",
-    "weapon_handling": "-7 %",
-    "accuracy_modifier": "+6 %",
-    "loudness_reduction": "+18 %",
-    "muzzle_device_efficiency": "+7 %",
+    "ergonomics": "-10 %",
+    "accuracy_modifier": "-6 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.598,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -7.0,
+      "ergonomics": {
+        "value": -10.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 6.0,
+        "value": -6.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 18.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 20.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "-7 %"
+  },
+  {
+    "name": "SLH762-QD Suppressor (FDE)",
+    "id": "slh762-qd-suppressor-fde"
+  },
+  {
+    "name": "SLH762-QD Suppressor (Gray Company)",
+    "id": "slh762-qd-suppressor-gray-company",
+    "type": "Suppressor",
+    "weight": "0.598 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SIG Sauer",
+    "ergonomics": "-10 %",
+    "accuracy_modifier": "-7 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+21 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.598,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -7.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 21.0,
         "unit": "%"
       }
     }
@@ -541,36 +1149,38 @@
     "id": "socom556-rc1-suppressor",
     "type": "Suppressor",
     "weight": "0.453 kg",
-    "sold_by": "Gunny R.3",
+    "sold_by": "Gunny R.4 FDE: Loot only",
+    "buy_price": "$2,890",
     "manufacturer": "Surefire",
-    "accuracy": "+4 MOA",
-    "weapon_handling": "-4 %",
-    "loudness_reduction": "+20 %",
-    "muzzle_device_efficiency": "+7 %",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+15 %",
     "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/cd/RC1_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616235055",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/68/SOCOM556_RC1_Suppressor_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616235055",
     "numeric_values": {
       "weight": {
         "value": 0.453,
         "unit": "kg"
       },
-      "accuracy": {
-        "value": 4.0,
-        "unit": "moa"
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
       },
-      "weapon_handling": {
-        "value": -4.0,
+      "accuracy_modifier": {
+        "value": -10.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 20.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 15.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-4 %"
   },
   {
     "name": "SOCOM556 RC1 Suppressor (FDE)",
@@ -579,7 +1189,6 @@
     "weight": "0.453 kg",
     "sold_by": "Loot only",
     "manufacturer": "Surefire",
-    "accuracy": "+4 MOA",
     "weapon_handling": "-4 %",
     "loudness_reduction": "+20 %",
     "muzzle_device_efficiency": "+7 %",
@@ -608,26 +1217,178 @@
     }
   },
   {
+    "name": "SOCOM556 RC1 Suppressor (Phantom Lance)",
+    "id": "socom556-rc1-suppressor-phantom-lance",
+    "type": "Suppressor",
+    "weight": "0.453 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Surefire",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-11 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+16 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.453,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -11.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 16.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "SOCOM762 RC2 Suppressor",
+    "id": "socom762-rc2-suppressor",
+    "type": "Suppressor",
+    "weight": "0.595 kg",
+    "sold_by": "Banshee R.4 FDE: Loot only",
+    "buy_price": "$3,060",
+    "manufacturer": "Surefire",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+25 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.595,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 25.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "SOCOM762 RC2 Suppressor (FDE)",
+    "id": "socom762-rc2-suppressor-fde"
+  },
+  {
+    "name": "Strela 5.45x39mm Suppressor",
+    "id": "strela-5.45x39mm-suppressor",
+    "type": "Suppressor",
+    "weight": "0.595 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$1,800",
+    "manufacturer": "STRELA",
+    "accuracy_modifier": "-5 %",
+    "loudness_reduction": "-20 %",
+    "muzzle_device_efficiency": "+10 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.595,
+        "unit": "kg"
+      },
+      "accuracy_modifier": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -20.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "SVD Rotor 43 Suppressor 7.62х54 R",
     "id": "svd-rotor-43-suppressor-7.62х54-r",
     "type": "Suppressor",
-    "weight": "0.900 kg",
-    "sold_by": "Loot only",
+    "weight": "0.9 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$3,060",
     "manufacturer": "General East",
-    "loudness_reduction": "+17 %",
-    "muzzle_device_efficiency": "+7 %",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+15 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.9,
         "unit": "kg"
       },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
       "loudness_reduction": {
-        "value": 17.0,
+        "value": -60.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 7.0,
+        "value": 15.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "SVD Rotor 43 Suppressor 7.62х54 R (Silent Watch)",
+    "id": "svd-rotor-43-suppressor-7.62х54-r-silent-watch",
+    "type": "Suppressor",
+    "weight": "0.9 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+15 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.9,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 15.0,
         "unit": "%"
       }
     }
@@ -636,39 +1397,106 @@
     "name": "Type 51 Suppressor",
     "id": "type-51-suppressor",
     "type": "Suppressor",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "weapon_handling": "+???? %",
-    "loudness_reduction": "+???? %",
-    "muzzle_device_efficiency": "+???? %",
+    "weight": "0.332 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$510",
+    "manufacturer": "Norinco",
+    "ergonomics": "-10 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-30 %",
+    "muzzle_device_efficiency": "+6 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.332,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -3.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -30.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 6.0,
+        "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "+???? %"
   },
   {
     "name": "Ultima Suppressor",
     "id": "ultima-suppressor",
     "type": "Suppressor",
-    "slot": "9x19 Muzzle",
-    "weight": "0,294 kg",
-    "grid_size": "1x2",
-    "sold_by": "Banshee",
+    "weight": "0.294 kg",
+    "sold_by": "Banshee R.2",
     "buy_price": "$935",
     "manufacturer": "Coastal Guns Inc.",
-    "accuracy": "+6,0% MOA",
-    "ergonomics": "-10,0 %",
-    "accuracy_modifier": "+3,0 %",
-    "loudness_reduction": "+30 %",
-    "muzzle_device_efficiency": "+6,0 %",
+    "ergonomics": "-10 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-30 %",
+    "muzzle_device_efficiency": "+6 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
+      "weight": {
+        "value": 0.294,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -3.0,
+        "unit": "%"
+      },
       "loudness_reduction": {
-        "value": 30.0,
+        "value": -30.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Viper's BANISH 45 Suppressor",
+    "id": "vipers-banish-45-suppressor",
+    "type": "Suppressor",
+    "weight": "0.272 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "ergonomics": "-5 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+12 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.272,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -5.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -3.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 12.0,
         "unit": "%"
       }
     }
@@ -677,53 +1505,112 @@
     "name": "VLC 556 MARK 1 Suppressor",
     "id": "vlc-556-mark-1-suppressor",
     "type": "Suppressor",
-    "weight": "0.680 kg",
-    "sold_by": "Gunny R.4",
-    "buy_price": "$2,004",
+    "weight": "0.68 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$2,210",
     "manufacturer": "Antreg",
-    "weapon_handling": "-4.0 %",
-    "accuracy_modifier": "+2 %",
-    "loudness_reduction": "+15 %",
-    "muzzle_device_efficiency": "+4 %",
+    "ergonomics": "-8 %",
+    "accuracy_modifier": "-3 %",
+    "loudness_reduction": "-45 %",
+    "muzzle_device_efficiency": "+12 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.68,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -4.0,
+      "ergonomics": {
+        "value": -8.0,
         "unit": "%"
       },
       "accuracy_modifier": {
-        "value": 2.0,
+        "value": -3.0,
         "unit": "%"
       },
       "loudness_reduction": {
-        "value": 15.0,
+        "value": -45.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
-        "value": 4.0,
+        "value": 12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-4.0 %"
+  },
+  {
+    "name": "VLC 556 MARK 1 Suppressor (FDE)",
+    "id": "vlc-556-mark-1-suppressor-fde"
   },
   {
     "name": "Vz. 61 TOS Suppressor",
     "id": "vz.-61-tos-suppressor",
     "type": "Suppressor",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "weapon_handling": "+???? %",
-    "loudness_reduction": "+???? %",
-    "muzzle_device_efficiency": "+???? %",
+    "weight": "0.36 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$935",
+    "manufacturer": "CZ",
+    "ergonomics": "-6 %",
+    "accuracy_modifier": "-4 %",
+    "loudness_reduction": "-30 %",
+    "muzzle_device_efficiency": "+6 %",
     "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.36,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -6.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -4.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -30.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "+???? %"
+  },
+  {
+    "name": "Yen's SLH762-QD Suppressor",
+    "id": "yens-slh762-qd-suppressor",
+    "type": "Suppressor",
+    "weight": "0.598 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "SIG Sauer",
+    "ergonomics": "-15 %",
+    "accuracy_modifier": "-10 %",
+    "loudness_reduction": "-60 %",
+    "muzzle_device_efficiency": "+20 %",
+    "size_change_horizontal": "+1",
+    "numeric_values": {
+      "weight": {
+        "value": 0.598,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -15.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": -10.0,
+        "unit": "%"
+      },
+      "loudness_reduction": {
+        "value": -60.0,
+        "unit": "%"
+      },
+      "muzzle_device_efficiency": {
+        "value": 20.0,
+        "unit": "%"
       }
     }
   }

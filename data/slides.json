@@ -4,9 +4,10 @@
     "id": "1911-commander-slide",
     "type": "Slide",
     "weight": "0.349 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$510",
     "manufacturer": "Fusion Firearms",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/15/1911_Com_Slide_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727222408",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/95/1911_Commander_Slide_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727222408",
     "numeric_values": {
       "weight": {
         "value": 0.349,
@@ -15,22 +16,170 @@
     }
   },
   {
+    "name": "Alien Retro Slide",
+    "id": "alien-retro-slide",
+    "type": "Slide",
+    "weight": "0.36 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$2,380",
+    "manufacturer": "Laugo Arms",
+    "recoil_control": "+20 %",
+    "reload_speed": "-2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.36,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 20.0,
+        "unit": "%"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Alien Slide",
+    "id": "alien-slide",
+    "type": "Slide",
+    "weight": "0.35 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$2,040",
+    "manufacturer": "Laugo Arms",
+    "recoil_control": "+20 %",
+    "reload_speed": "-2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.35,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 20.0,
+        "unit": "%"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Bloodhound's M-201C Slide",
+    "id": "bloodhounds-m-201c-slide",
+    "type": "Slide",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Broker's M9A1 Slide",
+    "id": "brokers-m9a1-slide",
+    "type": "Slide",
+    "weight": "0.29 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.29,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Chaonai's Type 51 Slide",
+    "id": "chaonais-type-51-slide",
+    "type": "Slide",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Colonel's Type 51 Slide",
+    "id": "colonels-type-51-slide",
+    "type": "Slide",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
     "name": "Colt 1911 Long Slide",
     "id": "colt-1911-long-slide",
     "type": "Slide",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "recoil_control": "+??? %",
-    "reload_speed": "+??? %"
+    "weight": "0.41 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$595",
+    "manufacturer": "Fusion Firearms",
+    "recoil_control": "+3 %",
+    "reload_speed": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.41,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 3.0,
+        "unit": "%"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
   },
   {
     "name": "Colt 1911 Slide",
     "id": "colt-1911-slide",
     "type": "Slide",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.38 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$425",
+    "manufacturer": "COLT",
+    "numeric_values": {
+      "weight": {
+        "value": 0.38,
+        "unit": "kg"
+      }
+    },
     "recoil_control": "+??? %",
     "reload_speed": "+??? %"
   },
@@ -38,10 +187,11 @@
     "name": "Glock 17 Slide",
     "id": "glock-17-slide",
     "type": "Slide",
-    "weight": "0.370 kg",
-    "sold_by": "Gunny R.1 Banshee R.1",
-    "manufacturer": "Glock",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/74/G17_Slide_inspect.png/revision/latest/scale-to-width-down/268?cb=20240509115145",
+    "weight": "0.37 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$425",
+    "manufacturer": "GLOCK",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b6/Glock_17_Slide_inspect.png/revision/latest/scale-to-width-down/268?cb=20240509115145",
     "numeric_values": {
       "weight": {
         "value": 0.37,
@@ -53,24 +203,124 @@
     "name": "Glock 17 ZPS.6 Slide",
     "id": "glock-17-zps.6-slide",
     "type": "Slide",
-    "weight": "0.280 kg",
+    "weight": "0.28 kg",
     "sold_by": "Banshee R.2",
-    "buy_price": "$353",
+    "buy_price": "$561",
     "manufacturer": "Zaffiri Precision",
-    "recoil_control": "+6 %",
-    "reload_speed": "-4 %",
+    "recoil_control": "-4 %",
+    "reload_speed": "-6 %",
     "numeric_values": {
       "weight": {
         "value": 0.28,
         "unit": "kg"
       },
       "recoil_control": {
-        "value": 6.0,
+        "value": -4.0,
         "unit": "%"
       },
       "reload_speed": {
-        "value": -4.0,
+        "value": -6.0,
         "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Glock 18C Slide",
+    "id": "glock-18c-slide",
+    "type": "Slide",
+    "weight": "0.375 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$820",
+    "manufacturer": "GLOCK",
+    "numeric_values": {
+      "weight": {
+        "value": 0.375,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Glock 18C Slide (Wolf Brigade)",
+    "id": "glock-18c-slide-wolf-brigade",
+    "type": "Slide",
+    "weight": "0.375 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "GLOCK",
+    "numeric_values": {
+      "weight": {
+        "value": 0.375,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Golden Boy's Colt 1911 Slide",
+    "id": "golden-boys-colt-1911-slide",
+    "type": "Slide",
+    "weight": "0.38 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.38,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Grin's 1911 Commander Slide",
+    "id": "grins-1911-commander-slide",
+    "type": "Slide",
+    "weight": "0.349 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.349,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Kaptei's Glock 17 Slide",
+    "id": "kapteis-glock-17-slide",
+    "type": "Slide",
+    "weight": "0.37 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.37,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M-201C Slide",
+    "id": "m-201c-slide",
+    "type": "Slide",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Norinco",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
       }
     }
   },
@@ -78,8 +328,9 @@
     "name": "M9A1 Slide",
     "id": "m9a1-slide",
     "type": "Slide",
-    "weight": "0.290 kg",
+    "weight": "0.29 kg",
     "sold_by": "Gunny R.1",
+    "buy_price": "$340",
     "manufacturer": "Beretta",
     "numeric_values": {
       "weight": {
@@ -92,18 +343,42 @@
     "name": "N17 Reptile EDC Slide",
     "id": "n17-reptile-edc-slide",
     "type": "Slide",
-    "weight": "0.370 kg",
+    "weight": "0.37 kg",
     "sold_by": "Banshee R.4",
-    "buy_price": "$817",
+    "buy_price": "$1,360",
     "manufacturer": "Norsso",
-    "reload_speed": "+10 %",
+    "recoil_control": "+4 %",
+    "reload_speed": "-10 %",
     "numeric_values": {
       "weight": {
         "value": 0.37,
         "unit": "kg"
       },
+      "recoil_control": {
+        "value": 4.0,
+        "unit": "%"
+      },
       "reload_speed": {
-        "value": 10.0,
+        "value": -10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Naga's Type 51 Slide",
+    "id": "nagas-type-51-slide",
+    "type": "Slide",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
         "unit": "%"
       }
     }
@@ -112,12 +387,11 @@
     "name": "P40 Warhawk Slide",
     "id": "p40-warhawk-slide",
     "type": "Slide",
-    "weight": "0.330 kg",
-    "sold_by": "Banshee R.3",
-    "buy_price": "$752",
+    "weight": "0.33 kg",
+    "sold_by": "Loot only",
     "manufacturer": "Steel City Arsenal",
     "recoil_control": "-4 %",
-    "reload_speed": "+8 %",
+    "reload_speed": "-8 %",
     "numeric_values": {
       "weight": {
         "value": 0.33,
@@ -128,7 +402,7 @@
         "unit": "%"
       },
       "reload_speed": {
-        "value": 8.0,
+        "value": -8.0,
         "unit": "%"
       }
     }
@@ -137,9 +411,15 @@
     "name": "TT-33 Slide",
     "id": "tt-33-slide",
     "type": "Slide",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      }
+    },
     "recoil_control": "+??? %",
     "reload_speed": "+??? %"
   },
@@ -147,9 +427,15 @@
     "name": "Type 51 Slide",
     "id": "type-51-slide",
     "type": "Slide",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.21 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Norinco",
+    "numeric_values": {
+      "weight": {
+        "value": 0.21,
+        "unit": "kg"
+      }
+    },
     "recoil_control": "+??? %",
     "reload_speed": "+??? %"
   },
@@ -157,12 +443,12 @@
     "name": "Tyton Glock 17 Slide",
     "id": "tyton-glock-17-slide",
     "type": "Slide",
-    "weight": "0.290 kg",
+    "weight": "0.29 kg",
     "sold_by": "Banshee R.2",
-    "buy_price": "$661",
+    "buy_price": "$765",
     "manufacturer": "L2D Combat",
     "recoil_control": "-8 %",
-    "reload_speed": "+6 %",
+    "reload_speed": "-6 %",
     "numeric_values": {
       "weight": {
         "value": 0.29,
@@ -173,7 +459,26 @@
         "unit": "%"
       },
       "reload_speed": {
-        "value": 6.0,
+        "value": -6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Viper's 1911 Commander Slide",
+    "id": "vipers-1911-commander-slide",
+    "type": "Slide",
+    "weight": "0.349 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "recoil_control": "+2 %",
+    "numeric_values": {
+      "weight": {
+        "value": 0.349,
+        "unit": "kg"
+      },
+      "recoil_control": {
+        "value": 2.0,
         "unit": "%"
       }
     }
@@ -182,12 +487,12 @@
     "name": "Z17 Citadel Slide",
     "id": "z17-citadel-slide",
     "type": "Slide",
-    "weight": "0.330 kg",
+    "weight": "0.33 kg",
     "sold_by": "Banshee R.3",
-    "buy_price": "$864",
+    "buy_price": "$884",
     "manufacturer": "ZEV Technologies",
     "recoil_control": "-4 %",
-    "reload_speed": "+6 %",
+    "reload_speed": "-6 %",
     "numeric_values": {
       "weight": {
         "value": 0.33,
@@ -198,7 +503,7 @@
         "unit": "%"
       },
       "reload_speed": {
-        "value": 6.0,
+        "value": -6.0,
         "unit": "%"
       }
     }

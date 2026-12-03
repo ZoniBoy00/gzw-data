@@ -1,5 +1,18 @@
 [
   {
+    "name": "Appeal to the Rebels",
+    "id": "appeal-to-the-rebels",
+    "weight": "0.01 kg",
+    "grid_size": "1x1",
+    "weight_source": "gzwitems.com",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      }
+    }
+  },
+  {
     "name": "Aques Water 1 l",
     "id": "aques-water-1-l",
     "type": "Drink",
@@ -13,6 +26,19 @@
     "numeric_values": {
       "weight": {
         "value": 1.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Army Codebook",
+    "id": "army-codebook",
+    "weight": "0.300kg",
+    "grid_size": "1x1",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/de/Army_Codebook_icon.png/revision/latest/scale-to-width-down/46?cb=20250128181133",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
         "unit": "kg"
       }
     }
@@ -33,14 +59,71 @@
     }
   },
   {
-    "name": "Call up Papers",
-    "id": "call-up-papers",
+    "name": "Arrest Warrant",
+    "id": "arrest-warrant",
     "weight": "0.05 kg",
     "grid_size": "1x1",
     "weight_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 0.05,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Blue Lagoon Intel",
+    "id": "blue-lagoon-intel",
+    "type": "Task Item",
+    "weight": "0.1kg",
+    "grid_size": "1x1",
+    "sell_price": "$0",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Box of Food Supplies",
+    "id": "box-of-food-supplies",
+    "type": "Tool",
+    "weight": "2kg",
+    "grid_size": "2x2",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ea/Box_of_Supplies_inspect.png/revision/latest/scale-to-width-down/268?cb=20250503151433",
+    "numeric_values": {
+      "weight": {
+        "value": 2.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Call up Papers",
+    "id": "call-up-papers",
+    "type": "Task Item",
+    "weight": "0.05kg",
+    "grid_size": "1x1",
+    "sell_price": "$0",
+    "numeric_values": {
+      "weight": {
+        "value": 0.05,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Commander Details Folder",
+    "id": "commander-details-folder",
+    "type": "Task Item",
+    "weight": "0.1kg",
+    "grid_size": "1x1",
+    "sell_price": "$0",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/84/Commander_Details_Folder_icon.png/revision/latest/scale-to-width-down/53?cb=20250210124703",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
         "unit": "kg"
       }
     }

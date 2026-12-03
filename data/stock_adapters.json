@@ -3,9 +3,9 @@
     "name": "AK Buffer Tube Adapter",
     "id": "ak-buffer-tube-adapter",
     "type": "Stock Adapter",
-    "weight": "0.100 kg",
-    "sold_by": "Artisan R.3",
-    "buy_price": "$68",
+    "weight": "0.1 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$90",
     "manufacturer": "General West",
     "numeric_values": {
       "weight": {
@@ -18,9 +18,24 @@
     "name": "AK-74M/100 PT Stock Adapter",
     "id": "ak-74m/100-pt-stock-adapter",
     "type": "Stock Adapter",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.088 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$70",
+    "manufacturer": "Zenitco",
+    "numeric_values": {
+      "weight": {
+        "value": 0.088,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK-74M/100 PT Stock Adapter (Hunter Team)",
+    "id": "ak-74m/100-pt-stock-adapter-hunter-team",
+    "type": "Stock Adapter",
+    "weight": "0.088 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
     "numeric_values": {
       "weight": {
         "value": 0.088,
@@ -32,9 +47,24 @@
     "name": "AKM Zenitco Stock Adapter",
     "id": "akm-zenitco-stock-adapter",
     "type": "Stock Adapter",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.113 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$65",
+    "manufacturer": "Zenitco",
+    "numeric_values": {
+      "weight": {
+        "value": 0.113,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AKM Zenitco Stock Adapter (Jackal Company)",
+    "id": "akm-zenitco-stock-adapter-jackal-company",
+    "type": "Stock Adapter",
+    "weight": "0.113 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Zenitco",
     "numeric_values": {
       "weight": {
         "value": 0.113,
@@ -46,9 +76,9 @@
     "name": "AKM Zhukov Adapter",
     "id": "akm-zhukov-adapter",
     "type": "Stock Adapter",
-    "weight": "0.100 kg",
-    "sold_by": "Artisan R.3",
-    "buy_price": "$81",
+    "weight": "0.1 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$107",
     "manufacturer": "General West",
     "numeric_values": {
       "weight": {
@@ -58,14 +88,17 @@
     }
   },
   {
+    "name": "AKM Zhukov Adapter (FDE)",
+    "id": "akm-zhukov-adapter-fde"
+  },
+  {
     "name": "AKS-74U Buffer Tube Adapter",
     "id": "aks-74u-buffer-tube-adapter",
     "type": "Stock Adapter",
-    "weight": "0.100 kg",
+    "weight": "0.1 kg",
     "sold_by": "Turncoat R.3",
-    "manufacturer": "F.A.B",
-    "size_change_horizontal": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2f/AKS-74U_Buf_T_Ad_inspect.png/revision/latest?cb=20251220085824",
+    "buy_price": "$90",
+    "manufacturer": "F.A.B.",
     "numeric_values": {
       "weight": {
         "value": 0.1,
@@ -77,12 +110,61 @@
     "name": "Armacon SVD Stock Adapter",
     "id": "armacon-svd-stock-adapter",
     "type": "Stock Adapter",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.11 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$345",
+    "manufacturer": "Armacon",
     "numeric_values": {
       "weight": {
         "value": 0.11,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Armacon SVD Stock Adapter (Silent Watch)",
+    "id": "armacon-svd-stock-adapter-silent-watch",
+    "type": "Stock Adapter",
+    "weight": "0.11 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Armacon",
+    "numeric_values": {
+      "weight": {
+        "value": 0.11,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Buffer Tube Adapter",
+    "id": "benelli-m4-buffer-tube-adapter",
+    "type": "Stock Adapter",
+    "weight": "0.128 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$330",
+    "manufacturer": "Rowe Tactical",
+    "numeric_values": {
+      "weight": {
+        "value": 0.128,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Buffer Tube Adapter (FDE)",
+    "id": "benelli-m4-buffer-tube-adapter-fde"
+  },
+  {
+    "name": "G36 Picatinny Adapter",
+    "id": "g36-picatinny-adapter",
+    "type": "Stock Adapter",
+    "weight": "0.09 kg",
+    "sold_by": "Vulture R.2",
+    "buy_price": "$150",
+    "manufacturer": "Heckler & Koch",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
         "unit": "kg"
       }
     }
@@ -92,7 +174,21 @@
     "id": "m590-ar-stock-adapter",
     "type": "Stock Adapter",
     "weight": "0.104 kg",
-    "sold_by": "Loot Only",
+    "sold_by": "Loot only",
+    "manufacturer": "General West",
+    "numeric_values": {
+      "weight": {
+        "value": 0.104,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M590 AR Stock Adapter (Raven Team)",
+    "id": "m590-ar-stock-adapter-raven-team",
+    "type": "Stock Adapter",
+    "weight": "0.104 kg",
+    "sold_by": "Loot only",
     "manufacturer": "General West",
     "numeric_values": {
       "weight": {
@@ -105,9 +201,10 @@
     "name": "M870 Stock Adapter",
     "id": "m870-stock-adapter",
     "type": "Stock Adapter",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.3 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$150",
+    "manufacturer": "Mesa Tactical",
     "numeric_values": {
       "weight": {
         "value": 0.3,
@@ -119,13 +216,42 @@
     "name": "MCX Buffer Tube Adapter",
     "id": "mcx-buffer-tube-adapter",
     "type": "Stock Adapter",
-    "weight": "0.090 kg",
-    "sold_by": "Loot only",
-    "manufacturer": "Sig Sauer",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/24/MCX_Buf_T_Ad_inspect.png/revision/latest?cb=20250620103724",
+    "weight": "0.09 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$253",
+    "manufacturer": "SIG Sauer",
     "numeric_values": {
       "weight": {
         "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Buffer Tube Stock Adapter",
+    "id": "sa-vz.-58-buffer-tube-stock-adapter",
+    "type": "Stock Adapter",
+    "weight": "0.33 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$405",
+    "manufacturer": "Gunexpert",
+    "numeric_values": {
+      "weight": {
+        "value": 0.33,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Buffer Tube Stock Adapter (Blackwood Division)",
+    "id": "sa-vz.-58-buffer-tube-stock-adapter-blackwood-division",
+    "type": "Stock Adapter",
+    "weight": "0.33 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Gunexpert",
+    "numeric_values": {
+      "weight": {
+        "value": 0.33,
         "unit": "kg"
       }
     }

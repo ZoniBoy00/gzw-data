@@ -1,44 +1,50 @@
 [
   {
-    "name": "ACOG TA01NSN 4x32 Assault Scope",
-    "id": "acog-ta01nsn-4x32-assault-scope",
+    "name": "Kaps Classic 4x36 OC",
+    "id": "kaps-classic-4x36-oc",
     "type": "Scope",
-    "weight": "0.424 kg",
+    "weight": "0.41 kg",
     "sold_by": "Gunny R.2",
-    "manufacturer": "Trijicon",
-    "weapon_handling": "-8 %",
-    "magnification": "4x",
-    "sighting_range": "600m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/4a/ACOG_4x_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616010150",
+    "buy_price": "$1,360",
+    "manufacturer": "Kaps Optics",
+    "ergonomics": "-8 %",
+    "magnification": "4x - 4xx",
+    "sighting_range": "250m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/e5/Kaps_Classic_4x36_OC_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616233931",
     "numeric_values": {
       "weight": {
-        "value": 0.424,
+        "value": 0.41,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -8.0,
         "unit": "%"
       },
       "sighting_range": {
-        "value": 600.0,
+        "value": 250.0,
         "unit": "m"
       }
     }
   },
   {
-    "name": "Kaps Classic 4x36 OC",
-    "id": "kaps-classic-4x36-oc",
+    "name": "Leupold FXII Scout 2.5x28mm",
+    "id": "leupold-fxii-scout-2.5x28mm",
     "type": "Scope",
-    "weight": "0.410 kg",
-    "sold_by": "Banshee R.1",
-    "manufacturer": "Kaps Optics",
-    "magnification": "4x",
+    "weight": "0.212 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$680",
+    "manufacturer": "Leupold",
+    "ergonomics": "-6 %",
+    "magnification": "2.5x - 2.5xx",
     "sighting_range": "250m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2b/Kaps_3x36_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616233931",
     "numeric_values": {
       "weight": {
-        "value": 0.41,
+        "value": 0.212,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -6.0,
+        "unit": "%"
       },
       "sighting_range": {
         "value": 250.0,
@@ -50,20 +56,44 @@
     "name": "Mosin-Nagant PU 3.5x22 Scope",
     "id": "mosin-nagant-pu-3.5x22-scope",
     "type": "Scope",
-    "weight": "0.600 kg",
+    "weight": "0.6 kg",
     "sold_by": "Artisan R.2",
-    "manufacturer": "Kalashnikov Concern",
-    "weapon_handling": "-8 %",
-    "magnification": "3.5x",
+    "buy_price": "$1,105",
+    "manufacturer": "Kalashnikov concern",
+    "ergonomics": "-8 %",
+    "magnification": "3.5x - 3.5xx",
     "sighting_range": "1,300m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/58/PU_3.5x_inspect.png/revision/latest/scale-to-width-down/267?cb=20250620105351",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/48/Mosin-Nagant_PU_3.5x22_Scope_inspect.png/revision/latest/scale-to-width-down/267?cb=20250620105351",
     "numeric_values": {
       "weight": {
         "value": 0.6,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -8.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "-8 %"
+  },
+  {
+    "name": "Nightforce ATACR 7-35x56mm F1",
+    "id": "nightforce-atacr-7-35x56mm-f1",
+    "type": "Scope",
+    "weight": "1.113 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$5,610",
+    "manufacturer": "Nightforce Optics",
+    "ergonomics": "-15 %",
+    "magnification": "7x - 35xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 1.113,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -15.0,
         "unit": "%"
       }
     }
@@ -73,15 +103,21 @@
     "id": "npz-pso-3-9x24",
     "type": "Scope",
     "weight": "0.997 kg",
-    "sold_by": "Loot only",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$2,040",
     "manufacturer": "General East",
-    "magnification": "3-9x",
+    "ergonomics": "-10 %",
+    "magnification": "3x - 9xx",
     "sighting_range": "900m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1f/PSO_3-9x_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620105015",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2a/NPZ_PSO_3-9x24_inspect.png/revision/latest/scale-to-width-down/268?cb=20250620105015",
     "numeric_values": {
       "weight": {
         "value": 0.997,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -10.0,
+        "unit": "%"
       },
       "sighting_range": {
         "value": 900.0,
@@ -94,15 +130,20 @@
     "id": "pso-1-4x24",
     "type": "Scope",
     "weight": "0.616 kg",
-    "sold_by": "Artisan R.4",
-    "buy_price": "$1,990",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$1,275",
     "manufacturer": "General East",
-    "magnification": "4x",
+    "ergonomics": "-8 %",
+    "magnification": "4x - 4xx",
     "sighting_range": "500m",
     "numeric_values": {
       "weight": {
         "value": 0.616,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -8.0,
+        "unit": "%"
       },
       "sighting_range": {
         "value": 500.0,
@@ -134,51 +175,45 @@
     }
   },
   {
-    "name": "RAZOR 1-6x Rifle Scope",
-    "id": "razor-1-6x-rifle-scope",
+    "name": "RAZOR 1-10x24 Rifle Scope",
+    "id": "razor-1-10x24-rifle-scope",
     "type": "Scope",
-    "weight": "0.610 kg",
-    "sold_by": "Banshee R.4",
-    "buy_price": "$3,250",
-    "manufacturer": "Vortex Optics",
-    "weapon_handling": "-8 %",
-    "magnification": "1x-6xx",
+    "weight": "0.609 kg",
+    "sold_by": "Gunny R.4",
+    "buy_price": "$5,100",
+    "manufacturer": "Vortex optics",
+    "ergonomics": "-8 %",
+    "magnification": "1x - 10xx",
     "sighting_range": "1,000m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f5/Razor_1-6x_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616234259",
     "numeric_values": {
       "weight": {
-        "value": 0.61,
+        "value": 0.609,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -8.0,
         "unit": "%"
       }
     }
   },
   {
-    "name": "SpecterDR 1-4x Assault Scope",
-    "id": "specterdr-1-4x-assault-scope",
+    "name": "RAZOR 1-10x24 Rifle Scope (Serpent Guard)",
+    "id": "razor-1-10x24-rifle-scope-serpent-guard",
     "type": "Scope",
-    "weight": "0.450 kg",
-    "sold_by": "Gunny R.3",
-    "manufacturer": "ELCAN",
+    "weight": "0.609 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Vortex optics",
     "ergonomics": "-8 %",
-    "magnification": "1x-4xx",
-    "sighting_range": "600m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/fa/SpecterDR_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616010807",
+    "magnification": "1x - 10xx",
+    "sighting_range": "1,000m",
     "numeric_values": {
       "weight": {
-        "value": 0.45,
+        "value": 0.609,
         "unit": "kg"
       },
       "ergonomics": {
         "value": -8.0,
         "unit": "%"
-      },
-      "sighting_range": {
-        "value": 600.0,
-        "unit": "m"
       }
     }
   },
@@ -187,69 +222,43 @@
     "id": "viper-pst-gen-ii-5-25x50-rifle-scope",
     "type": "Scope",
     "weight": "0.885 kg",
-    "sold_by": "Banshee R.4",
-    "buy_price": "$2,468",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$4,080",
     "manufacturer": "Vortex optics",
-    "weapon_handling": "-12 %",
-    "magnification": "5x-25xx",
+    "ergonomics": "-12 %",
+    "magnification": "5x - 25xx",
     "sighting_range": "1,000m",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1e/Viper_5x25_inspect.png/revision/latest/scale-to-width-down/268?cb=20250612212727",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/9f/Viper_PST_Gen_II_5-25x50_Rifle_Scope_inspect.png/revision/latest/scale-to-width-down/268?cb=20250612212727",
     "numeric_values": {
       "weight": {
         "value": 0.885,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -12.0,
         "unit": "%"
       }
-    }
+    },
+    "weapon_handling": "-12 %"
   },
   {
-    "name": "Vortex Spitfire HD Gen II 5x",
-    "id": "vortex-spitfire-hd-gen-ii-5x",
+    "name": "Viper PST Gen II 5-25x50 Rifle Scope (Gray Company)",
+    "id": "viper-pst-gen-ii-5-25x50-rifle-scope-gray-company",
     "type": "Scope",
-    "weight": "0.292 kg",
-    "sold_by": "Gunny R.4",
-    "manufacturer": "Vortex Optics",
-    "magnification": "5x",
-    "sighting_range": "600m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d4/Spitfire_5x_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615221730",
+    "weight": "0.885 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Vortex optics",
+    "ergonomics": "-12 %",
+    "magnification": "5x - 25xx",
+    "sighting_range": "1,000m",
     "numeric_values": {
       "weight": {
-        "value": 0.292,
+        "value": 0.885,
         "unit": "kg"
       },
-      "sighting_range": {
-        "value": 600.0,
-        "unit": "m"
-      }
-    }
-  },
-  {
-    "name": "Vudu 1-6x24 FFP Rifle Scope",
-    "id": "vudu-1-6x24-ffp-rifle-scope",
-    "type": "Scope",
-    "weight": "0.570 kg",
-    "sold_by": "Loot Only",
-    "manufacturer": "Eotech",
-    "weapon_handling": "-8.0 %",
-    "magnification": "1-6x",
-    "sighting_range": "1000m",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/fa/Vudu_1-6x_inspect.png/revision/latest/scale-to-width-down/268?cb=20250515042048",
-    "numeric_values": {
-      "weight": {
-        "value": 0.57,
-        "unit": "kg"
-      },
-      "weapon_handling": {
-        "value": -8.0,
+      "ergonomics": {
+        "value": -12.0,
         "unit": "%"
-      },
-      "sighting_range": {
-        "value": 1000.0,
-        "unit": "m"
       }
     }
   },
@@ -258,19 +267,82 @@
     "id": "vudu-3.5-18x50-ffp-rifle-scope",
     "type": "Scope",
     "weight": "0.952 kg",
-    "sold_by": "Banshee R.3",
-    "buy_price": "$2,420",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$3,400",
     "manufacturer": "Eotech",
-    "weapon_handling": "-12 %",
-    "magnification": "3.5x-18xx",
+    "ergonomics": "-12 %",
+    "magnification": "3.5x - 18xx",
     "sighting_range": "1,000m",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.952,
         "unit": "kg"
       },
-      "weapon_handling": {
+      "ergonomics": {
+        "value": -12.0,
+        "unit": "%"
+      }
+    },
+    "weapon_handling": "-12 %"
+  },
+  {
+    "name": "Vudu 3.5-18x50 FFP Rifle Scope (Hunter Team)",
+    "id": "vudu-3.5-18x50-ffp-rifle-scope-hunter-team",
+    "type": "Scope",
+    "weight": "0.952 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Eotech",
+    "ergonomics": "-12 %",
+    "magnification": "3.5x - 18xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.952,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Vudu 3.5-18x50 FFP Rifle Scope (Silent Watch)",
+    "id": "vudu-3.5-18x50-ffp-rifle-scope-silent-watch",
+    "type": "Scope",
+    "weight": "0.952 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Eotech",
+    "ergonomics": "-12 %",
+    "magnification": "3.5x - 18xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.952,
+        "unit": "kg"
+      },
+      "ergonomics": {
+        "value": -12.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Yen's Viper PST Gen II 5-25x50 Rifle Scope",
+    "id": "yens-viper-pst-gen-ii-5-25x50-rifle-scope",
+    "type": "Scope",
+    "weight": "0.885 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "ergonomics": "-12 %",
+    "magnification": "5x - 25xx",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.885,
+        "unit": "kg"
+      },
+      "ergonomics": {
         "value": -12.0,
         "unit": "%"
       }

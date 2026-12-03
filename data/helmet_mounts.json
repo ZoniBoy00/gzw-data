@@ -21,10 +21,11 @@
     "name": "PVS-14 Arm",
     "id": "pvs-14-arm",
     "type": "Mount",
-    "weight": "0.060kg",
+    "weight": "0.06 kg",
     "sold_by": "Banshee R.2",
+    "buy_price": "$64",
     "manufacturer": "Wilcox Industries",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/ae/Arm_inspect.png/revision/latest/scale-to-width-down/267?cb=20250206022336",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5e/PVS-14_Arm_inspect.png/revision/latest/scale-to-width-down/267?cb=20250206022336",
     "numeric_values": {
       "weight": {
         "value": 0.06,

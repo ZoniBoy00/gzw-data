@@ -3,122 +3,229 @@
     "name": "1911 .45ACP 15-Round Extended Magazine",
     "id": "1911-.45acp-15-round-extended-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
+    "weight": "0.086 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$100",
+    "manufacturer": "Promag Industries",
+    "reload_speed": "+10 %",
+    "capacity": "15 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.086,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    },
     "size_change_vertical": "???",
     "caliber": ".45 ACP"
+  },
+  {
+    "name": "AK 5.45x39mm 10-Round Polymer Magazine",
+    "id": "ak-5.45x39mm-10-round-polymer-magazine",
+    "type": "Magazine",
+    "weight": "0.068 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$49",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "-8 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.068,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -8.0,
+        "unit": "%"
+      }
+    }
   },
   {
     "name": "AK 5.45x39mm 30-Round PMAG Magazine",
     "id": "ak-5.45x39mm-30-round-pmag-magazine",
     "type": "Magazine",
-    "weight": "0.170 kg",
+    "weight": "0.17 kg",
     "sold_by": "Turncoat R.3",
-    "buy_price": "$101",
+    "buy_price": "$130",
     "manufacturer": "Magpul",
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.45x39mm",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.17,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": 6.0,
+        "value": -2.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.45x39mm"
   },
   {
     "name": "AK 5.45×39mm 30-Round Bakelite Magazine",
     "id": "ak-5.45×39mm-30-round-bakelite-magazine",
     "type": "Magazine",
-    "weight": "0.220 kg",
-    "sold_by": "Turncoat R.1",
-    "buy_price": "$76",
-    "manufacturer": "Kalashnikov Concern",
-    "reload_speed": "2 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.45x39mm",
+    "weight": "0.22 kg",
+    "sold_by": "Turncoat R.2",
+    "buy_price": "$98",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.22,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": 2.0,
+        "value": -2.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.45x39mm"
   },
   {
     "name": "AK 5.45×39mm 30-Round Black Magazine",
     "id": "ak-5.45×39mm-30-round-black-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "Kalashnikov Concern",
-    "reload_speed": "??? %",
+    "weight": "0.22 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.22,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    },
     "size_change_vertical": "???",
     "caliber": "5.45x39mm"
   },
   {
-    "name": "AK 7.62x39mm 10-Round Steel Magazine",
-    "id": "ak-7.62x39mm-10-round-steel-magazine",
+    "name": "AK 7.62x39 Schmeisser 60-round Magazine",
+    "id": "schmeisser-ak-7.62x39-60-round-magazine",
     "type": "Magazine",
-    "weight": "0.080 kg",
-    "sold_by": "Artisan R.1",
-    "manufacturer": "Kalashnikov concern",
-    "caliber": "7.62x39mm",
+    "weight": "0.3 kg",
+    "sold_by": "Black: Turncoat R.4 FDE: Loot only Green: Loot only",
+    "buy_price": "$195",
+    "manufacturer": "Schmeisser",
+    "reload_speed": "+10 %",
+    "capacity": "60 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/aa/AK_7.62x39_Schmeisser_60-round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614011844",
     "numeric_values": {
       "weight": {
-        "value": 0.08,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "AK 7.62x39mm 30-Round Bakelite Magazine",
-    "id": "ak-7.62x39mm-30-round-bakelite-magazine",
-    "type": "Magazine",
-    "weight": "0.240 kg",
-    "sold_by": "Artisan R.2",
-    "manufacturer": "Kalashnikov concern",
-    "reload_speed": "+2 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm",
-    "numeric_values": {
-      "weight": {
-        "value": 0.24,
+        "value": 0.3,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": 2.0,
+        "value": 10.0,
         "unit": "%"
       }
     }
   },
   {
-    "name": "AK 7.62x39mm 30-Round PMAG Magazine",
-    "id": "ak-7.62x39mm-30-round-pmag-magazine",
+    "name": "AK 7.62x39 Schmeisser 60-round Magazine (FDE)",
+    "id": "ak-7.62x39-schmeisser-60-round-magazine-fde"
+  },
+  {
+    "name": "AK 7.62x39 Schmeisser 60-round Magazine (Green)",
+    "id": "ak-7.62x39-schmeisser-60-round-magazine-green"
+  },
+  {
+    "name": "AK 7.62x39mm 10-Round Steel Magazine",
+    "id": "ak-7.62x39mm-10-round-steel-magazine",
     "type": "Magazine",
-    "weight": "0.725 kg",
-    "sold_by": "???",
-    "manufacturer": "Magpul",
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a2/AK_7.62_Mag_PMAG%2830_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617004309",
+    "weight": "0.08 kg",
+    "sold_by": "Turncoat R.2",
+    "buy_price": "$47",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "-10 %",
+    "capacity": "10 Rounds",
     "numeric_values": {
       "weight": {
-        "value": 0.725,
+        "value": 0.08,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": 6.0,
+        "value": -10.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "7.62x39mm"
+  },
+  {
+    "name": "AK 7.62x39mm 30-Round Bakelite Magazine",
+    "id": "ak-7.62x39mm-30-round-bakelite-magazine",
+    "type": "Magazine",
+    "weight": "0.24 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.24,
+        "unit": "kg"
+      }
+    },
+    "reload_speed": "+2 %",
+    "size_change_vertical": "+1",
+    "caliber": "7.62x39mm"
+  },
+  {
+    "name": "AK 7.62x39mm 30-Round PMAG Magazine",
+    "id": "ak-7.62x39mm-30-round-pmag-magazine",
+    "type": "Magazine",
+    "weight": "0.2 kg",
+    "sold_by": "Turncoat R.3 FDE: Loot only",
+    "buy_price": "$129",
+    "manufacturer": "Magpul",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/72/AK_7.62x39mm_30-Round_PMAG_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617004309",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "7.62x39mm"
+  },
+  {
+    "name": "AK 7.62x39mm 30-Round PMAG Magazine (FDE)",
+    "id": "ak-7.62x39mm-30-round-pmag-magazine-fde"
+  },
+  {
+    "name": "AK 7.62x39mm 30-Round PMAG Magazine (Jackal Company)",
+    "id": "ak-7.62x39mm-30-round-pmag-magazine-jackal-company",
+    "type": "Magazine",
+    "weight": "0.2 kg",
+    "sold_by": "Artisan R.1 after completing Artisan 's task Chameleon - AKMN (JC)",
+    "buy_price": "$140",
+    "manufacturer": "Magpul",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -2.0,
         "unit": "%"
       }
     }
@@ -127,22 +234,20 @@
     "name": "AK 7.62x39mm 30-Round Stamped Magazine",
     "id": "ak-7.62x39mm-30-round-stamped-magazine",
     "type": "Magazine",
-    "weight": "0.370 kg",
-    "sold_by": "Artisan R.1",
+    "weight": "0.37 kg",
+    "sold_by": "Turncoat R.2",
+    "buy_price": "$96",
     "manufacturer": "Kalashnikov concern",
-    "reload_speed": "+2 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm",
+    "capacity": "30 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.37,
         "unit": "kg"
-      },
-      "reload_speed": {
-        "value": 2.0,
-        "unit": "%"
       }
-    }
+    },
+    "reload_speed": "+2 %",
+    "size_change_vertical": "+1",
+    "caliber": "7.62x39mm"
   },
   {
     "name": "AK12 5.45x39mm 30-Round Magazine",
@@ -151,42 +256,41 @@
     "weight": "0.181 kg",
     "sold_by": "Turncoat R.3",
     "buy_price": "$146",
-    "manufacturer": "Kalashnikov Concern",
-    "reload_speed": "+6 %",
-    "caliber": "5.45x39mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/93/AK12_Mag%2830_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617011648",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/40/AK12_5.45x39mm_30-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617011648",
     "numeric_values": {
       "weight": {
         "value": 0.181,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": 6.0,
+        "value": -2.0,
         "unit": "%"
       }
-    }
+    },
+    "caliber": "5.45x39mm"
   },
   {
     "name": "AK15 7.62x39mm 30-Round Magazine",
     "id": "ak15-7.62x39mm-30-round-magazine",
     "type": "Magazine",
-    "weight": "0.670 kg",
-    "sold_by": "Artisan R.3",
-    "manufacturer": "Kalashnikov Concern",
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ed/AK_7.62_Mag_AK15%2830_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615192239",
+    "weight": "0.181 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$90",
+    "manufacturer": "Kalashnikov concern",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/fa/AK15_7.62x39mm_30-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250615192239",
     "numeric_values": {
       "weight": {
-        "value": 0.67,
+        "value": 0.181,
         "unit": "kg"
-      },
-      "reload_speed": {
-        "value": 6.0,
-        "unit": "%"
       }
-    }
+    },
+    "reload_speed": "+6 %",
+    "size_change_vertical": "+1",
+    "caliber": "7.62x39mm"
   },
   {
     "name": "AK19 5.56x45mm 30-Round Magazine",
@@ -194,32 +298,46 @@
     "type": "Magazine",
     "weight": "0.181 kg",
     "sold_by": "Turncoat R.3",
-    "buy_price": "$68",
+    "buy_price": "$90",
     "manufacturer": "Kalashnikov concern",
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO",
+    "capacity": "30 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.181,
         "unit": "kg"
-      },
-      "reload_speed": {
-        "value": 6.0,
-        "unit": "%"
       }
-    }
+    },
+    "reload_speed": "+6 %",
+    "size_change_vertical": "+1",
+    "caliber": "5.56x45mm NATO"
   },
   {
     "name": "AK308 7.62x51mm 20-Round Magazine",
     "id": "ak308-7.62x51mm-20-round-magazine",
     "type": "Magazine",
     "weight": "0.181 kg",
-    "sold_by": "Turncoat R.3",
-    "buy_price": "$55",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$73",
     "manufacturer": "Kalashnikov concern",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.181,
+        "unit": "kg"
+      }
+    },
     "size_change_vertical": "+1",
-    "caliber": "7.62x51mm NATO",
+    "caliber": "7.62x51mm NATO"
+  },
+  {
+    "name": "AK308 7.62x51mm 20-Round Magazine (Hunter Team)",
+    "id": "ak308-7.62x51mm-20-round-magazine-hunter-team",
+    "type": "Magazine",
+    "weight": "0.181 kg",
+    "sold_by": "Vulture R.1 after completing Vulture 's task Chameleon - AK-308 (HT)",
+    "buy_price": "$73",
+    "manufacturer": "Kalashnikov concern",
+    "capacity": "20 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.181,
@@ -231,20 +349,66 @@
     "name": "AK74 5.45x39mm 60-Round Magazine",
     "id": "ak74-5.45x39mm-60-round-magazine",
     "type": "Magazine",
-    "weight": "0.300 kg",
-    "sold_by": "Turncoat R.4",
-    "buy_price": "$165",
+    "weight": "0.3 kg",
+    "sold_by": "Turncoat R.4 FDE: Loot only Green: Loot only",
+    "buy_price": "$212",
     "manufacturer": "Pufgun",
-    "reload_speed": "-16 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.45x39mm",
+    "reload_speed": "+10 %",
+    "capacity": "60 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.3,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": -16.0,
+        "value": 10.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.45x39mm"
+  },
+  {
+    "name": "AK74 5.45x39mm 60-Round Magazine (FDE)",
+    "id": "ak74-5.45x39mm-60-round-magazine-fde"
+  },
+  {
+    "name": "AK74 5.45x39mm 60-Round Magazine (Green)",
+    "id": "ak74-5.45x39mm-60-round-magazine-green"
+  },
+  {
+    "name": "Alien 9x19mm 10-Round Magazine",
+    "id": "alien-9x19mm-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.1 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$244",
+    "manufacturer": "Laugo Arms",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Alien 9x19mm 17-Round Magazine",
+    "id": "alien-9x19mm-17-round-magazine",
+    "type": "Magazine",
+    "weight": "0.157 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$256",
+    "manufacturer": "Laugo Arms",
+    "reload_speed": "+2 %",
+    "capacity": "17 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.157,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
         "unit": "%"
       }
     }
@@ -255,19 +419,192 @@
     "type": "Magazine",
     "weight": "0.263 kg",
     "sold_by": "Gunny R.4",
+    "buy_price": "$202",
     "manufacturer": "Schmeisser",
-    "reload_speed": "-16 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/52/ATI_5.56-.300_BLK_Mag%2860_rnds%29_inspect.png/revision/latest?cb=20250620105945",
+    "reload_speed": "+10 %",
+    "capacity": "60 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b3/ATI_S60_5.56x45mm_.300_BLK_60-Round_Magazine_inspect.png/revision/latest?cb=20250620105945",
     "numeric_values": {
       "weight": {
         "value": 0.263,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": -16.0,
+        "value": 10.0,
         "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+  },
+  {
+    "name": "ATI S60 5.56x45mm/.300 BLK 60-Round Magazine (Ghost Nomad)",
+    "id": "ati-s60-5.56x45mm/.300-blk-60-round-magazine-ghost-nomad",
+    "type": "Magazine",
+    "weight": "0.263 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Chameleon - SIG MCX (GN)",
+    "buy_price": "$280",
+    "manufacturer": "Schmeisser",
+    "reload_speed": "+10 %",
+    "capacity": "60 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.263,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "ATI S60 5.56x45mm/.300 BLK 60-Round Magazine (Phantom Lance)",
+    "id": "ati-s60-5.56x45mm/.300-blk-60-round-magazine-phantom-lance",
+    "type": "Magazine",
+    "weight": "0.263 kg",
+    "sold_by": "Gunny R.1 after completing Gunny 's task Chameleon - DDM4 (PL)",
+    "buy_price": "$280",
+    "manufacturer": "Schmeisser",
+    "reload_speed": "+10 %",
+    "capacity": "60 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.263,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "ATI S60 5.56x45mm/.300 BLK 60-Round Magazine (Serpent Guard)",
+    "id": "ati-s60-5.56x45mm/.300-blk-60-round-magazine-serpent-guard",
+    "type": "Magazine",
+    "weight": "0.263 kg",
+    "sold_by": "Gunny R.1 after completing Gunny 's task Chameleon - L403A1 (SG)",
+    "buy_price": "$280",
+    "manufacturer": "Schmeisser",
+    "reload_speed": "+10 %",
+    "capacity": "60 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.263,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 12-Gauge 5-Round Magazine",
+    "id": "benelli-m4-12-gauge-5-round-magazine",
+    "type": "Magazine",
+    "weight": "0.384 kg",
+    "sold_by": "Gunny R.3 FDE: Loot only Silver: Loot only",
+    "buy_price": "$300",
+    "manufacturer": "Benelli",
+    "size_change_horizontal": "+1",
+    "capacity": "5 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.384,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 12-Gauge 5-Round Magazine (FDE)",
+    "id": "benelli-m4-12-gauge-5-round-magazine-fde"
+  },
+  {
+    "name": "Benelli M4 12-Gauge 5-Round Magazine (Riot Echo)",
+    "id": "benelli-m4-12-gauge-5-round-magazine-riot-echo",
+    "type": "Magazine",
+    "weight": "0.384 kg",
+    "sold_by": "Gunny R.1 after completing Gunny 's task Chameleon - Benelli M4 (RE)",
+    "buy_price": "$380",
+    "manufacturer": "Benelli",
+    "reload_speed": "-1 %",
+    "size_change_horizontal": "+1",
+    "capacity": "5 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.384,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -1.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 12-Gauge 5-Round Magazine (Silver)",
+    "id": "benelli-m4-12-gauge-5-round-magazine-silver"
+  },
+  {
+    "name": "Benelli M4 12-Gauge 7-Round Magazine",
+    "id": "benelli-m4-12-gauge-7-round-magazine",
+    "type": "Magazine",
+    "weight": "0.485 kg",
+    "sold_by": "Gunny R.4 FDE: Loot only Silver: Loot only",
+    "buy_price": "$310",
+    "manufacturer": "Benelli",
+    "reload_speed": "+2 %",
+    "size_change_horizontal": "+1",
+    "capacity": "7 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.485,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 12-Gauge 7-Round Magazine (FDE)",
+    "id": "benelli-m4-12-gauge-7-round-magazine-fde"
+  },
+  {
+    "name": "Benelli M4 12-Gauge 7-Round Magazine (Silver)",
+    "id": "benelli-m4-12-gauge-7-round-magazine-silver"
+  },
+  {
+    "name": "Bloodhound's M-201C 9x19mm 8-Round Magazine",
+    "id": "bloodhounds-m-201c-9x19mm-8-round-magazine",
+    "type": "Magazine",
+    "weight": "0.09 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Broker's M9A1 9x19mm 15-Round Magazine",
+    "id": "brokers-m9a1-9x19mm-15-round-magazine",
+    "type": "Magazine",
+    "weight": "0.065 kg",
+    "sold_by": "Gunny R.1 after completing Gunny 's task Like a Boss - Broker's M9A1",
+    "buy_price": "$250",
+    "manufacturer": "EGMT",
+    "capacity": "15 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.065,
+        "unit": "kg"
       }
     }
   },
@@ -275,15 +612,47 @@
     "name": "Buran's AK 5.45×39mm 30-Round Magazine",
     "id": "burans-ak-5.45×39mm-30-round-magazine",
     "type": "Magazine",
-    "weight": "0.220 kg",
-    "sold_by": "Turncoat",
+    "weight": "0.22 kg",
+    "sold_by": "Turncoat R.1 after completing Turncoat 's task Like a Boss - Buran's AK-74N",
     "buy_price": "$280",
     "manufacturer": "EGMT",
-    "caliber": "5.45x39mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a9/Buran%27s_AK_5.45x39mm_30-Round_Magazine_inspect.png/revision/latest?cb=20260606115706",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/61/Buran%27s_AK_5.45%C3%9739mm_30-Round_Magazine_inspect.png/revision/latest?cb=20260606115706",
     "numeric_values": {
       "weight": {
         "value": 0.22,
+        "unit": "kg"
+      }
+    },
+    "caliber": "5.45x39mm"
+  },
+  {
+    "name": "Chaonai's Type 51 7.62x25mm 8-Round Magazine",
+    "id": "chaonais-type-51-7.62x25mm-8-round-magazine",
+    "type": "Magazine",
+    "weight": "0.09 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Colonel's Type 51 7.62x25mm 8-Round Magazine",
+    "id": "colonels-type-51-7.62x25mm-8-round-magazine",
+    "type": "Magazine",
+    "weight": "0.09 kg",
+    "sold_by": "Artisan R.1 after completing Artisan 's task Like a Boss - Colonel's Type 51",
+    "buy_price": "$180",
+    "manufacturer": "EGMT",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
         "unit": "kg"
       }
     }
@@ -292,53 +661,57 @@
     "name": "Colt 1911 .45ACP 7-Round Magazine",
     "id": "colt-1911-.45acp-7-round-magazine",
     "type": "Magazine",
-    "weight": "0.215 kg",
-    "sold_by": "Loot only",
-    "manufacturer": "Colt",
-    "caliber": ".45 ACP",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/1911_Mag%287_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727212538",
+    "weight": "0.068 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$42",
+    "manufacturer": "COLT",
+    "capacity": "7 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0e/Colt_1911_.45ACP_7-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727212538",
     "numeric_values": {
       "weight": {
-        "value": 0.215,
+        "value": 0.068,
         "unit": "kg"
       }
-    }
+    },
+    "caliber": ".45 ACP"
   },
   {
     "name": "DD 5.56x45mm/.300 BLK 32-Round Magazine",
     "id": "dd-5.56x45mm/.300-blk-32-round-magazine",
     "type": "Magazine",
-    "weight": "0.110 kg",
+    "weight": "0.11 kg",
     "sold_by": "Gunny R.3",
+    "buy_price": "$153",
     "manufacturer": "Daniel Defense",
-    "reload_speed": "-5 %",
-    "size_change_vertical": "+1",
-    "caliber": ".300 BLK / 5.56x45mm 5.56x45mm NATO .300 AAC Blackout",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f8/DD_5.56-.300_BLK_Mag%2832_rnds%29_inspect.png/revision/latest?cb=20250531195600",
+    "reload_speed": "+5 %",
+    "capacity": "32 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/45/DD_5.56x45mm_.300_BLK_32-Round_Magazine_inspect.png/revision/latest?cb=20250531195600",
     "numeric_values": {
       "weight": {
         "value": 0.11,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": -5.0,
+        "value": 5.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1",
+    "caliber": ".300 BLK / 5.56x45mm 5.56x45mm NATO .300 AAC Blackout"
   },
   {
-    "name": "Firebrand's AK 5.45x39mm 30-Round Black Magazine",
-    "id": "firebrands-ak-5.45x39mm-30-round-black-magazine",
+    "name": "FAB Sa vz. 58 7.62x39mm 30-Round Magazine",
+    "id": "fab-sa-vz.-58-7.62x39mm-30-round-magazine",
     "type": "Magazine",
-    "weight": "0.220 kg",
-    "sold_by": "Turncoat after Like a Boss - Grin's 1911 C",
-    "manufacturer": "EGMT",
-    "reload_speed": "-2.0 %",
-    "caliber": "5.45x39mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/7e/Firebrands_AK_5.45_Mag_Black%2830_rnds%29_inspect.png/revision/latest?cb=20260512120936",
+    "weight": "0.165 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$103",
+    "manufacturer": "F.A.B.",
+    "reload_speed": "-2 %",
+    "capacity": "30 Rounds",
     "numeric_values": {
       "weight": {
-        "value": 0.22,
+        "value": 0.165,
         "unit": "kg"
       },
       "reload_speed": {
@@ -348,26 +721,202 @@
     }
   },
   {
+    "name": "FAB Sa vz. 58 7.62x39mm 30-Round Magazine (Blackwood Division)",
+    "id": "fab-sa-vz.-58-7.62x39mm-30-round-magazine-blackwood-division",
+    "type": "Magazine",
+    "weight": "0.165 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Chameleon - Sa vz. 58 (BD)",
+    "buy_price": "$160",
+    "manufacturer": "F.A.B.",
+    "reload_speed": "-3 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.165,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "FAMAS 5.56x45mm 25-Round Steel Magazine",
+    "id": "famas-5.56x45mm-25-round-steel-magazine",
+    "type": "Magazine",
+    "weight": "0.25 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$120",
+    "manufacturer": "MAS",
+    "capacity": "25 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.25,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Firebrand's AK 5.45×39mm 30-Round Black Magazine",
+    "id": "firebrands-ak-5.45x39mm-30-round-black-magazine",
+    "type": "Magazine",
+    "weight": "0.22 kg",
+    "sold_by": "Turncoat R.1 after completing Turncoat 's task Like a Boss - Firebrand's AKS-74U",
+    "buy_price": "$198",
+    "manufacturer": "EGMT",
+    "reload_speed": "+2 %",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/64/Firebrand%27s_AK_5.45%C3%9739mm_30-Round_Black_Magazine_inspect.png/revision/latest?cb=20260512120936",
+    "numeric_values": {
+      "weight": {
+        "value": 0.22,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 7.62x51mm 15-Round Aluminum Magazine",
+    "id": "g3-7.62x51mm-15-round-aluminum-magazine",
+    "type": "Magazine",
+    "weight": "0.25 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$210",
+    "manufacturer": "Heckler & Koch",
+    "capacity": "15 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.25,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "G3 7.62x51mm 20-Round Aluminum Magazine",
+    "id": "g3-7.62x51mm-20-round-aluminum-magazine",
+    "type": "Magazine",
+    "weight": "0.3 kg",
+    "sold_by": "Artisan R.4",
+    "buy_price": "$190",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+5 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 7.62x51mm 20-Round Polymer Magazine",
+    "id": "g3-7.62x51mm-20-round-polymer-magazine",
+    "type": "Magazine",
+    "weight": "0.2 kg",
+    "sold_by": "Loot only FDE: Loot only",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+5 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G3 7.62x51mm 20-Round Polymer Magazine (FDE)",
+    "id": "g3-7.62x51mm-20-round-polymer-magazine-fde"
+  },
+  {
+    "name": "G3 7.62x51mm 20-Round Polymer Magazine (Zero Hour)",
+    "id": "g3-7.62x51mm-20-round-polymer-magazine-zero-hour",
+    "type": "Magazine",
+    "weight": "0.2 kg",
+    "sold_by": "Artisan R.1 after completing Artisan 's task Chameleon - G3 (ZH)",
+    "buy_price": "$280",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+4 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 5.56x45mm 20-Round Magazine",
+    "id": "g36-5.56x45mm-20-round-magazine",
+    "type": "Magazine",
+    "weight": "0.15 kg",
+    "sold_by": "Vulture R.1",
+    "buy_price": "$160",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "-3 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.15,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "G36 5.56x45mm 30-Round Magazine",
+    "id": "g36-5.56x45mm-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.15 kg",
+    "sold_by": "Vulture R.2",
+    "buy_price": "$190",
+    "manufacturer": "Heckler & Koch",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.15,
+        "unit": "kg"
+      }
+    }
+  },
+  {
     "name": "Glock 17 9x19mm 17-Round Magazine",
     "id": "glock-17-9x19mm-17-round-magazine",
     "type": "Magazine",
     "weight": "0.048 kg",
-    "sold_by": "Gunny R.1",
-    "manufacturer": "Glock",
-    "reload_speed": "+0 %",
-    "size_change_vertical": "+1",
-    "caliber": "9x19mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ea/G17_Mag%2817_rnds%29_inspect.png/revision/latest/scale-to-width-down/267?cb=20240509115145",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$74",
+    "manufacturer": "GLOCK",
+    "capacity": "17 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d9/Glock_17_9x19mm_17-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/267?cb=20240509115145",
     "numeric_values": {
       "weight": {
         "value": 0.048,
         "unit": "kg"
-      },
-      "reload_speed": {
-        "value": 0.0,
-        "unit": "%"
       }
-    }
+    },
+    "reload_speed": "+0 %",
+    "size_change_vertical": "+1",
+    "caliber": "9x19mm"
   },
   {
     "name": "Glock 17 9x19mm 27-Round Magazine",
@@ -375,13 +924,122 @@
     "type": "Magazine",
     "weight": "0.056 kg",
     "sold_by": "Banshee R.3",
+    "buy_price": "$158",
     "manufacturer": "Promag Industries",
-    "reload_speed": "-10 %",
-    "size_change_vertical": "+1",
-    "caliber": "9x19mm",
+    "reload_speed": "+10 %",
+    "capacity": "27 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.056,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "9x19mm"
+  },
+  {
+    "name": "Glock 17 9x19mm 27-Round Magazine (Wolf Brigade)",
+    "id": "glock-17-9x19mm-27-round-magazine-wolf-brigade",
+    "type": "Magazine",
+    "weight": "0.056 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Chameleon - Glock 18C (WB)",
+    "buy_price": "$210",
+    "manufacturer": "Promag Industries",
+    "reload_speed": "+9 %",
+    "capacity": "27 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.056,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 9.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Golden Boy's Colt 1911 .45ACP 7-Round Magazine",
+    "id": "golden-boys-colt-1911-.45acp-7-round-magazine",
+    "type": "Magazine",
+    "weight": "0.086 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "capacity": "7 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.086,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Grin's Colt 1911 .45ACP 7-Round Magazine",
+    "id": "grins-colt-1911-.45acp-7-round-magazine",
+    "type": "Magazine",
+    "weight": "0.068 kg",
+    "sold_by": "Vulture R.1 after completing Vulture 's task Like a Boss - Grin's 1911 C",
+    "buy_price": "$280",
+    "manufacturer": "EGMT",
+    "capacity": "7 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/cd/Grin%27s_Colt_1911_.45ACP_7-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20260512044823",
+    "numeric_values": {
+      "weight": {
+        "value": 0.068,
+        "unit": "kg"
+      }
+    },
+    "caliber": ".45 ACP"
+  },
+  {
+    "name": "Kaptei's Glock 17 9x19mm 17-Round Magazine",
+    "id": "kapteis-glock-17-9x19mm-17-round-magazine",
+    "type": "Magazine",
+    "weight": "0.048 kg",
+    "sold_by": "Gunny R.1 after completing Gunny 's task Like a Boss - Kaptei's Glock 17",
+    "buy_price": "$320",
+    "manufacturer": "EGMT",
+    "capacity": "17 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.048,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M-201C 9x19mm 8-Round Magazine",
+    "id": "m-201c-9x19mm-8-round-magazine",
+    "type": "Magazine",
+    "weight": "0.09 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$40",
+    "manufacturer": "Norinco",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M1A Springfield 10-Round Magazine",
+    "id": "m1a-springfield-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.136 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$136",
+    "manufacturer": "Springfield",
+    "reload_speed": "-10 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.136,
         "unit": "kg"
       },
       "reload_speed": {
@@ -391,261 +1049,18 @@
     }
   },
   {
-    "name": "Grin's Colt 1911 .45ACP 7-Round Magazine",
-    "id": "grins-colt-1911-.45acp-7-round-magazine",
+    "name": "M1A Springfield 20-Round Magazine",
+    "id": "m1a-springfield-20-round-magazine",
     "type": "Magazine",
-    "weight": "0.068 kg",
-    "sold_by": "Vulture R.1",
-    "manufacturer": "Colt",
-    "caliber": ".45 ACP",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/93/Grins_1911_Mag%287_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260512044823",
-    "numeric_values": {
-      "weight": {
-        "value": 0.068,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "M590 12GA 10-Round Magazine",
-    "id": "m590-12ga-10-round-magazine",
-    "type": "Magazine",
-    "weight": "0.940 kg",
-    "sold_by": "???",
-    "manufacturer": "Nordic Components",
-    "reload_speed": "??? %",
-    "size_change_horizontal": "???",
-    "accepted_ammunition": "12GA FC 00 Buckshot 12GA 00 Buckshot 12GA Slug 12GA SST Sabot Slug",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/4/45/M590_Mag%2810_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614000956",
-    "caliber": "12 Gauge",
-    "numeric_values": {
-      "weight": {
-        "value": 0.94,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "M590 12ga 6-Round Cap",
-    "id": "m590-12ga-6-round-cap",
-    "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
-    "size_change_horizontal": "???",
-    "accepted_ammunition": "12GA FC 00 Buckshot 12GA 00 Buckshot 12GA Slug 12GA SST Sabot Slug",
-    "caliber": "12 Gauge"
-  },
-  {
-    "name": "M700 7.62x51mm 10-Round Magazine",
-    "id": "m700-7.62x51mm-10-round-magazine",
-    "type": "Magazine",
-    "weight": "0.250 kg",
-    "sold_by": "Banshee R.2",
-    "buy_price": "$110",
-    "manufacturer": "Accuracy International",
-    "reload_speed": "-6 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x51mm NATO",
-    "numeric_values": {
-      "weight": {
-        "value": 0.25,
-        "unit": "kg"
-      },
-      "reload_speed": {
-        "value": -6.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "M700 7.62x51mm 10-Round PMAG AC Magazine",
-    "id": "m700-7.62x51mm-10-round-pmag-ac-magazine",
-    "type": "Magazine",
-    "weight": "0.124 kg",
-    "sold_by": "Loot Only",
-    "manufacturer": "Magpul",
-    "reload_speed": "-4.0 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x51mm NATO",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d0/M700_PMAG10_inspect.PNG/revision/latest?cb=20251106021545",
-    "numeric_values": {
-      "weight": {
-        "value": 0.124,
-        "unit": "kg"
-      },
-      "reload_speed": {
-        "value": -4.0,
-        "unit": "%"
-      }
-    }
-  },
-  {
-    "name": "M700 7.62x51mm 5-Round Magazine",
-    "id": "m700-7.62x51mm-5-round-magazine",
-    "type": "Magazine",
-    "weight": "0.170 kg",
-    "sold_by": "Banshee R.1",
-    "manufacturer": "Accuracy International",
-    "caliber": "7.62x51mm NATO",
-    "numeric_values": {
-      "weight": {
-        "value": 0.17,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "M870 12ga 10-Round Magazine",
-    "id": "m870-12ga-10-round-magazine",
-    "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
-    "size_change_horizontal": "???",
-    "accepted_ammunition": "12GA FC 00 Buckshot 12GA 00 Buckshot 12GA Slug 12GA SST Sabot Slug",
-    "caliber": "12 Gauge"
-  },
-  {
-    "name": "M870 12ga 4-Round Cap",
-    "id": "m870-12ga-4-round-cap",
-    "type": "Magazine",
-    "weight": "0.100 kg",
-    "sold_by": "Gunny R.1",
-    "manufacturer": "General West",
-    "accepted_ammunition": "12GA FC 00 Buckshot 12GA 00 Buckshot 12GA Slug 12GA SST Sabot Slug",
-    "caliber": "12 Gauge",
-    "numeric_values": {
-      "weight": {
-        "value": 0.1,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "M870 12ga 6-Round Magazine",
-    "id": "m870-12ga-6-round-magazine",
-    "type": "Magazine",
-    "weight": "0.250 kg",
-    "sold_by": "Gunny R.2",
-    "manufacturer": "Remington",
-    "size_change_horizontal": "+2",
-    "accepted_ammunition": "12GA FC 00 Buckshot 12GA 00 Buckshot 12GA Slug 12GA SST Sabot Slug",
-    "caliber": "12 Gauge",
-    "numeric_values": {
-      "weight": {
-        "value": 0.25,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "M9A1 9x19mm 15-Round Magazine",
-    "id": "m9a1-9x19mm-15-round-magazine",
-    "type": "Magazine",
-    "weight": "0.065 kg",
-    "sold_by": "Gunny R.1",
-    "manufacturer": "Beretta",
-    "reload_speed": "??? %",
-    "size_change_vertical": "???",
-    "caliber": "9x19mm",
-    "numeric_values": {
-      "weight": {
-        "value": 0.065,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "M9A1 9x19mm 30-Round Magazine",
-    "id": "m9a1-9x19mm-30-round-magazine",
-    "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
-    "size_change_vertical": "???",
-    "caliber": "9x19mm"
-  },
-  {
-    "name": "Mosin-Nagant 7.62x54R 10-Round Archangel Magazine",
-    "id": "mosin-nagant-7.62x54r-10-round-archangel-magazine",
-    "type": "Magazine",
-    "weight": "0.227 kg",
-    "sold_by": "Artisan R.3",
-    "buy_price": "$67",
-    "manufacturer": "Program Industries",
-    "caliber": "7.62x54mm R",
-    "numeric_values": {
-      "weight": {
-        "value": 0.227,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "Mosin-Nagant 7.62x54R 5-Round Internal Magazine",
-    "id": "mosin-nagant-7.62x54r-5-round-internal-magazine",
-    "type": "Magazine",
-    "weight": "0.200 kg",
-    "sold_by": "Artisan R.1",
-    "manufacturer": "Kalashnikov concern",
-    "caliber": "7.62x54mm R",
-    "numeric_values": {
-      "weight": {
-        "value": 0.2,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "MP5 Standard 30-Round Magazine",
-    "id": "mp5-standard-30-round-magazine",
-    "type": "Magazine",
-    "weight": "0.140 kg",
-    "sold_by": "Gunny R.1",
-    "manufacturer": "Heckler & Koch",
-    "size_change_vertical": "+1",
-    "caliber": "9x19mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c0/MP5_Mag%2830_rnds%29_inspect.png/revision/latest?cb=20250426121422",
-    "numeric_values": {
-      "weight": {
-        "value": 0.14,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "MP7 20-Round Magazine",
-    "id": "mp7-20-round-magazine",
-    "type": "Magazine",
-    "weight": "0.100 kg",
-    "sold_by": "Banshee R.2",
-    "buy_price": "$178",
-    "manufacturer": "Heckler & Koch",
-    "caliber": "4.6x30mm",
-    "numeric_values": {
-      "weight": {
-        "value": 0.1,
-        "unit": "kg"
-      }
-    }
-  },
-  {
-    "name": "MP7 30-Round Magazine",
-    "id": "mp7-30-round-magazine",
-    "type": "Magazine",
-    "weight": "0.150 kg",
-    "sold_by": "Banshee R.2",
-    "manufacturer": "Heckler & Koch",
+    "weight": "0.198 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$232",
+    "manufacturer": "Springfield",
     "reload_speed": "-5 %",
-    "size_change_vertical": "+1",
-    "caliber": "4.6x30mm",
+    "capacity": "20 Rounds",
     "numeric_values": {
       "weight": {
-        "value": 0.15,
+        "value": 0.198,
         "unit": "kg"
       },
       "reload_speed": {
@@ -655,24 +1070,605 @@
     }
   },
   {
+    "name": "M1A Springfield 20-Round Magazine (Black Hawk)",
+    "id": "m1a-springfield-20-round-magazine-black-hawk",
+    "type": "Magazine",
+    "weight": "0.198 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Chameleon - M14 (BH)",
+    "buy_price": "$270",
+    "manufacturer": "Springfield",
+    "reload_speed": "-5 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.198,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M1A Springfield 30-Round Magazine",
+    "id": "m1a-springfield-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.34 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$289",
+    "manufacturer": "Springfield",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.34,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M590 12ga 10-Round Magazine",
+    "id": "m590-12ga-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.44 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Nordic Components",
+    "reload_speed": "+2 %",
+    "size_change_horizontal": "+3",
+    "capacity": "10 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/72/M590_12ga_10-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614000956",
+    "numeric_values": {
+      "weight": {
+        "value": 0.44,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M590 12ga 10-Round Magazine (Raven Team)",
+    "id": "m590-12ga-10-round-magazine-raven-team",
+    "type": "Magazine",
+    "weight": "0.44 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Nordic Components",
+    "reload_speed": "+2 %",
+    "size_change_horizontal": "+3",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.44,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M590 12ga 6-Round Cap",
+    "id": "m590-12ga-6-round-cap",
+    "type": "Magazine",
+    "weight": "0.3 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Mossberg",
+    "reload_speed": "-5 %",
+    "capacity": "6 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -5.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "12 Gauge"
+  },
+  {
+    "name": "M590 12ga 7-Round Magazine",
+    "id": "m590-12ga-7-round-magazine",
+    "type": "Magazine",
+    "weight": "0.34 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Nordic Components",
+    "reload_speed": "-2 %",
+    "size_change_horizontal": "+1",
+    "capacity": "7 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.34,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M590 12ga 8-Round Magazine",
+    "id": "m590-12ga-8-round-magazine",
+    "type": "Magazine",
+    "weight": "0.4 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Nordic Components",
+    "size_change_horizontal": "+3",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.4,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M700 7.62x51mm 10-Round Magazine",
+    "id": "m700-7.62x51mm-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.25 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$147",
+    "manufacturer": "Accuracy International",
+    "reload_speed": "+3 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.25,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "7.62x51mm NATO"
+  },
+  {
+    "name": "M700 7.62x51mm 10-Round Magazine (Gray Company)",
+    "id": "m700-7.62x51mm-10-round-magazine-gray-company",
+    "type": "Magazine",
+    "weight": "0.25 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Chameleon - M700 (GC)",
+    "buy_price": "$210",
+    "manufacturer": "Accuracy International",
+    "reload_speed": "+3 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.25,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M700 7.62x51mm 10-Round PMAG AC Magazine",
+    "id": "m700-7.62x51mm-10-round-pmag-ac-magazine",
+    "type": "Magazine",
+    "weight": "0.124 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$125",
+    "manufacturer": "Magpul",
+    "reload_speed": "+3 %",
+    "capacity": "10 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/04/M700_7.62x51mm_10-Round_PMAG_AC_Magazine_inspect.png/revision/latest?cb=20251106021545",
+    "numeric_values": {
+      "weight": {
+        "value": 0.124,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "7.62x51mm NATO"
+  },
+  {
+    "name": "M700 7.62x51mm 5-Round Magazine",
+    "id": "m700-7.62x51mm-5-round-magazine",
+    "type": "Magazine",
+    "weight": "0.17 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$115",
+    "manufacturer": "Accuracy International",
+    "reload_speed": "-5 %",
+    "capacity": "5 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -5.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "7.62x51mm NATO"
+  },
+  {
+    "name": "M700 7.62x51mm 5-Round PMAG AC Magazine",
+    "id": "m700-7.62x51mm-5-round-pmag-ac-magazine",
+    "type": "Magazine",
+    "weight": "0.088 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$74",
+    "manufacturer": "Magpul",
+    "reload_speed": "-6 %",
+    "capacity": "5 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.088,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "M870 12ga 10-Round Magazine",
+    "id": "m870-12ga-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.3 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$187",
+    "manufacturer": "General West",
+    "reload_speed": "+2 %",
+    "size_change_horizontal": "+3",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.3,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "12 Gauge"
+  },
+  {
+    "name": "M870 12ga 4-Round Cap",
+    "id": "m870-12ga-4-round-cap",
+    "type": "Magazine",
+    "weight": "0.1 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$74",
+    "manufacturer": "General West",
+    "reload_speed": "-6 %",
+    "capacity": "4 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -6.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "12 Gauge"
+  },
+  {
+    "name": "M870 12ga 6-Round Magazine",
+    "id": "m870-12ga-6-round-magazine",
+    "type": "Magazine",
+    "weight": "0.25 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$112",
+    "manufacturer": "Remington",
+    "reload_speed": "-5 %",
+    "size_change_horizontal": "+2",
+    "capacity": "6 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.25,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -5.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "12 Gauge"
+  },
+  {
+    "name": "M9A1 9x19mm 15-Round Magazine",
+    "id": "m9a1-9x19mm-15-round-magazine",
+    "type": "Magazine",
+    "weight": "0.065 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$57",
+    "manufacturer": "Beretta",
+    "capacity": "15 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.065,
+        "unit": "kg"
+      }
+    },
+    "reload_speed": "??? %",
+    "size_change_vertical": "???",
+    "caliber": "9x19mm"
+  },
+  {
+    "name": "M9A1 9x19mm 30-Round Magazine",
+    "id": "m9a1-9x19mm-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.091 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$132",
+    "manufacturer": "Beretta",
+    "reload_speed": "+5 %",
+    "size_change_vertical": "+1",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.091,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "9x19mm"
+  },
+  {
+    "name": "Mosin-Nagant 7.62x54R 10-Round Archangel Magazine",
+    "id": "mosin-nagant-7.62x54r-10-round-archangel-magazine",
+    "type": "Magazine",
+    "weight": "0.227 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$88",
+    "manufacturer": "Promag Industries",
+    "reload_speed": "+5 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.227,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    },
+    "caliber": "7.62x54mm R"
+  },
+  {
+    "name": "Mosin-Nagant 7.62x54R 5-Round Internal Magazine",
+    "id": "mosin-nagant-7.62x54r-5-round-internal-magazine",
+    "type": "Magazine",
+    "weight": "0.2 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$37",
+    "manufacturer": "Kalashnikov concern",
+    "capacity": "5 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      }
+    },
+    "caliber": "7.62x54mm R"
+  },
+  {
+    "name": "MP5 AC-Unity 40-Round Magazine",
+    "id": "mp5-ac-unity-40-round-magazine",
+    "type": "Magazine",
+    "weight": "0.14 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$285",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+6 %",
+    "capacity": "40 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.14,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MP5 Standard 15-Round Magazine",
+    "id": "mp5-standard-15-round-magazine",
+    "type": "Magazine",
+    "weight": "0.12 kg",
+    "sold_by": "Gunny R.1 Ral 8k: Loot only",
+    "buy_price": "$112",
+    "manufacturer": "Heckler & Koch",
+    "capacity": "15 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.12,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "MP5 Standard 15-Round Magazine (Ral 8K)",
+    "id": "mp5-standard-15-round-magazine-ral-8k"
+  },
+  {
+    "name": "MP5 Standard 30-Round Magazine",
+    "id": "mp5-standard-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.17 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$181",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+5 %",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/cd/MP5_Standard_30-Round_Magazine_inspect.png/revision/latest?cb=20250426121422",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "9x19mm"
+  },
+  {
+    "name": "MP5 Standard 30-Round Magazine (Ral 8K)",
+    "id": "mp5-standard-30-round-magazine-ral-8k",
+    "type": "Magazine",
+    "weight": "0.17 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+3 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MP5 Standard 30-Round Magazine (TIN Coated)",
+    "id": "mp5-standard-30-round-magazine-tin-coated",
+    "type": "Magazine",
+    "weight": "0.17 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+3 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "MP7 20-Round Magazine",
+    "id": "mp7-20-round-magazine",
+    "type": "Magazine",
+    "weight": "0.1 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$115",
+    "manufacturer": "Heckler & Koch",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
+        "unit": "kg"
+      }
+    },
+    "caliber": "4.6x30mm"
+  },
+  {
+    "name": "MP7 30-Round Magazine",
+    "id": "mp7-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.15 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$171",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+5 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.15,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "4.6x30mm"
+  },
+  {
     "name": "MP7 40-Round Magazine",
     "id": "mp7-40-round-magazine",
     "type": "Magazine",
-    "weight": "0.200 kg",
+    "weight": "0.2 kg",
     "sold_by": "Banshee R.4",
-    "buy_price": "$234",
+    "buy_price": "$270",
     "manufacturer": "Heckler & Koch",
-    "reload_speed": "-10 %",
-    "size_change_vertical": "+1",
-    "caliber": "4.6x30mm",
+    "reload_speed": "+10 %",
+    "capacity": "40 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.2,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": -10.0,
+        "value": 10.0,
         "unit": "%"
+      }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "4.6x30mm"
+  },
+  {
+    "name": "MP7 40-Round Magazine (Sentinel Company)",
+    "id": "mp7-40-round-magazine-sentinel-company",
+    "type": "Magazine",
+    "weight": "0.2 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Chameleon - MP7A2 (SC)",
+    "buy_price": "$311",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "+10 %",
+    "capacity": "40 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.2,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Naga's Type 51 7.62x25mm 8-Round Magazine",
+    "id": "nagas-type-51-7.62x25mm-8-round-magazine",
+    "type": "Magazine",
+    "weight": "0.09 kg",
+    "sold_by": "Artisan R.1 after completing Artisan 's task Like a Boss - Naga's Type 51",
+    "buy_price": "$182",
+    "manufacturer": "EGMT",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
       }
     }
   },
@@ -680,10 +1676,22 @@
     "name": "PMAG 5.56x45mm/.300 BLK 20-Round Magazine",
     "id": "pmag-5.56x45mm/.300-blk-20-round-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
+    "weight": "0.113 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$83",
+    "manufacturer": "Magpul",
+    "reload_speed": "-2 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.113,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    },
     "size_change_vertical": "+1",
     "caliber": "5.56x45mm NATO .300 AAC Blackout"
   },
@@ -692,23 +1700,24 @@
     "id": "pmag-5.56x45mm/.300-blk-30-round-magazine",
     "type": "Magazine",
     "weight": "0.141 kg",
-    "sold_by": "Gunny R.2 Banshee R.3",
-    "buy_price": "$94",
+    "sold_by": "Gunny R.3 FDE: Loot only",
+    "buy_price": "$132",
     "manufacturer": "Magpul",
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/8b/PMAG_5.56-.300_BLK_Mag%2830_rnds%29_inspect.png/revision/latest?cb=20250531201358",
+    "reload_speed": "+4 %",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2c/PMAG_5.56x45mm_.300_BLK_30-Round_Magazine_inspect.png/revision/latest?cb=20250531201358",
     "numeric_values": {
       "weight": {
         "value": 0.141,
         "unit": "kg"
       },
       "reload_speed": {
-        "value": 6.0,
+        "value": 4.0,
         "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.56x45mm NATO .300 AAC Blackout"
   },
   {
     "name": "PMAG 5.56x45mm/.300 BLK 30-Round Magazine (FDE)",
@@ -720,7 +1729,6 @@
     "reload_speed": "+5 %",
     "size_change_vertical": "+1",
     "caliber": "5.56x45mm NATO .300 AAC Blackout",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a0/PMAG_5.56-.300_BLK_Mag%2830_rnds_FDE%29_inspect.png/revision/latest?cb=20250617102736",
     "numeric_values": {
       "weight": {
         "value": 0.441,
@@ -733,20 +1741,39 @@
     }
   },
   {
-    "name": "Schmeisser AK 7.62x39 60-round Magazine",
-    "id": "schmeisser-ak-7.62x39-60-round-magazine",
+    "name": "Remington 788 .222 4-Round Magazine",
+    "id": "remington-788-.222-4-round-magazine",
     "type": "Magazine",
-    "weight": "0.300 kg",
-    "sold_by": "Artisan R.4",
-    "buy_price": "$156",
-    "manufacturer": "Schmeisser",
-    "reload_speed": "-4 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1b/AK_7.62_Mag%2860_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614011844",
+    "weight": "0.1 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$100",
+    "manufacturer": "Remington",
+    "reload_speed": "-2 %",
+    "capacity": "4 Rounds",
     "numeric_values": {
       "weight": {
-        "value": 0.3,
+        "value": 0.1,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -2.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 7.62x39mm 10-Round Magazine",
+    "id": "sa-vz.-58-7.62x39mm-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.135 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$39",
+    "manufacturer": "CZ",
+    "reload_speed": "-4 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.135,
         "unit": "kg"
       },
       "reload_speed": {
@@ -756,19 +1783,37 @@
     }
   },
   {
+    "name": "Sa vz. 58 7.62x39mm 30-Round Magazine",
+    "id": "sa-vz.-58-7.62x39mm-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.19 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$83",
+    "manufacturer": "CZ",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.19,
+        "unit": "kg"
+      }
+    }
+  },
+  {
     "name": "SKS 7.62x39mm 10-Round Internal Magazine",
     "id": "sks-7.62x39mm-10-round-internal-magazine",
     "type": "Magazine",
     "weight": "0.185 kg",
     "sold_by": "Artisan R.1",
+    "buy_price": "$78",
     "manufacturer": "Kalashnikov concern",
-    "caliber": "7.62x39mm",
+    "capacity": "10 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.185,
         "unit": "kg"
       }
-    }
+    },
+    "caliber": "7.62x39mm"
   },
   {
     "name": "SKS 7.62x39mm 20-Round Archangel LVX Magazine",
@@ -776,24 +1821,43 @@
     "type": "Magazine",
     "weight": "0.295 kg",
     "sold_by": "Artisan R.2",
+    "buy_price": "$124",
     "manufacturer": "Promag Industries",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm",
+    "reload_speed": "+3 %",
+    "capacity": "20 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.295,
         "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 3.0,
+        "unit": "%"
       }
-    }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "7.62x39mm"
   },
   {
     "name": "SKS 7.62x39mm 35-Round Archangel Magazine",
     "id": "sks-7.62x39mm-35-round-archangel-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
+    "weight": "0.362 kg",
+    "sold_by": "Artisan R.3",
+    "buy_price": "$210",
+    "manufacturer": "Promag Industries",
+    "reload_speed": "+6 %",
+    "capacity": "35 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.362,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 6.0,
+        "unit": "%"
+      }
+    },
     "caliber": "7.62x39mm"
   },
   {
@@ -802,28 +1866,30 @@
     "type": "Magazine",
     "weight": "0.068 kg",
     "sold_by": "Gunny R.1",
+    "buy_price": "$68",
     "manufacturer": "General West",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/63/STANAG_5.56-.300_BLK_Mag%2820_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614172921",
+    "capacity": "20 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1f/STANAG_5.56x45mm_.300_BLK_20-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614172921",
     "numeric_values": {
       "weight": {
         "value": 0.068,
         "unit": "kg"
       }
-    }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.56x45mm NATO .300 AAC Blackout"
   },
   {
     "name": "STANAG 5.56x45mm/.300 BLK 30-Round Magazine",
     "id": "stanag-5.56x45mm/.300-blk-30-round-magazine",
     "type": "Magazine",
-    "weight": "0.320 kg",
-    "sold_by": "Gunny R.1",
-    "manufacturer": "Colt",
+    "weight": "0.32 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$100",
+    "manufacturer": "COLT",
     "reload_speed": "+4 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a7/STANAG_5.56-.300_BLK_Mag%2830_rnds%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20240507135556",
+    "capacity": "30 Rounds",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/e/ea/STANAG_5.56x45mm_.300_BLK_30-Round_Magazine_inspect.png/revision/latest/scale-to-width-down/268?cb=20240507135556",
     "numeric_values": {
       "weight": {
         "value": 0.32,
@@ -833,6 +1899,104 @@
         "value": 4.0,
         "unit": "%"
       }
+    },
+    "size_change_vertical": "+1",
+    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 10-Round Magazine",
+    "id": "steyr-aug-5.56x45mm-10-round-magazine",
+    "type": "Magazine",
+    "weight": "0.12 kg",
+    "sold_by": "Vulture R.1 Black: Loot only",
+    "buy_price": "$150",
+    "manufacturer": "Steyr Arms",
+    "reload_speed": "-10 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.12,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 10-Round Magazine (Black)",
+    "id": "steyr-aug-5.56x45mm-10-round-magazine-black"
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 30-Round Magazine",
+    "id": "steyr-aug-5.56x45mm-30-round-magazine",
+    "type": "Magazine",
+    "weight": "0.16 kg",
+    "sold_by": "Vulture R.2 Black: Loot only",
+    "buy_price": "$220",
+    "manufacturer": "Steyr Arms",
+    "reload_speed": "-5 %",
+    "capacity": "30 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.16,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -5.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 30-Round Magazine (Black)",
+    "id": "steyr-aug-5.56x45mm-30-round-magazine-black"
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 42-Round Magazine",
+    "id": "steyr-aug-5.56x45mm-42-round-magazine",
+    "type": "Magazine",
+    "weight": "0.18 kg",
+    "sold_by": "Vulture R.4 Black: Loot only",
+    "buy_price": "$420",
+    "manufacturer": "Steyr Arms",
+    "reload_speed": "+10 %",
+    "capacity": "42 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.18,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 42-Round Magazine (Black)",
+    "id": "steyr-aug-5.56x45mm-42-round-magazine-black"
+  },
+  {
+    "name": "Steyr AUG 5.56x45mm 42-Round Magazine (Desert Storm)",
+    "id": "steyr-aug-5.56x45mm-42-round-magazine-desert-storm",
+    "type": "Magazine",
+    "weight": "0.18 kg",
+    "sold_by": "Vulture R.1 after completing Vulture 's task Chameleon - AUG A3 (DS)",
+    "buy_price": "$450",
+    "manufacturer": "Steyr Arms",
+    "reload_speed": "+10 %",
+    "capacity": "42 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.18,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 10.0,
+        "unit": "%"
+      }
     }
   },
   {
@@ -840,45 +2004,136 @@
     "id": "svd-dragunov-10-round-magazine",
     "type": "Magazine",
     "weight": "0.216 kg",
-    "sold_by": "Artisan R.4",
-    "buy_price": "$208",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$300",
     "manufacturer": "Kalashnikov concern",
-    "caliber": "7.62x54mm R",
+    "capacity": "10 Rounds",
     "numeric_values": {
       "weight": {
         "value": 0.216,
         "unit": "kg"
       }
-    }
+    },
+    "caliber": "7.62x54mm R"
   },
   {
     "name": "SVD Dragunov 20-Round Magazine",
     "id": "svd-dragunov-20-round-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
+    "weight": "0.35 kg",
+    "sold_by": "Turncoat R.4",
+    "buy_price": "$374",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "+4 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.35,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    },
     "size_change_vertical": "+1",
     "caliber": "7.62x54mm R"
+  },
+  {
+    "name": "SVD Dragunov 20-Round Magazine (Silent Watch)",
+    "id": "svd-dragunov-20-round-magazine-silent-watch",
+    "type": "Magazine",
+    "weight": "0.35 kg",
+    "sold_by": "Artisan R.1 after completing Artisan 's task Chameleon - SVD Dragunov (SW)",
+    "buy_price": "$374",
+    "manufacturer": "Kalashnikov concern",
+    "reload_speed": "+4 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.35,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
   },
   {
     "name": "Type 51 7.62x25mm 8-Round Magazine",
     "id": "type-51-7.62x25mm-8-round-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.09 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$40",
+    "manufacturer": "Norinco",
+    "capacity": "8 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    },
     "reload_speed": "??? %",
     "caliber": "7.62x25mm"
+  },
+  {
+    "name": "UMP .45 ACP 25-Round Magazine",
+    "id": "ump-.45-acp-25-round-magazine",
+    "type": "Magazine",
+    "weight": "0.17 kg",
+    "sold_by": "Artisan R.2 FDE: Loot only",
+    "buy_price": "$130",
+    "manufacturer": "Heckler & Koch",
+    "reload_speed": "-3 %",
+    "capacity": "25 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.17,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": -3.0,
+        "unit": "%"
+      }
+    }
+  },
+  {
+    "name": "UMP .45 ACP 25-Round Magazine (FDE)",
+    "id": "ump-.45-acp-25-round-magazine-fde"
+  },
+  {
+    "name": "Viper's Colt 1911 .45ACP 7-Round Magazine",
+    "id": "vipers-colt-1911-.45acp-7-round-magazine",
+    "type": "Magazine",
+    "weight": "0.068 kg",
+    "sold_by": "Vulture R.1 after completing Vulture 's task Like a Boss - Viper's 1911 C",
+    "buy_price": "$260",
+    "manufacturer": "EGMT",
+    "capacity": "7 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.068,
+        "unit": "kg"
+      }
+    }
   },
   {
     "name": "Vz. 61 7.65 Browning 10-Round Magazine",
     "id": "vz.-61-7.65-browning-10-round-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
+    "weight": "0.08 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$37",
+    "manufacturer": "CZ",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.08,
+        "unit": "kg"
+      }
+    },
     "reload_speed": "??? %",
     "size_change_vertical": "???",
     "caliber": "7.65mm Browning"
@@ -887,11 +2142,44 @@
     "name": "Vz. 61 7.65 Browning 20-Round Magazine",
     "id": "vz.-61-7.65-browning-20-round-magazine",
     "type": "Magazine",
-    "weight": "??? kg",
-    "sold_by": "???",
-    "manufacturer": "???",
-    "reload_speed": "??? %",
+    "weight": "0.1 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$64",
+    "manufacturer": "CZ",
+    "reload_speed": "+5 %",
+    "capacity": "20 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.1,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 5.0,
+        "unit": "%"
+      }
+    },
     "size_change_vertical": "???",
     "caliber": "7.65mm Browning"
+  },
+  {
+    "name": "Yen's M700 7.62x51mm 10-Round PMAG AC Magazine",
+    "id": "yens-m700-7.62x51mm-10-round-pmag-ac-magazine",
+    "type": "Magazine",
+    "weight": "0.124 kg",
+    "sold_by": "Banshee R.1 after completing Banshee 's task Like a Boss - Yen's M700",
+    "buy_price": "$300",
+    "manufacturer": "EGMT",
+    "reload_speed": "+4 %",
+    "capacity": "10 Rounds",
+    "numeric_values": {
+      "weight": {
+        "value": 0.124,
+        "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 4.0,
+        "unit": "%"
+      }
+    }
   }
 ]

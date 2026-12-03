@@ -27,6 +27,14 @@
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/9c/Fort_Narith_Zoomed_Map.png/revision/latest/scale-to-width-down/200?cb=20240505142709"
   },
   {
+    "name": "Ground Zero",
+    "id": "ground-zero",
+    "tier": "4",
+    "locals_type": "Lamang Armed Forces",
+    "lz_callsign": "TANGO,SIERRA,HOTEL",
+    "description": "Ground Zero is a region located in the center of Lamang island . The region is known to be part of the epicenter of the catastrophe that happened on the island."
+  },
+  {
     "name": "Hunter's Paradise",
     "id": "hunters-paradise",
     "tier": "2",

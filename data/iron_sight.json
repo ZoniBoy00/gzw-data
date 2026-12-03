@@ -1,0 +1,1671 @@
+[
+  {
+    "name": "AK Rear Iron Sight",
+    "id": "ak-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$85",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK Rear Iron Sight (Jackal Company)",
+    "id": "ak-rear-iron-sight-jackal-company",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "AK-12 Rear sight",
+    "id": "ak-12-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$110",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "800m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/82/AK-12_Rear_sight_inspect.png/revision/latest/scale-to-width-down/267?cb=20250615190605",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 800.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "AK-12 Rear Sight (Hunter Team)",
+    "id": "ak-12-rear-sight-hunter-team",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "800m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 800.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "AKS-74U Rear Sight",
+    "id": "aks-74u-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.04 kg",
+    "sold_by": "Turncoat R.1",
+    "buy_price": "$68",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "500m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.04,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 500.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Alien Front Sight",
+    "id": "alien-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.002 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$255",
+    "manufacturer": "Laugo Arms",
+    "numeric_values": {
+      "weight": {
+        "value": 0.002,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Alien Rear Sight",
+    "id": "alien-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Banshee R.4",
+    "buy_price": "$255",
+    "manufacturer": "Laugo Arms",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "AR-15 Carrying Handle",
+    "id": "ar-15-carrying-handle",
+    "type": "Iron Sight",
+    "weight": "0.255 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$204",
+    "manufacturer": "COLT",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/00/AR-15_Carrying_Handle_inspect.png/revision/latest/scale-to-width-down/267?cb=20240507135421",
+    "numeric_values": {
+      "weight": {
+        "value": 0.255,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Back-Up 3 Front Iron Sight",
+    "id": "back-up-3-front-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$119",
+    "manufacturer": "Magpul",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/1a/Back-Up_3_Front_Iron_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616005112",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Back-Up 3 Front Iron Sight (Ghost Nomad)",
+    "id": "back-up-3-front-iron-sight-ghost-nomad",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Back-Up 3 Rear Iron Sight",
+    "id": "back-up-3-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.03 kg",
+    "sold_by": "Gunny R.2",
+    "buy_price": "$119",
+    "manufacturer": "Magpul",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/8e/Back-Up_3_Rear_Iron_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616005730",
+    "numeric_values": {
+      "weight": {
+        "value": 0.03,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Back-Up 3 Rear Iron Sight (Ghost Nomad)",
+    "id": "back-up-3-rear-iron-sight-ghost-nomad",
+    "type": "Iron Sight",
+    "weight": "0.03 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Magpul",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.03,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Front Sight",
+    "id": "benelli-m4-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$40",
+    "manufacturer": "Benelli",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Front Sight (Riot Echo)",
+    "id": "benelli-m4-front-sight-riot-echo",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Benelli",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Rear Sight",
+    "id": "benelli-m4-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$190",
+    "manufacturer": "Benelli",
+    "sighting_range": "200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 200.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Benelli M4 Rear Sight (Riot Echo)",
+    "id": "benelli-m4-rear-sight-riot-echo",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Benelli",
+    "sighting_range": "200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 200.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Bloodhound's M-201C Front Sight",
+    "id": "bloodhounds-m-201c-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Bloodhound's M-201C Rear Sight",
+    "id": "bloodhounds-m-201c-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Buran's AK Rear Iron Sight",
+    "id": "burans-ak-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Commander Front Sight",
+    "id": "colt-1911-commander-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.006 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$119",
+    "manufacturer": "Novak",
+    "sighting_range": "25m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c0/Colt_1911_Commander_Front_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727222800",
+    "numeric_values": {
+      "weight": {
+        "value": 0.006,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Commander Rear Sight",
+    "id": "colt-1911-commander-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.023 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$119",
+    "manufacturer": "Novak",
+    "sighting_range": "25m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a9/Colt_1911_Commander_Rear_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250727223917",
+    "numeric_values": {
+      "weight": {
+        "value": 0.023,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Front Sight",
+    "id": "colt-1911-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Front Sight LPA",
+    "id": "colt-1911-front-sight-lpa",
+    "type": "Iron Sight",
+    "weight": "0.023 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$102",
+    "manufacturer": "LPA Sights",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.023,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Rear Sight",
+    "id": "colt-1911-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Rear Sight LPA",
+    "id": "colt-1911-rear-sight-lpa",
+    "type": "Iron Sight",
+    "weight": "0.03 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$102",
+    "manufacturer": "LPA Sights",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.03,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Tritium Front Sight",
+    "id": "colt-1911-tritium-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$110",
+    "manufacturer": "Trijicon",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Colt 1911 Tritium Rear Sight",
+    "id": "colt-1911-tritium-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$110",
+    "manufacturer": "Trijicon",
+    "sighting_range": "25m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/cc/Colt_1911_Tritium_Rear_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250617094856",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "FAMAS Rear Sight",
+    "id": "famas-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "MAS",
+    "sighting_range": "400m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 400.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Front Iron Sight",
+    "id": "folding-micro-front-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$255",
+    "manufacturer": "KAC",
+    "sighting_range": "0m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/07/Folding_Micro_Front_Iron_Sight_inspect.png/revision/latest?cb=20240509144602",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 0.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Front Iron Sight (Phantom Lance)",
+    "id": "folding-micro-front-iron-sight-phantom-lance",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "sighting_range": "0m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 0.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Front Iron Sight (Raven Team)",
+    "id": "folding-micro-front-iron-sight-raven-team",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "sighting_range": "0m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 0.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Front Iron Sight (Serpent Guard)",
+    "id": "folding-micro-front-iron-sight-serpent-guard",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "sighting_range": "0m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 0.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Rear Iron Sight",
+    "id": "folding-micro-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Gunny R.3",
+    "buy_price": "$255",
+    "manufacturer": "KAC",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/dc/Folding_Micro_Rear_Iron_Sight_inspect.png/revision/latest?cb=20240509144616",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Rear Iron Sight (Phantom Lance)",
+    "id": "folding-micro-rear-iron-sight-phantom-lance",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Rear Iron Sight (Raven Team)",
+    "id": "folding-micro-rear-iron-sight-raven-team",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Folding Micro Rear Iron Sight (Serpent Guard)",
+    "id": "folding-micro-rear-iron-sight-serpent-guard",
+    "type": "Iron Sight",
+    "weight": "0.07 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "KAC",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.07,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "G3 Front Sight",
+    "id": "g3-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "G3 Front Sight (Zero Hour)",
+    "id": "g3-front-sight-zero-hour",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "G3 Rear Sight",
+    "id": "g3-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "400m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 400.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "G3 Rear Sight (Zero Hour)",
+    "id": "g3-rear-sight-zero-hour",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "400m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 400.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "G36 Rear Sight",
+    "id": "g36-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Glock 17 Front Iron Sight",
+    "id": "glock-17-front-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$68",
+    "manufacturer": "GLOCK",
+    "sighting_range": "25m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/08/Glock_17_Front_Iron_Sight_inspect.png/revision/latest/scale-to-width-down/267?cb=20240509115145",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Glock 17 OEM Front Tritium Sight",
+    "id": "glock-17-oem-front-tritium-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$110",
+    "manufacturer": "GLOCK",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Glock 17 OEM Front Tritium Sight (Wolf Brigade)",
+    "id": "glock-17-oem-front-tritium-sight-wolf-brigade",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "GLOCK",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Glock 17 OEM Rear Tritium Sight",
+    "id": "glock-17-oem-rear-tritium-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$110",
+    "manufacturer": "GLOCK",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Glock 17 Rear Iron Sight",
+    "id": "glock-17-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.021 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$68",
+    "manufacturer": "GLOCK",
+    "sighting_range": "25m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/17/Glock_17_Rear_Iron_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20240509115145",
+    "numeric_values": {
+      "weight": {
+        "value": 0.021,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Golden Boy's Colt 1911 Front Sight",
+    "id": "golden-boys-colt-1911-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Golden Boy's Colt 1911 Rear Sight",
+    "id": "golden-boys-colt-1911-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Grin's Colt 1911 Commander Front Sight",
+    "id": "grins-colt-1911-commander-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.006 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.006,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Grin's Colt 1911 Commander Rear Sight",
+    "id": "grins-colt-1911-commander-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.023 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.023,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "HK MP5 Front Sight",
+    "id": "hk-mp5-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$110",
+    "manufacturer": "Heckler & Koch",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "HK MP5 Rear Sight",
+    "id": "hk-mp5-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$110",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 200.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M-201C Front Sight",
+    "id": "m-201c-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M-201C Rear Sight",
+    "id": "m-201c-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M16A1 Upper Receiver Rear Iron Sight",
+    "id": "m16a1-upper-receiver-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.028 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "COLT",
+    "sighting_range": "600m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.028,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M1A Springfield Front Sight",
+    "id": "m1a-springfield-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.014 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$153",
+    "manufacturer": "Springfield",
+    "numeric_values": {
+      "weight": {
+        "value": 0.014,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M1A Springfield Front Sight (Black Hawk)",
+    "id": "m1a-springfield-front-sight-black-hawk",
+    "type": "Iron Sight",
+    "weight": "0.014 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Springfield",
+    "numeric_values": {
+      "weight": {
+        "value": 0.014,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M1A Springfield Rear Sigh (Black Hawk)",
+    "id": "m1a-springfield-rear-sigh-black-hawk",
+    "type": "Iron Sight",
+    "weight": "0.032 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Springfield",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.032,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M1A Springfield Rear Sight",
+    "id": "m1a-springfield-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.032 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$153",
+    "manufacturer": "Springfield",
+    "sighting_range": "300m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.032,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 300.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M590 Front Ghost Ring Sight",
+    "id": "m590-front-ghost-ring-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Mossberg",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "M590 Rear Ghost Ring Sight",
+    "id": "m590-rear-ghost-ring-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Mossberg",
+    "sighting_range": "50m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 50.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "M870 Bead",
+    "id": "m870-bead",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Gunny R.1",
+    "buy_price": "$51",
+    "manufacturer": "General West",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Mosin-Nagant Front Iron Sight",
+    "id": "mosin-nagant-front-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$85",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Mosin-Nagant Rear Iron Sight",
+    "id": "mosin-nagant-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Artisan R.2",
+    "buy_price": "$85",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "2,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Mossberg Front Sight",
+    "id": "mossberg-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General West",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Mossberg Rear Sight",
+    "id": "mossberg-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.02 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General West",
+    "sighting_range": "200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.02,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 200.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "MP7 Flip Front Sight",
+    "id": "mp7-flip-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.04 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$136",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "500m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.04,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 500.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "MP7 Flip Front Sight (Sentinel Company)",
+    "id": "mp7-flip-front-sight-sentinel-company",
+    "type": "Iron Sight",
+    "weight": "0.04 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "500m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.04,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 500.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "MP7 Flip Rear Sight",
+    "id": "mp7-flip-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Banshee R.1",
+    "buy_price": "$136",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "500m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 500.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "MP7 Flip Rear Sight (Sentinel Company)",
+    "id": "mp7-flip-rear-sight-sentinel-company",
+    "type": "Iron Sight",
+    "weight": "0.045 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "500m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.045,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 500.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Remington788 Front Sight",
+    "id": "remington788-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.03 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$59",
+    "manufacturer": "Remington",
+    "sighting_range": "100m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.03,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 100.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Remington788 Rear Sight",
+    "id": "remington788-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$68",
+    "manufacturer": "Remington",
+    "sighting_range": "100m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 100.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Front Sight",
+    "id": "sa-vz.-58-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.005 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$51",
+    "manufacturer": "CZ",
+    "numeric_values": {
+      "weight": {
+        "value": 0.005,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Front Sight Tritium",
+    "id": "sa-vz.-58-front-sight-tritium",
+    "type": "Iron Sight",
+    "weight": "0.005 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$102",
+    "manufacturer": "CZ",
+    "numeric_values": {
+      "weight": {
+        "value": 0.005,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Rear Sight",
+    "id": "sa-vz.-58-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Banshee R.2",
+    "buy_price": "$68",
+    "manufacturer": "CZ",
+    "sighting_range": "800m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 800.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Sa vz. 58 Rear Sight (Blackwood Division)",
+    "id": "sa-vz.-58-rear-sight-blackwood-division",
+    "type": "Iron Sight",
+    "weight": "0.01 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "CZ",
+    "sighting_range": "800m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.01,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 800.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "SIG Sauer Flip Up Front Iron Sights",
+    "id": "sig-sauer-flip-up-front-iron-sights",
+    "type": "Iron Sight",
+    "weight": "0.075 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$119",
+    "manufacturer": "SIG Sauer",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/9c/SIG_Sauer_Flip_Up_Front_Iron_Sights_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614023819",
+    "numeric_values": {
+      "weight": {
+        "value": 0.075,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "SIG Sauer Flip Up Rear Iron Sights",
+    "id": "sig-sauer-flip-up-rear-iron-sights",
+    "type": "Iron Sight",
+    "weight": "0.075 kg",
+    "sold_by": "Banshee R.3",
+    "buy_price": "$119",
+    "manufacturer": "SIG Sauer",
+    "sighting_range": "600m",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/20/SIG_Sauer_Flip_Up_Rear_Iron_Sights_inspect.png/revision/latest/scale-to-width-down/268?cb=20250614024138",
+    "numeric_values": {
+      "weight": {
+        "value": 0.075,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 600.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Skorpion Vz. 61 Rear Iron Sight",
+    "id": "skorpion-vz.-61-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.001 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "CZ",
+    "sighting_range": "150m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.001,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 150.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "SKS Rear Iron Sight",
+    "id": "sks-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.09 kg",
+    "sold_by": "Artisan R.1",
+    "buy_price": "$51",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "1,000m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.09,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SVD Front Sight",
+    "id": "svd-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$153",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SVD Front Sight (Silent Watch)",
+    "id": "svd-front-sight-silent-watch",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Kalashnikov concern",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "SVD Rear Sight",
+    "id": "svd-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.06 kg",
+    "sold_by": "Turncoat R.3",
+    "buy_price": "$153",
+    "manufacturer": "Kalashnikov concern",
+    "sighting_range": "1,200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.06,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "TT-33 Front Iron Sight",
+    "id": "tt-33-front-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "TT-33 Rear Iron Sight",
+    "id": "tt-33-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "General East",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Type 51 Front Iron Sight",
+    "id": "type-51-front-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.015 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Norinco",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.015,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Type 51 Rear Iron Sight",
+    "id": "type-51-rear-iron-sight",
+    "type": "Iron Sight",
+    "weight": "0.025 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Norinco",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.025,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "UMP45 Rear Sight",
+    "id": "ump45-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.065 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "Heckler & Koch",
+    "sighting_range": "200m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.065,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 200.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "UMP45 Rear Sight (FDE)",
+    "id": "ump45-rear-sight-fde"
+  },
+  {
+    "name": "Viper's Colt 1911 Commander Front Sight",
+    "id": "vipers-colt-1911-commander-front-sight",
+    "type": "Iron Sight",
+    "weight": "0.006 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.006,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "name": "Viper's Colt 1911 Commander Rear Sight",
+    "id": "vipers-colt-1911-commander-rear-sight",
+    "type": "Iron Sight",
+    "weight": "0.023 kg",
+    "sold_by": "Loot only",
+    "manufacturer": "EGMT",
+    "sighting_range": "25m",
+    "numeric_values": {
+      "weight": {
+        "value": 0.023,
+        "unit": "kg"
+      },
+      "sighting_range": {
+        "value": 25.0,
+        "unit": "m"
+      }
+    }
+  }
+]
