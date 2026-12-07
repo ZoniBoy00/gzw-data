@@ -41,6 +41,6 @@
     "eslint": "^10.15.0"
   },
   "dependencies": {
-    "@vercel/functions": "^3.11.4"
+    "@vercel/functions": "^3.12.1"
   }
 }
