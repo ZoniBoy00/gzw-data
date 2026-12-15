@@ -162,7 +162,7 @@
           "example": "0.007kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": ".222 Remington",
@@ -573,7 +573,7 @@
           "example": "/"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Apparel",
@@ -726,7 +726,7 @@
           "example": "0.005 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "ACOG TA01NSN 4x32 Assault Scope",
@@ -886,7 +886,7 @@
           "example": "0.016 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Alien Magwell Standard",
@@ -1053,7 +1053,7 @@
           "example": "0.072kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "6Sh118 Ratnik V2",
@@ -1292,7 +1292,7 @@
           "example": "0.06 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AR-15 Barrel - 10.5\"",
@@ -1743,7 +1743,7 @@
           "example": "0.25kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Belt Bag",
@@ -1921,7 +1921,7 @@
           "example": "0.530kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "M1050 LRF Rangefinder",
@@ -1974,7 +1974,7 @@
           "example": "AKU - Conero GTX"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AKU - Conero GTX",
@@ -2071,7 +2071,7 @@
           "example": "Bloudhound needs to be killed for Final Liberation task."
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Bloodhound",
@@ -2255,7 +2255,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 40,
+          "presentCount": 41,
           "optional": true,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/00/Laser_Tube_inspect.png/revision/latest/scale-to-width-down/268?cb=20261106134235"
@@ -2329,7 +2329,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Analog Indicator",
@@ -2465,7 +2465,7 @@
         },
         {
           "title": "Refrigerant",
-          "revisionId": 26821
+          "revisionId": 30931
         },
         {
           "title": "Server CPU",
@@ -2622,7 +2622,7 @@
           "example": "0.012 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK RP-1 Charging Handle",
@@ -2876,7 +2876,7 @@
           "example": "Gunny"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Cache Report IX",
@@ -2923,19 +2923,10 @@
           "types": [
             "string"
           ],
-          "presentCount": 13,
+          "presentCount": 11,
           "optional": true,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/07/Micro_T-1_Red_Dot_Sight_inspect.png/revision/latest/scale-to-width-down/268?cb=20250616004427"
-        },
-        "magnification": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 16,
-          "optional": true,
-          "nullable": false,
-          "example": "1x"
         },
         "manufacturer": {
           "types": [
@@ -3019,7 +3010,7 @@
           "example": "0.031 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "503CU Micro Sight",
@@ -3250,13 +3241,13 @@
     {
       "name": "containers",
       "file": "containers.json",
-      "itemCount": 28,
+      "itemCount": 32,
       "fields": {
         "buy_price": {
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "$104,520"
@@ -3265,7 +3256,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "1x1"
@@ -3274,7 +3265,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "admin-desk"
@@ -3283,7 +3274,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0a/Metal_Ammo_Box_inspect.png/revision/latest/scale-to-width-down/268?cb=20261114183625"
@@ -3301,7 +3292,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "ANA-Tactical"
@@ -3310,7 +3301,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "Admin Desk"
@@ -3319,7 +3310,7 @@
           "types": [
             "object"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": {
@@ -3342,7 +3333,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "$1,353.3"
@@ -3360,7 +3351,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "108"
@@ -3369,7 +3360,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "Artisan R.2"
@@ -3378,7 +3369,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "Container"
@@ -3387,13 +3378,13 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 32,
           "optional": false,
           "nullable": false,
           "example": "0.02kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Admin Desk",
@@ -3402,6 +3393,18 @@
         {
           "title": "Admin Pouch",
           "revisionId": 28685
+        },
+        {
+          "title": "Building Materials Crate",
+          "revisionId": 30922
+        },
+        {
+          "title": "Crafting Materials Box",
+          "revisionId": 30921
+        },
+        {
+          "title": "Disassembly Materials Container",
+          "revisionId": 30923
         },
         {
           "title": "First Aid Case",
@@ -3486,6 +3489,10 @@
         {
           "title": "Personal Cooler",
           "revisionId": 28709
+        },
+        {
+          "title": "Production Materials Case",
+          "revisionId": 30920
         },
         {
           "title": "Quick Release First Aid Kit",
@@ -3604,7 +3611,7 @@
           "example": "Artisan"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Bad Batch",
@@ -3827,7 +3834,7 @@
           "example": "Gunny"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Cache Report II",
@@ -3944,7 +3951,7 @@
           "example": "0.01kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Aniline",
@@ -4116,7 +4123,7 @@
           "example": "0.72kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Artillery Ballistic Calculator",
@@ -4160,7 +4167,7 @@
         },
         {
           "title": "Portable SATCOM Terminal",
-          "revisionId": 27141
+          "revisionId": 30940
         },
         {
           "title": "Radar Signal Processor",
@@ -4176,7 +4183,7 @@
         },
         {
           "title": "UNLRA Field Terminal",
-          "revisionId": 30897
+          "revisionId": 30930
         }
       ]
     },
@@ -4251,7 +4258,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Hideout",
@@ -4454,7 +4461,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Aques Water 1.5 l",
@@ -4836,7 +4843,7 @@
           "example": "0.05kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AI Targeting Module",
@@ -4880,11 +4887,11 @@
         },
         {
           "title": "Incriminating Phone Logs",
-          "revisionId": 27188
+          "revisionId": 30939
         },
         {
           "title": "LAF Artillery Data Logs",
-          "revisionId": 27219
+          "revisionId": 30938
         },
         {
           "title": "Luxury Smartphone",
@@ -4904,7 +4911,7 @@
         },
         {
           "title": "UNLRA Relief Manifest",
-          "revisionId": 27156
+          "revisionId": 30937
         },
         {
           "title": "Uplink Credentials Drive",
@@ -5004,7 +5011,7 @@
           "example": "0.05kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Army Intel",
@@ -5111,7 +5118,7 @@
           "example": "LAF Commanders"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Experience",
@@ -5191,7 +5198,7 @@
           "example": 0
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Experience",
@@ -5430,7 +5437,7 @@
           "example": "0.015kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Balaclava (Black)",
@@ -5520,7 +5527,7 @@
           "example": "Bandits"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Bandits",
@@ -5738,7 +5745,7 @@
           "example": "0.01kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "1 Shot Energy Chews",
@@ -5940,7 +5947,7 @@
           "example": "0.017 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "A3 M-LOK Tactical Foregrip",
@@ -6447,7 +6454,7 @@
           "example": "0.005kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Black Credit Card",
@@ -6509,7 +6516,7 @@
           "example": "Experience"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Experience",
@@ -6662,7 +6669,7 @@
           "example": "0.045 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK-74 Gas Tube",
@@ -6767,7 +6774,7 @@
           "example": "Armor Vests"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AMP12",
@@ -7011,7 +7018,7 @@
           "example": "0.024kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Aviator (Black)",
@@ -7136,7 +7143,7 @@
           "example": "5.11 - Competition Shooting"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "5.11 - Competition Shooting",
@@ -7221,7 +7228,7 @@
           "example": "Crafts"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Crafts",
@@ -7312,7 +7319,7 @@
           "example": "1kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Advanced Hacking Tool",
@@ -7455,7 +7462,7 @@
           "example": "0.057 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK 308 Handguard",
@@ -8166,7 +8173,7 @@
           "example": "0.06kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Backwards Baseball Cap (Blue)",
@@ -8456,7 +8463,7 @@
           "example": "0.16kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "3M Comtac II",
@@ -8618,7 +8625,7 @@
           "example": "0.06 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "L4 G24 Helmet NVG Mount",
@@ -8637,7 +8644,7 @@
     {
       "name": "helmets",
       "file": "helmets.json",
-      "itemCount": 35,
+      "itemCount": 36,
       "fields": {
         "buy_price": {
           "types": [
@@ -8652,7 +8659,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 35,
+          "presentCount": 36,
           "optional": false,
           "nullable": false,
           "example": "1x1"
@@ -8661,7 +8668,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 35,
+          "presentCount": 36,
           "optional": false,
           "nullable": false,
           "example": "6b47-ratnik"
@@ -8670,7 +8677,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 33,
+          "presentCount": 34,
           "optional": true,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/02/LShZ_1%2B_%28Multicam%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20261105190405"
@@ -8679,7 +8686,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 35,
+          "presentCount": 36,
           "optional": false,
           "nullable": false,
           "example": "Aholdtech"
@@ -8688,7 +8695,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 33,
+          "presentCount": 34,
           "optional": true,
           "nullable": false,
           "example": "Aramid"
@@ -8697,7 +8704,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 35,
+          "presentCount": 36,
           "optional": false,
           "nullable": false,
           "example": "6B47 Ratnik"
@@ -8706,7 +8713,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 33,
+          "presentCount": 34,
           "optional": true,
           "nullable": false,
           "example": "NIJ I"
@@ -8715,7 +8722,7 @@
           "types": [
             "object"
           ],
-          "presentCount": 35,
+          "presentCount": 36,
           "optional": false,
           "nullable": false,
           "example": {
@@ -8742,7 +8749,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 33,
+          "presentCount": 34,
           "optional": true,
           "nullable": false,
           "example": "$120"
@@ -8752,7 +8759,7 @@
             "string"
           ],
           "presentCount": 35,
-          "optional": false,
+          "optional": true,
           "nullable": false,
           "example": "Artisan R.1"
         },
@@ -8760,7 +8767,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 33,
+          "presentCount": 34,
           "optional": true,
           "nullable": false,
           "example": "Helmet"
@@ -8769,17 +8776,21 @@
           "types": [
             "string"
           ],
-          "presentCount": 35,
+          "presentCount": 36,
           "optional": false,
           "nullable": false,
           "example": "0.110kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "6B47 Ratnik",
           "revisionId": 26496
+        },
+        {
+          "title": "AMP-1 TP HC (Night Camo)",
+          "revisionId": 30906
         },
         {
           "title": "AMP-1 TP LC (Ranger Green)",
@@ -9075,7 +9086,7 @@
           "example": "Gunny"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "At Doom's Gate",
@@ -9149,7 +9160,7 @@
           "example": "Hideout"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Hideout",
@@ -9244,7 +9255,7 @@
           "example": "Electronics Workshop"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Hideout",
@@ -9353,7 +9364,7 @@
           "example": "0.013kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Aramid Cloth",
@@ -9532,7 +9543,7 @@
           "example": "0.1 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "George's love letter",
@@ -9665,7 +9676,7 @@
           "example": "0.001 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK Rear Iron Sight",
@@ -10161,7 +10172,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Advanced Tracking Tag",
@@ -10269,7 +10280,7 @@
           "example": "0.01kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Dark Pearl Necklace",
@@ -10446,7 +10457,7 @@
           "example": "0.010kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Fort Narith HQ Reception Storage Key Card",
@@ -10462,7 +10473,7 @@
         },
         {
           "title": "Keys",
-          "revisionId": 24784
+          "revisionId": 30926
         },
         {
           "title": "Kiu Vongsa Town Hall Finance Department Key Card",
@@ -10619,7 +10630,7 @@
           "example": "0.010 Kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "A102 Key",
@@ -11228,7 +11239,7 @@
           "example": "0.030kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "10% Morphine Solution",
@@ -11436,7 +11447,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "SafeLock Protected Ruck Case",
@@ -11512,7 +11523,7 @@
           "example": "Loot container"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Ammo Box (Container)",
@@ -11732,7 +11743,7 @@
           "example": "Loot container"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Loot Box",
@@ -11779,7 +11790,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 202,
+          "presentCount": 203,
           "optional": true,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/01/Fine_Metal_Mesh_icon.png/revision/latest?cb=20261106134228"
@@ -11853,7 +11864,7 @@
           "example": "0.004"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Loot",
@@ -11874,15 +11885,6 @@
           "optional": true,
           "nullable": false,
           "example": "$100"
-        },
-        "caliber": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 48,
-          "optional": true,
-          "nullable": false,
-          "example": ".300 BLK / 5.56x45mm 5.56x45mm NATO .300 AAC Blackout"
         },
         "capacity": {
           "types": [
@@ -11969,7 +11971,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 31,
+          "presentCount": 1,
           "optional": true,
           "nullable": false,
           "example": "+1"
@@ -12002,7 +12004,7 @@
           "example": "0.048 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "1911 .45ACP 15-Round Extended Magazine",
@@ -12590,7 +12592,7 @@
           "example": "0.203 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Aimpoint 3X-P Magnifier",
@@ -12721,7 +12723,7 @@
           "example": "Gunny"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "A Walk in the Park",
@@ -12737,7 +12739,7 @@
         },
         {
           "title": "Controlled Substances",
-          "revisionId": 30877
+          "revisionId": 30942
         },
         {
           "title": "Covert Research",
@@ -13099,7 +13101,7 @@
           "example": "0.03kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "ARF Trauma Bandage 4",
@@ -13351,7 +13353,7 @@
           "example": "0.004kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AN/PYQ-10",
@@ -13532,7 +13534,7 @@
           "example": "0.061kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Aramid Cloth",
@@ -13675,7 +13677,7 @@
           "example": "13.650kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "M933 120mm HE Cartridge (High Range)",
@@ -13718,7 +13720,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 28,
+          "presentCount": 27,
           "optional": true,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/00/Z17_Citadel_Cover_Stripe_inspect.png/revision/latest/scale-to-width-down/267?cb=20260306155608"
@@ -13783,7 +13785,7 @@
           "example": "0.006 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "1911 Grip Scope Mount",
@@ -14358,7 +14360,7 @@
           "example": "0.03 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "3 Prong Flash Hider",
@@ -14738,7 +14740,7 @@
           "example": "Intel"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Newspaper - 10 Years of Independent Lamang",
@@ -15051,7 +15053,7 @@
           "example": "0.338kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AN/PVS-14 Night Vision Device",
@@ -15108,7 +15110,7 @@
           "example": "Paper"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Shift Roster",
@@ -15125,7 +15127,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 38,
+          "presentCount": 34,
           "optional": true,
           "nullable": false,
           "example": "$102"
@@ -15152,7 +15154,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 21,
+          "presentCount": 18,
           "optional": true,
           "nullable": false,
           "example": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/02/AK_Polymer_Pistol_Grip_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306024202"
@@ -15206,15 +15208,6 @@
           "nullable": false,
           "example": "+1 %"
         },
-        "size_change_vertical": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 20,
-          "optional": true,
-          "nullable": false,
-          "example": "+1"
-        },
         "sold_by": {
           "types": [
             "string"
@@ -15233,15 +15226,6 @@
           "nullable": false,
           "example": "Pistol Grip"
         },
-        "weapon_handling": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 13,
-          "optional": true,
-          "nullable": false,
-          "example": "+10 %"
-        },
         "weight": {
           "types": [
             "string"
@@ -15252,7 +15236,7 @@
           "example": "0.007 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "A2 Pistol Grip",
@@ -15779,7 +15763,7 @@
           "example": "10.5kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "6B45 Ratnik",
@@ -15996,7 +15980,7 @@
           "example": "0.05kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Acetic Anhydride",
@@ -16235,7 +16219,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Provisions",
@@ -16317,7 +16301,7 @@
           "example": "0.100kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "NB Research Notes",
@@ -16646,7 +16630,7 @@
           "example": "0.09 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK GPN Dust Cover",
@@ -16879,7 +16863,7 @@
           "example": "1"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Ban Pa",
@@ -17117,7 +17101,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Appeal to the Rebels",
@@ -17419,7 +17403,7 @@
           "example": "1.500kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Equipment Repair Essentials Kit",
@@ -17566,7 +17550,7 @@
           "example": "0.2kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "6Sh104",
@@ -17787,15 +17771,6 @@
           "nullable": false,
           "example": "Scope"
         },
-        "weapon_handling": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 3,
-          "optional": true,
-          "nullable": false,
-          "example": "-12 %"
-        },
         "weight": {
           "types": [
             "string"
@@ -17806,7 +17781,7 @@
           "example": "0.212 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "ACOG TA01NSN 4x32 Assault Scope",
@@ -17923,7 +17898,7 @@
           "example": "Clawgear - Combat Operator (Black)"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Clawgear - Combat Operator",
@@ -18103,7 +18078,7 @@
           "example": "Artisan"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "A Shot in the Dark",
@@ -18111,7 +18086,7 @@
         },
         {
           "title": "A Single Drop",
-          "revisionId": 23496
+          "revisionId": 30902
         },
         {
           "title": "A Tiding of Magpies",
@@ -18620,7 +18595,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 11,
+          "presentCount": 8,
           "optional": true,
           "nullable": false,
           "example": "+2 %"
@@ -18653,7 +18628,7 @@
           "example": "0.21 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "1911 Commander Slide",
@@ -18812,7 +18787,7 @@
           "example": "Gunny"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Binary Choir",
@@ -18947,13 +18922,13 @@
     {
       "name": "squad_strike_missions_item",
       "file": "squad_strike_missions_item.json",
-      "itemCount": 55,
+      "itemCount": 54,
       "fields": {
         "grid_size": {
           "types": [
             "string"
           ],
-          "presentCount": 55,
+          "presentCount": 54,
           "optional": false,
           "nullable": false,
           "example": "1x1"
@@ -18971,7 +18946,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 55,
+          "presentCount": 54,
           "optional": false,
           "nullable": false,
           "example": "box-of-ids"
@@ -18989,7 +18964,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 55,
+          "presentCount": 54,
           "optional": false,
           "nullable": false,
           "example": "Box of IDs"
@@ -18998,7 +18973,7 @@
           "types": [
             "object"
           ],
-          "presentCount": 46,
+          "presentCount": 45,
           "optional": true,
           "nullable": false,
           "example": {
@@ -19012,7 +18987,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 55,
+          "presentCount": 54,
           "optional": false,
           "nullable": false,
           "example": "0.01 kg"
@@ -19021,13 +18996,13 @@
           "types": [
             "string"
           ],
-          "presentCount": 46,
+          "presentCount": 45,
           "optional": true,
           "nullable": false,
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Box of IDs",
@@ -19334,7 +19309,7 @@
           "example": "0.088 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK Buffer Tube Adapter",
@@ -19508,7 +19483,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 69,
+          "presentCount": 32,
           "optional": true,
           "nullable": false,
           "example": "+1"
@@ -19531,15 +19506,6 @@
           "nullable": false,
           "example": "Stock"
         },
-        "weapon_handling": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 41,
-          "optional": true,
-          "nullable": false,
-          "example": "+1 %"
-        },
         "weight": {
           "types": [
             "string"
@@ -19550,7 +19516,7 @@
           "example": "0.087 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK CRC 5002 Folding Stock",
@@ -20353,15 +20319,6 @@
           "nullable": false,
           "example": "Suppressor"
         },
-        "weapon_handling": {
-          "types": [
-            "string"
-          ],
-          "presentCount": 19,
-          "optional": true,
-          "nullable": false,
-          "example": "+???? %"
-        },
         "weight": {
           "types": [
             "string"
@@ -20372,7 +20329,7 @@
           "example": "0.123 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "762-SD Suppressor",
@@ -20686,7 +20643,7 @@
           "example": "0.032 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "ADE Advanced Red Laser",
@@ -20848,7 +20805,7 @@
           "example": "Letter From Beyond"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Letter From Beyond",
@@ -20996,7 +20953,7 @@
           "example": "game-files"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Appeal to the Rebels",
@@ -21562,7 +21519,7 @@
           "example": "Rank 2"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "A Shot in the Dark",
@@ -21570,7 +21527,7 @@
         },
         {
           "title": "A Single Drop",
-          "revisionId": 23496
+          "revisionId": 30902
         },
         {
           "title": "A Small Favor",
@@ -21702,7 +21659,7 @@
         },
         {
           "title": "Controlled Substances",
-          "revisionId": 30877
+          "revisionId": 30942
         },
         {
           "title": "Covert Research",
@@ -22594,7 +22551,7 @@
         },
         {
           "title": "Unrestricted Access",
-          "revisionId": 29073
+          "revisionId": 30932
         },
         {
           "title": "Up the Stream",
@@ -22963,7 +22920,7 @@
           "example": "gzwitems.com"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Box of Supplies",
@@ -23032,7 +22989,7 @@
           "example": "Arcteryx Leaf - Assault Pant AR gen 2 (Multicam)"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Arcteryx Leaf - Assault Pant AR gen 2 (Multicam)",
@@ -23597,7 +23554,7 @@
           "example": "1.270kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "B Krogan",
@@ -23888,7 +23845,7 @@
           "example": "0.0001kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Dollars",
@@ -23899,13 +23856,13 @@
     {
       "name": "vendor_stock",
       "file": "vendor_stock.json",
-      "itemCount": 878,
+      "itemCount": 882,
       "fields": {
         "buy_price": {
           "types": [
             "string"
           ],
-          "presentCount": 800,
+          "presentCount": 804,
           "optional": true,
           "nullable": false,
           "example": "$1,000"
@@ -23914,7 +23871,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 878,
+          "presentCount": 882,
           "optional": false,
           "nullable": false,
           "example": "ammo"
@@ -23923,7 +23880,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 878,
+          "presentCount": 882,
           "optional": false,
           "nullable": false,
           "example": "artisan-ammo-222-remington-fmj"
@@ -23932,7 +23889,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 878,
+          "presentCount": 882,
           "optional": false,
           "nullable": false,
           "example": ".222 Remington FMJ"
@@ -23941,7 +23898,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 878,
+          "presentCount": 882,
           "optional": false,
           "nullable": false,
           "example": ".222 Remington FMJ (Artisan)"
@@ -23950,7 +23907,7 @@
           "types": [
             "number"
           ],
-          "presentCount": 878,
+          "presentCount": 882,
           "optional": false,
           "nullable": false,
           "example": 1
@@ -23959,7 +23916,7 @@
           "types": [
             "string"
           ],
-          "presentCount": 872,
+          "presentCount": 876,
           "optional": true,
           "nullable": false,
           "example": "Armor Vest"
@@ -23968,13 +23925,13 @@
           "types": [
             "string"
           ],
-          "presentCount": 878,
+          "presentCount": 882,
           "optional": false,
           "nullable": false,
           "example": "Artisan"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z"
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z"
     },
     {
       "name": "vendors",
@@ -24036,7 +23993,7 @@
           "example": "Any."
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Artisan",
@@ -24213,7 +24170,7 @@
           "example": "1.85kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "6B23-1 (Digital)",
@@ -24445,7 +24402,7 @@
           "example": "0.02kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Allanach Single Malt Scotch - 40y",
@@ -24764,7 +24721,7 @@
           "example": "0.17 kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "AK-12",
@@ -25221,7 +25178,7 @@
           "example": "0.122kg"
         }
       },
-      "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
+      "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
       "sourcePages": [
         {
           "title": "Acumulator Drill",
@@ -25290,6 +25247,6 @@
       ]
     }
   ],
-  "lastScrapedAt": "2026-12-03T01:47:34.746681Z",
-  "lastFullScrapeAt": "2026-12-03T01:47:34.746681Z"
+  "lastScrapedAt": "2026-12-15T00:02:45.051051Z",
+  "lastFullScrapeAt": "2026-12-15T00:02:45.051051Z"
 }

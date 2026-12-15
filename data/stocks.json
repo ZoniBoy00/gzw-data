@@ -88,9 +88,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AK MOE Stock (FDE)",
@@ -119,9 +117,7 @@
         "value": 11.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AK PT-1 Stock (Golden Khaki)",
@@ -150,9 +146,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AK PT-3 Stock (Hunter Team)",
@@ -225,9 +219,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+8 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AK Zhukov Stock (FDE)",
@@ -237,9 +229,7 @@
     "sold_by": "Loot only",
     "manufacturer": "Magpul",
     "recoil_control": "+8 %",
-    "weapon_handling": "+8 %",
     "ergonomics": "+3 %",
-    "size_change_horizontal": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.425,
@@ -282,8 +272,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AK-74M Polymer Stock",
@@ -308,9 +297,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2.0%",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AK-74N Wooden Stock",
@@ -326,8 +313,7 @@
         "unit": "kg"
       }
     },
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1"
+    "ergonomics": "+1 %"
   },
   {
     "name": "AKMSN Foldable Stock",
@@ -353,9 +339,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+4 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AKS-74U Foldable Stock",
@@ -376,9 +360,7 @@
         "unit": "%"
       }
     },
-    "recoil_control": "+4 %",
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    "recoil_control": "+4 %"
   },
   {
     "name": "AKS-74U M4 Foldable Stock",
@@ -402,9 +384,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "AKS-74U M4 Foldable Stock (Green)",
@@ -433,8 +413,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %"
+    }
   },
   {
     "name": "AR-15 CTR Stock",
@@ -458,8 +437,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %"
+    }
   },
   {
     "name": "AR-15 CTR Stock (FDE)",
@@ -469,7 +447,6 @@
     "sold_by": "???",
     "manufacturer": "Magpul",
     "recoil_control": "+6 %",
-    "weapon_handling": "+6 %",
     "numeric_values": {
       "weight": {
         "value": 0.249,
@@ -556,8 +533,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %"
+    }
   },
   {
     "name": "AR-15 SOPMOD Stock",
@@ -582,9 +558,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "AR-15 SOPMOD Stock (FDE)",
@@ -633,8 +607,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %"
+    }
   },
   {
     "name": "AR15 MOE Stock (FDE)",
@@ -919,9 +892,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "CTR Cheek Riser (FDE)",
@@ -951,8 +922,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+4 %"
+    }
   },
   {
     "name": "DD Adjustable Buttstock (Black)",
@@ -962,8 +932,6 @@
     "sold_by": "???",
     "manufacturer": "Daniel Defense",
     "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
     "numeric_values": {
       "weight": {
         "value": 0.227,
@@ -1734,9 +1702,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "M590 SGA Stock (FDE)",
@@ -1755,9 +1721,7 @@
         "unit": "kg"
       }
     },
-    "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    "recoil_control": "???%"
   },
   {
     "name": "M700 A-5 Rifle Stock",
@@ -1809,8 +1773,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %"
+    }
   },
   {
     "name": "M700 Hunter Stock (FDE)",
@@ -1820,8 +1783,6 @@
     "sold_by": "???",
     "manufacturer": "???",
     "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
     "numeric_values": {
       "weight": {
         "value": 1.45,
@@ -1915,8 +1876,7 @@
         "value": 0.476,
         "unit": "kg"
       }
-    },
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "M870 SGA Stock",
@@ -1941,9 +1901,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "M870 SGA Stock (FDE)",
@@ -1953,8 +1911,6 @@
     "sold_by": "???",
     "manufacturer": "???",
     "recoil_control": "???%",
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???",
     "numeric_values": {
       "weight": {
         "value": 0.68,
@@ -1986,9 +1942,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MCX/MPX Folding Visor Stock",
@@ -2013,9 +1967,7 @@
         "value": 11.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MCX/MPX Minimalist Folding Stock",
@@ -2041,9 +1993,7 @@
         "value": 13.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MCX/MPX Skel Folding Stock",
@@ -2067,9 +2017,7 @@
         "value": 7.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "MCX/MPX Standard Folding Stock",
@@ -2095,9 +2043,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "MCX/MPX Standard Folding Stock (FDE)",
@@ -2126,8 +2072,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MCX/MPX Telescoping Stock (Ghost Nomad)",
@@ -2201,8 +2146,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+4 %"
+    }
   },
   {
     "name": "Mosin-Nagant Folding Stock",
@@ -2228,8 +2172,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+4.0%"
+    }
   },
   {
     "name": "Mosin-Nagant Wooden Stock (Carbine)",
@@ -2276,8 +2219,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%"
+    }
   },
   {
     "name": "Mosin-Nagant Wooden Stock (Sniper)",
@@ -2303,8 +2245,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%"
+    }
   },
   {
     "name": "MP5 A2 Stock",
@@ -2329,8 +2270,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MP5 A2 Stock (Green)",
@@ -2359,9 +2299,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MP5/HK33/53 Stock",
@@ -2386,9 +2324,7 @@
         "value": 9.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+1 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MP7A1 Retractable Stock",
@@ -2413,8 +2349,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MP7A2 Retractable Stock",
@@ -2439,8 +2374,7 @@
         "value": 8.0,
         "unit": "%"
       }
-    },
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "MP7A2 Retractable Stock (Sentinel Company)",
@@ -2514,9 +2448,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "Recoil Reducing Pad",
@@ -2643,8 +2575,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+5 %"
+    }
   },
   {
     "name": "SKS Sabertooth MKII Stock (FDE)",
@@ -2664,8 +2595,7 @@
         "unit": "kg"
       }
     },
-    "ergonomics": "+1 %",
-    "size_change_horizontal": "+1"
+    "ergonomics": "+1 %"
   },
   {
     "name": "SKS Strikeforce TactLite Stock",
@@ -2690,9 +2620,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "SKS Strikeforce TactLite Stock (FDE)",
@@ -2842,9 +2770,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %",
-    "size_change_horizontal": "+1"
+    }
   },
   {
     "name": "SVD Wooden Stock with Grip",
@@ -2869,9 +2795,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "UMP APC Folding Stock",
@@ -3010,9 +2934,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???%",
-    "size_change_horizontal": "???"
+    }
   },
   {
     "name": "Yen's M700 Hunter Stock",

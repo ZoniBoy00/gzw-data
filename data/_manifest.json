@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-03T01:47:34.918403Z",
+  "generatedAt": "2026-12-15T00:02:45.203054Z",
   "source": "gzw-scraper",
   "datasets": {
     "ammo": {
@@ -61,7 +61,7 @@
     "building_material": {
       "file": "building_material.json",
       "records": 46,
-      "sha256": "88ea368ed05b37b391ad2b66f5e2d60c9b5220b780441b38c3530755050d4c51"
+      "sha256": "66c242fd885ec13e77a7773aceb34e411a379035fa51aa6db40d7e7575d71cec"
     },
     "charging_handle": {
       "file": "charging_handle.json",
@@ -76,12 +76,12 @@
     "collimators": {
       "file": "collimators.json",
       "records": 52,
-      "sha256": "316e58fd394df6ac527a9f6b09968092f713b4c03097de4bb52ea28da7cd97a6"
+      "sha256": "e466a97e86ad09b097552139ee78ce6832b729a73c1567a62e0bc0baf7cc2c2c"
     },
     "containers": {
       "file": "containers.json",
-      "records": 28,
-      "sha256": "f4c771c3ed435d684af4605a215435b8bbe569775cae15408565486e263aa30d"
+      "records": 32,
+      "sha256": "a78d4cbb622444f6a6b02e32568f551d1e751455622bb0d24b481a7b19389ede"
     },
     "contract": {
       "file": "contract.json",
@@ -230,8 +230,8 @@
     },
     "helmets": {
       "file": "helmets.json",
-      "records": 35,
-      "sha256": "deb9ad059172032ab6d8409bffa5202632076ef6c03a24aa46a5c4d18332c8ce"
+      "records": 36,
+      "sha256": "61a96d64a1e6bc4d161884422a814d12fd51f766f220dc35e27ffddcf063f330"
     },
     "hidden_task": {
       "file": "hidden_task.json",
@@ -306,12 +306,12 @@
     "loot_items": {
       "file": "loot_items.json",
       "records": 212,
-      "sha256": "4687fe577d63c387a3a6b6d5d8fb3f67d1b50b79eba6230b474f8d3fb0d42d5f"
+      "sha256": "afc32124e77e19bd11abc864f7a86d4154887ed2f1dfc68c2b0fc90a9667ee99"
     },
     "magazines": {
       "file": "magazines.json",
       "records": 120,
-      "sha256": "2b17491528acb3a9bb35b09ccdb21c4e0da3fc7d07e122deb68fb58d18791b41"
+      "sha256": "0e6285e8564db113f5c9c6f0d6ff2f8eec34c67406171d78b2cf503d3f1e3d4f"
     },
     "magnifier": {
       "file": "magnifier.json",
@@ -346,7 +346,7 @@
     "mounts": {
       "file": "mounts.json",
       "records": 110,
-      "sha256": "863dd8b661e959aa49a2333fd7eba314d27c2bbb183fb19ed39831dbd14e66db"
+      "sha256": "161c9dcc2a0cc9b153d2706d80b2f64121063d305b21216774ec273c0921f5ae"
     },
     "muzzle_devices": {
       "file": "muzzle_devices.json",
@@ -371,7 +371,7 @@
     "pistol_grips": {
       "file": "pistol_grips.json",
       "records": 90,
-      "sha256": "90804fb3a6571288e5acde7f65072c2b77740d55c3b11275d2771372a1207e12"
+      "sha256": "eaabd33c777b05a8b02f9f25a63dc1ce1607f9fc86d3ba61f6a0e3d042cce55a"
     },
     "plate_carriers": {
       "file": "plate_carriers.json",
@@ -426,7 +426,7 @@
     "scopes": {
       "file": "scopes.json",
       "records": 15,
-      "sha256": "60e863904a516843953b1d8775b8deb3f0f5541f153c89c3cca079de54ce8d9f"
+      "sha256": "efa178e2c5cf15fdc73a1aa8acd1f8a97bc8ae63795e6d6b73b4110fcd767a83"
     },
     "shirts": {
       "file": "shirts.json",
@@ -441,7 +441,7 @@
     "slides": {
       "file": "slides.json",
       "records": 26,
-      "sha256": "52dd0f31ac3eab1fdb0677bd770ec17cc923f833594a1758015393fbe1f44f15"
+      "sha256": "5b122e7f4c754d0dcf5f8f6f2fb731b3bcb5201a177293744fe93ae7f632e9c7"
     },
     "squad_strike_missions": {
       "file": "squad_strike_missions.json",
@@ -450,8 +450,8 @@
     },
     "squad_strike_missions_item": {
       "file": "squad_strike_missions_item.json",
-      "records": 55,
-      "sha256": "7927975a17255c8e3e057dbe004f6ae9553ad0926b5068480030fa38cc4ac465"
+      "records": 54,
+      "sha256": "409e2b41c32158f7a202ceff9a5d6b894913328bcbe6808ce122a37208dec7c5"
     },
     "stock_adapters": {
       "file": "stock_adapters.json",
@@ -461,12 +461,12 @@
     "stocks": {
       "file": "stocks.json",
       "records": 164,
-      "sha256": "7727868297808abb89e36d1ec66e55cb8913bd12192aba5abef0785eece55fe6"
+      "sha256": "e600c5933d303eb2fc7141f2f86d16c4c3485c2cefe66a70f4535d99cd584203"
     },
     "suppressors": {
       "file": "suppressors.json",
       "records": 49,
-      "sha256": "e6f1d0014d78feb65c03137f238df67378378f03c98d34574a2f434c24b8dc1d"
+      "sha256": "14cbec6d1c87b798bf67ec346c311080e1364161f670be2c319d238bf8c2ecbc"
     },
     "tactical_devices": {
       "file": "tactical_devices.json",
@@ -525,8 +525,8 @@
     },
     "vendor_stock": {
       "file": "vendor_stock.json",
-      "records": 878,
-      "sha256": "47290fda02b91663b0daf308c717fdc1ea064918064d4c8362176ad1fe62bf3f"
+      "records": 882,
+      "sha256": "421f65e73ecafb3360298f80fec10d5867c7d1d58475d7be21eb54064407d04e"
     },
     "vendors": {
       "file": "vendors.json",

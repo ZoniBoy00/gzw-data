@@ -18,9 +18,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "???",
-    "caliber": ".45 ACP"
+    }
   },
   {
     "name": "AK 5.45x39mm 10-Round Polymer Magazine",
@@ -62,9 +60,7 @@
         "value": -2.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.45x39mm"
+    }
   },
   {
     "name": "AK 5.45×39mm 30-Round Bakelite Magazine",
@@ -85,9 +81,7 @@
         "value": -2.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.45x39mm"
+    }
   },
   {
     "name": "AK 5.45×39mm 30-Round Black Magazine",
@@ -107,9 +101,7 @@
         "value": -2.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "???",
-    "caliber": "5.45x39mm"
+    }
   },
   {
     "name": "AK 7.62x39 Schmeisser 60-round Magazine",
@@ -160,8 +152,7 @@
         "value": -10.0,
         "unit": "%"
       }
-    },
-    "caliber": "7.62x39mm"
+    }
   },
   {
     "name": "AK 7.62x39mm 30-Round Bakelite Magazine",
@@ -177,9 +168,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "+2 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm"
+    "reload_speed": "+2 %"
   },
   {
     "name": "AK 7.62x39mm 30-Round PMAG Magazine",
@@ -201,9 +190,7 @@
         "value": -2.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm"
+    }
   },
   {
     "name": "AK 7.62x39mm 30-Round PMAG Magazine (FDE)",
@@ -245,9 +232,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "+2 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm"
+    "reload_speed": "+2 %"
   },
   {
     "name": "AK12 5.45x39mm 30-Round Magazine",
@@ -269,8 +254,7 @@
         "value": -2.0,
         "unit": "%"
       }
-    },
-    "caliber": "5.45x39mm"
+    }
   },
   {
     "name": "AK15 7.62x39mm 30-Round Magazine",
@@ -288,9 +272,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm"
+    "reload_speed": "+6 %"
   },
   {
     "name": "AK19 5.56x45mm 30-Round Magazine",
@@ -307,9 +289,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "+6 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO"
+    "reload_speed": "+6 %"
   },
   {
     "name": "AK308 7.62x51mm 20-Round Magazine",
@@ -325,9 +305,7 @@
         "value": 0.181,
         "unit": "kg"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "7.62x51mm NATO"
+    }
   },
   {
     "name": "AK308 7.62x51mm 20-Round Magazine (Hunter Team)",
@@ -364,9 +342,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.45x39mm"
+    }
   },
   {
     "name": "AK74 5.45x39mm 60-Round Magazine (FDE)",
@@ -433,9 +409,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+    }
   },
   {
     "name": "ATI S60 5.56x45mm/.300 BLK 60-Round Magazine (Ghost Nomad)",
@@ -623,8 +597,7 @@
         "value": 0.22,
         "unit": "kg"
       }
-    },
-    "caliber": "5.45x39mm"
+    }
   },
   {
     "name": "Chaonai's Type 51 7.62x25mm 8-Round Magazine",
@@ -672,8 +645,7 @@
         "value": 0.068,
         "unit": "kg"
       }
-    },
-    "caliber": ".45 ACP"
+    }
   },
   {
     "name": "DD 5.56x45mm/.300 BLK 32-Round Magazine",
@@ -695,9 +667,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": ".300 BLK / 5.56x45mm 5.56x45mm NATO .300 AAC Blackout"
+    }
   },
   {
     "name": "FAB Sa vz. 58 7.62x39mm 30-Round Magazine",
@@ -914,9 +884,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "+0 %",
-    "size_change_vertical": "+1",
-    "caliber": "9x19mm"
+    "reload_speed": "+0 %"
   },
   {
     "name": "Glock 17 9x19mm 27-Round Magazine",
@@ -937,9 +905,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "9x19mm"
+    }
   },
   {
     "name": "Glock 17 9x19mm 27-Round Magazine (Wolf Brigade)",
@@ -992,8 +958,7 @@
         "value": 0.068,
         "unit": "kg"
       }
-    },
-    "caliber": ".45 ACP"
+    }
   },
   {
     "name": "Kaptei's Glock 17 9x19mm 17-Round Magazine",
@@ -1167,8 +1132,7 @@
         "value": -5.0,
         "unit": "%"
       }
-    },
-    "caliber": "12 Gauge"
+    }
   },
   {
     "name": "M590 12ga 7-Round Magazine",
@@ -1226,9 +1190,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "7.62x51mm NATO"
+    }
   },
   {
     "name": "M700 7.62x51mm 10-Round Magazine (Gray Company)",
@@ -1271,9 +1233,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "7.62x51mm NATO"
+    }
   },
   {
     "name": "M700 7.62x51mm 5-Round Magazine",
@@ -1294,8 +1254,7 @@
         "value": -5.0,
         "unit": "%"
       }
-    },
-    "caliber": "7.62x51mm NATO"
+    }
   },
   {
     "name": "M700 7.62x51mm 5-Round PMAG AC Magazine",
@@ -1338,8 +1297,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "caliber": "12 Gauge"
+    }
   },
   {
     "name": "M870 12ga 4-Round Cap",
@@ -1360,8 +1318,7 @@
         "value": -6.0,
         "unit": "%"
       }
-    },
-    "caliber": "12 Gauge"
+    }
   },
   {
     "name": "M870 12ga 6-Round Magazine",
@@ -1383,8 +1340,7 @@
         "value": -5.0,
         "unit": "%"
       }
-    },
-    "caliber": "12 Gauge"
+    }
   },
   {
     "name": "M9A1 9x19mm 15-Round Magazine",
@@ -1401,9 +1357,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "??? %",
-    "size_change_vertical": "???",
-    "caliber": "9x19mm"
+    "reload_speed": "??? %"
   },
   {
     "name": "M9A1 9x19mm 30-Round Magazine",
@@ -1425,8 +1379,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "caliber": "9x19mm"
+    }
   },
   {
     "name": "Mosin-Nagant 7.62x54R 10-Round Archangel Magazine",
@@ -1447,8 +1400,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "caliber": "7.62x54mm R"
+    }
   },
   {
     "name": "Mosin-Nagant 7.62x54R 5-Round Internal Magazine",
@@ -1464,8 +1416,7 @@
         "value": 0.2,
         "unit": "kg"
       }
-    },
-    "caliber": "7.62x54mm R"
+    }
   },
   {
     "name": "MP5 AC-Unity 40-Round Magazine",
@@ -1528,9 +1479,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "9x19mm"
+    }
   },
   {
     "name": "MP5 Standard 30-Round Magazine (Ral 8K)",
@@ -1586,8 +1535,7 @@
         "value": 0.1,
         "unit": "kg"
       }
-    },
-    "caliber": "4.6x30mm"
+    }
   },
   {
     "name": "MP7 30-Round Magazine",
@@ -1608,9 +1556,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "4.6x30mm"
+    }
   },
   {
     "name": "MP7 40-Round Magazine",
@@ -1631,9 +1577,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "4.6x30mm"
+    }
   },
   {
     "name": "MP7 40-Round Magazine (Sentinel Company)",
@@ -1691,9 +1635,7 @@
         "value": -2.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+    }
   },
   {
     "name": "PMAG 5.56x45mm/.300 BLK 30-Round Magazine",
@@ -1715,9 +1657,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+    }
   },
   {
     "name": "PMAG 5.56x45mm/.300 BLK 30-Round Magazine (FDE)",
@@ -1727,8 +1667,6 @@
     "sold_by": "Loot only",
     "manufacturer": "Magpull",
     "reload_speed": "+5 %",
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout",
     "numeric_values": {
       "weight": {
         "value": 0.441,
@@ -1812,8 +1750,7 @@
         "value": 0.185,
         "unit": "kg"
       }
-    },
-    "caliber": "7.62x39mm"
+    }
   },
   {
     "name": "SKS 7.62x39mm 20-Round Archangel LVX Magazine",
@@ -1834,9 +1771,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "7.62x39mm"
+    }
   },
   {
     "name": "SKS 7.62x39mm 35-Round Archangel Magazine",
@@ -1857,8 +1792,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "caliber": "7.62x39mm"
+    }
   },
   {
     "name": "STANAG 5.56x45mm/.300 BLK 20-Round Magazine",
@@ -1875,9 +1809,7 @@
         "value": 0.068,
         "unit": "kg"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+    }
   },
   {
     "name": "STANAG 5.56x45mm/.300 BLK 30-Round Magazine",
@@ -1899,9 +1831,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "5.56x45mm NATO .300 AAC Blackout"
+    }
   },
   {
     "name": "Steyr AUG 5.56x45mm 10-Round Magazine",
@@ -2013,8 +1943,7 @@
         "value": 0.216,
         "unit": "kg"
       }
-    },
-    "caliber": "7.62x54mm R"
+    }
   },
   {
     "name": "SVD Dragunov 20-Round Magazine",
@@ -2035,9 +1964,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1",
-    "caliber": "7.62x54mm R"
+    }
   },
   {
     "name": "SVD Dragunov 20-Round Magazine (Silent Watch)",
@@ -2075,8 +2002,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "??? %",
-    "caliber": "7.62x25mm"
+    "reload_speed": "??? %"
   },
   {
     "name": "UMP .45 ACP 25-Round Magazine",
@@ -2134,9 +2060,7 @@
         "unit": "kg"
       }
     },
-    "reload_speed": "??? %",
-    "size_change_vertical": "???",
-    "caliber": "7.65mm Browning"
+    "reload_speed": "??? %"
   },
   {
     "name": "Vz. 61 7.65 Browning 20-Round Magazine",
@@ -2157,9 +2081,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "???",
-    "caliber": "7.65mm Browning"
+    }
   },
   {
     "name": "Yen's M700 7.62x51mm 10-Round PMAG AC Magazine",

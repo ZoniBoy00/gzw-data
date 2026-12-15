@@ -2388,6 +2388,16 @@
     "buy_price": "$9"
   },
   {
+    "name": "Building Materials Crate (Artisan)",
+    "id": "artisan-containers-building-materials-crate",
+    "item": "Building Materials Crate",
+    "vendor": "Artisan",
+    "rank": 2,
+    "category": "containers",
+    "type": "Container",
+    "buy_price": "$17,887"
+  },
+  {
     "name": "C2 BAG Combat Compact Backpack (Handshake)",
     "id": "handshake-backpacks-c2-bag-combat-compact-backpack",
     "item": "C2 BAG Combat Compact Backpack",
@@ -2838,6 +2848,16 @@
     "buy_price": "$125.8"
   },
   {
+    "name": "Crafting Materials Box (Lab Rat)",
+    "id": "lab-rat-containers-crafting-materials-box",
+    "item": "Crafting Materials Box",
+    "vendor": "Lab Rat",
+    "rank": 3,
+    "category": "containers",
+    "type": "Container",
+    "buy_price": "$22,549"
+  },
+  {
     "name": "CRC 1U004A Handguard (Turncoat)",
     "id": "turncoat-handguards-crc-1u004a-handguard",
     "item": "CRC 1U004A Handguard",
@@ -3056,6 +3076,16 @@
     "category": "glasses",
     "type": "Glasses",
     "buy_price": "$125"
+  },
+  {
+    "name": "Disassembly Materials Container (Artisan)",
+    "id": "artisan-containers-disassembly-materials-container",
+    "item": "Disassembly Materials Container",
+    "vendor": "Artisan",
+    "rank": 3,
+    "category": "containers",
+    "type": "Container",
+    "buy_price": "$22,549"
   },
   {
     "name": "Dog Leg Rail (Turncoat)",
@@ -6708,6 +6738,16 @@
     "rank": 1,
     "category": "tools",
     "buy_price": "$50"
+  },
+  {
+    "name": "Production Materials Case (Lab Rat)",
+    "id": "lab-rat-containers-production-materials-case",
+    "item": "Production Materials Case",
+    "vendor": "Lab Rat",
+    "rank": 3,
+    "category": "containers",
+    "type": "Container",
+    "buy_price": "$22,549"
   },
   {
     "name": "PRS GEN3 Precision-Adjustable Stock (Gunny)",
