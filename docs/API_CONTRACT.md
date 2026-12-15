@@ -181,3 +181,31 @@ object containing `dataset`, `count`, and `maxRecords`. Exports are limited to
 A data refresh changes `dataVersion`, not `apiVersion`. Removing or changing
 the meaning or type of a public field requires a new API line, migration notes,
 and a compatibility window.
+
+## Optional record fields and retired legacy fields
+
+Apart from `id` and `name`, record fields are optional: they exist only where
+the source (the wiki, or GZW Items for values it supplies) provides them. Check
+`optional` and `presentCount` in `/metadata` before relying on a field, and read
+records defensively.
+
+**Retired legacy fields (December 2026).** The out-of-date game-file datasets
+and corrections were retired with scraper 5.0.0 and API 4.7.0, but some of the
+values they had merged into wiki datasets stayed in the data as leftovers
+because the scraper carries a field forward when a record loses it. The
+15 December 2026 refresh dropped the remaining ones once their coverage fell
+under the preservation threshold. No source provides them any more, and they
+are not coming back:
+
+| Dataset | Dropped fields |
+|---|---|
+| `magazines` | `caliber`, `size_change_vertical` |
+| `stocks` | `weapon_handling`, `size_change_horizontal` |
+| `suppressors` | `weapon_handling` |
+| `pistol_grips` | `weapon_handling`, `size_change_vertical`, `buy_price` (4 records) |
+| `collimators` | `magnification` |
+| `scopes` | `weapon_handling` |
+
+`weapon_handling` had already left other datasets in November 2026. The fields
+were never part of the stable contract (`_metadata.json` and `_manifest.json`).
+A magazine's caliber is still part of its item name.
