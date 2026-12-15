@@ -23,8 +23,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "AK Bakelite Pistol Grip",
@@ -40,8 +39,7 @@
         "value": 0.065,
         "unit": "kg"
       }
-    },
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "AK CRC Pistol Grip",
@@ -157,8 +155,7 @@
         "value": 1.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "AK Ratnik Grip",
@@ -184,9 +181,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "AK Ratnik Grip (Hunter Team)",
@@ -333,9 +328,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+6 %",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "Archangel AK-Series Pistol Grip (Tan)",
@@ -509,8 +502,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %"
+    }
   },
   {
     "name": "Colt 1911 Plastic Grip",
@@ -570,9 +562,7 @@
         "value": 3.0,
         "unit": "%"
       }
-    },
-    "buy_price": "$323",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "DD Enhanced AR Pistol Grip (Black)",
@@ -580,11 +570,9 @@
     "type": "Pistol Grip",
     "weight": "0.099 kg",
     "sold_by": "Gunny R.3",
-    "buy_price": "$323",
     "manufacturer": "Daniel Defense",
     "recoil_control": "+5 %",
     "ergonomics": "+3 %",
-    "size_change_vertical": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.099,
@@ -944,7 +932,6 @@
         "unit": "%"
       }
     },
-    "weapon_handling": "+2 %",
     "ergonomics": "+2 %"
   },
   {
@@ -966,8 +953,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2 %"
+    }
   },
   {
     "name": "MIAD Pistol Grip",
@@ -987,9 +973,7 @@
         "value": 5.0,
         "unit": "%"
       }
-    },
-    "buy_price": "$204",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "MIAD Pistol Grip V2 (FDE)",
@@ -1034,9 +1018,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "???? %",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "MOD Pistol Grip (FDE)",
@@ -1046,9 +1028,7 @@
     "sold_by": "Loot only",
     "manufacturer": "????",
     "recoil_control": "???? %",
-    "weapon_handling": "???? %",
     "ergonomics": "???? %",
-    "size_change_vertical": "+1",
     "numeric_values": {
       "weight": {
         "value": 0.112,
@@ -1099,9 +1079,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+4 %",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "MOE AK Pistol Grip (FDE)",
@@ -1111,9 +1089,6 @@
     "sold_by": "Loot only",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "weapon_handling": "+4 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a1/MOE_AK%28FDE%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307190035",
     "numeric_values": {
       "weight": {
         "value": 0.088,
@@ -1148,8 +1123,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "MOE Pistol Grip (FDE)",
@@ -1157,11 +1131,8 @@
     "type": "Pistol Grip",
     "weight": "0.080 kg",
     "sold_by": "Gunny R.2",
-    "buy_price": "$221",
     "manufacturer": "Magpul",
     "recoil_control": "+4 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/9d/MOE_Grip%28FDE%29_inspect.png/revision/latest?cb=20250620111242",
     "numeric_values": {
       "weight": {
         "value": 0.08,
@@ -1263,8 +1234,7 @@
         "value": 0.093,
         "unit": "kg"
       }
-    },
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "RK-3 Pistol Grip",
@@ -1289,9 +1259,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+10 %",
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "RK-3 Pistol Grip (Desert)",
@@ -1324,10 +1292,7 @@
         "value": 4.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+8 %",
-    "size_change_vertical": "+1",
-    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/67/RK-9_Grip_inspect.png/revision/latest?cb=20260306025648"
+    }
   },
   {
     "name": "RK-9 Pistol Grip (Desert)",
@@ -1576,8 +1541,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "size_change_vertical": "+1"
+    }
   },
   {
     "name": "Torque Pistol Grip (FDE)",
@@ -1602,9 +1566,7 @@
         "unit": "%"
       }
     },
-    "recoil_control": "???? %",
-    "weapon_handling": "???? %",
-    "size_change_vertical": "???"
+    "recoil_control": "???? %"
   },
   {
     "name": "Type 51 Wooden Grip",
@@ -1664,9 +1626,7 @@
         "value": 2.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+2.0 %",
-    "size_change_vertical": "???"
+    }
   },
   {
     "name": "Vz. 61 Wooden Pistol Grip",

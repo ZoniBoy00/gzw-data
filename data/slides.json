@@ -180,8 +180,7 @@
         "unit": "kg"
       }
     },
-    "recoil_control": "+??? %",
-    "reload_speed": "+??? %"
+    "recoil_control": "+??? %"
   },
   {
     "name": "Glock 17 Slide",
@@ -420,8 +419,7 @@
         "unit": "kg"
       }
     },
-    "recoil_control": "+??? %",
-    "reload_speed": "+??? %"
+    "recoil_control": "+??? %"
   },
   {
     "name": "Type 51 Slide",
@@ -436,8 +434,7 @@
         "unit": "kg"
       }
     },
-    "recoil_control": "+??? %",
-    "reload_speed": "+??? %"
+    "recoil_control": "+??? %"
   },
   {
     "name": "Tyton Glock 17 Slide",

@@ -43,6 +43,63 @@
     "inventory_layout_(x/y)": "2x3"
   },
   {
+    "name": "Building Materials Crate",
+    "id": "building-materials-crate",
+    "type": "Container",
+    "weight": "10kg",
+    "grid_size": "5x4",
+    "sold_by": "Artisan R.2",
+    "sell_price": "$59,624",
+    "buy_price": "$17,887",
+    "slots": "64",
+    "manufacturer": "General West",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/82/Building_Materials_Crate_inspect.png/revision/latest/scale-to-width-down/268?cb=20261205195026",
+    "numeric_values": {
+      "weight": {
+        "value": 10.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Crafting Materials Box",
+    "id": "crafting-materials-box",
+    "type": "Container",
+    "weight": "6kg",
+    "grid_size": "3x3",
+    "sold_by": "Lab Rat R.3",
+    "sell_price": "$75,166",
+    "buy_price": "$22,549",
+    "slots": "36",
+    "manufacturer": "General West",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/3/3d/Crafting_Materials_Box_inspect.png/revision/latest/scale-to-width-down/268?cb=20261205195024",
+    "numeric_values": {
+      "weight": {
+        "value": 6.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
+    "name": "Disassembly Materials Container",
+    "id": "disassembly-materials-container",
+    "type": "Container",
+    "weight": "12kg",
+    "grid_size": "4x3",
+    "sold_by": "Artisan R.3",
+    "sell_price": "$75,166",
+    "buy_price": "$22,549",
+    "slots": "36",
+    "manufacturer": "General West",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/1/10/Disassembly_Materials_Container_inspect.png/revision/latest/scale-to-width-down/268?cb=20261205195029",
+    "numeric_values": {
+      "weight": {
+        "value": 12.0,
+        "unit": "kg"
+      }
+    }
+  },
+  {
     "name": "First Aid Case",
     "id": "first-aid-case",
     "type": "Container",
@@ -499,6 +556,25 @@
     },
     "restrictions": "Can only holds Provisions items",
     "inventory_layout_(x/y)": "6x6"
+  },
+  {
+    "name": "Production Materials Case",
+    "id": "production-materials-case",
+    "type": "Container",
+    "weight": "8kg",
+    "grid_size": "3x4",
+    "sold_by": "Lab Rat R.3",
+    "sell_price": "$75,166",
+    "buy_price": "$22,549",
+    "slots": "49",
+    "manufacturer": "General West",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c5/Production_Materials_Case_inspect.png/revision/latest/scale-to-width-down/268?cb=20261205195022",
+    "numeric_values": {
+      "weight": {
+        "value": 8.0,
+        "unit": "kg"
+      }
+    }
   },
   {
     "name": "Quick Release First Aid Kit",

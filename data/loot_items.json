@@ -2990,6 +2990,7 @@
     "weight": "10 kg",
     "sell_price": "450",
     "price_per_grid_cell": "75",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/01/Water_Pump_icon.png/revision/latest?cb=20261214215248",
     "numeric_values": {
       "weight": {
         "value": 10.0,

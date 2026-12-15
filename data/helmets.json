@@ -25,6 +25,24 @@
     }
   },
   {
+    "name": "AMP-1 TP HC (Night Camo)",
+    "id": "amp-1-tp-hc-night-camo",
+    "type": "Helmet",
+    "weight": "1.68kg",
+    "grid_size": "2x2",
+    "sell_price": "$911",
+    "material": "Aramid",
+    "nij_class": "NIJ IIIA+",
+    "manufacturer": "Busch Protective",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/af/AMP-1_TP_HC_%28Night_Camo%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20261205193108",
+    "numeric_values": {
+      "weight": {
+        "value": 1.68,
+        "unit": "kg"
+      }
+    }
+  },
+  {
     "name": "AMP-1 TP LC (Ranger Green)",
     "id": "amp-1-tp-lc-ranger-green",
     "type": "Helmet",

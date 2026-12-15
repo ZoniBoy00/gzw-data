@@ -34,8 +34,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-6 %"
+    }
   },
   {
     "name": "AK-12 Suppressor",
@@ -71,8 +70,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-2 %"
+    }
   },
   {
     "name": "AK-15 Suppressor",
@@ -108,8 +106,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-2 %"
+    }
   },
   {
     "name": "AK-19 Suppressor",
@@ -288,8 +285,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-5.0 %"
+    }
   },
   {
     "name": "DTSS Suppressor",
@@ -326,8 +322,7 @@
         "value": 10.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-5 %"
+    }
   },
   {
     "name": "HK MP5SD 9mm Suppressor",
@@ -363,8 +358,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-3.0 %"
+    }
   },
   {
     "name": "KAC QDC Suppressor",
@@ -506,8 +500,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "MP7 Rotex Suppressor",
@@ -686,8 +679,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "PBS-04 Suppressor",
@@ -724,8 +716,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-5 %"
+    }
   },
   {
     "name": "QDSS NT4 Suppressor",
@@ -762,8 +753,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "QDSS NT4 Suppressor (FDE)",
@@ -772,7 +762,6 @@
     "weight": "0.620 kg",
     "sold_by": "Loot only",
     "manufacturer": "KAC",
-    "weapon_handling": "-4 %",
     "accuracy_modifier": "+3 %",
     "loudness_reduction": "+17 %",
     "muzzle_device_efficiency": "+5 %",
@@ -893,8 +882,7 @@
         "value": 20.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-10 %"
+    }
   },
   {
     "name": "Salvo 12 Suppressor - 6\"",
@@ -989,8 +977,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4.0 %"
+    }
   },
   {
     "name": "SLH300TI-QD Suppressor",
@@ -1102,8 +1089,7 @@
         "value": 20.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-7 %"
+    }
   },
   {
     "name": "SLH762-QD Suppressor (FDE)",
@@ -1179,8 +1165,7 @@
         "value": 15.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4 %"
+    }
   },
   {
     "name": "SOCOM556 RC1 Suppressor (FDE)",
@@ -1189,7 +1174,6 @@
     "weight": "0.453 kg",
     "sold_by": "Loot only",
     "manufacturer": "Surefire",
-    "weapon_handling": "-4 %",
     "loudness_reduction": "+20 %",
     "muzzle_device_efficiency": "+7 %",
     "size_change_horizontal": "+1",
@@ -1427,8 +1411,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+???? %"
+    }
   },
   {
     "name": "Ultima Suppressor",
@@ -1535,8 +1518,7 @@
         "value": 12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-4.0 %"
+    }
   },
   {
     "name": "VLC 556 MARK 1 Suppressor (FDE)",
@@ -1576,8 +1558,7 @@
         "value": 6.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "+???? %"
+    }
   },
   {
     "name": "Yen's SLH762-QD Suppressor",

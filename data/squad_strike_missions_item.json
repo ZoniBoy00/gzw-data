@@ -229,19 +229,6 @@
     }
   },
   {
-    "name": "Hacking Tool",
-    "id": "hacking-tool",
-    "weight": "0.04 kg",
-    "grid_size": "1x1",
-    "weight_source": "gzwitems.com",
-    "numeric_values": {
-      "weight": {
-        "value": 0.04,
-        "unit": "kg"
-      }
-    }
-  },
-  {
     "name": "Intel Folder",
     "id": "intel-folder",
     "weight": "0.1 kg",

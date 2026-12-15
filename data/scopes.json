@@ -73,8 +73,7 @@
         "value": -8.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-8 %"
+    }
   },
   {
     "name": "Nightforce ATACR 7-35x56mm F1",
@@ -238,8 +237,7 @@
         "value": -12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-12 %"
+    }
   },
   {
     "name": "Viper PST Gen II 5-25x50 Rifle Scope (Gray Company)",
@@ -282,8 +280,7 @@
         "value": -12.0,
         "unit": "%"
       }
-    },
-    "weapon_handling": "-12 %"
+    }
   },
   {
     "name": "Vudu 3.5-18x50 FFP Rifle Scope (Hunter Team)",

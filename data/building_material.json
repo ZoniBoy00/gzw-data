@@ -690,6 +690,7 @@
     "grid_size": "3x2",
     "manufacturer": "General Local",
     "sell_price": "$450",
+    "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/01/Water_Pump_icon.png/revision/latest/scale-to-width-down/54?cb=20261214215248",
     "numeric_values": {
       "weight": {
         "value": 10.0,
