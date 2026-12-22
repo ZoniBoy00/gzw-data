@@ -106,10 +106,11 @@
     "name": "At the Mounds of Madness",
     "id": "at-the-mounds-of-madness",
     "vendor": "Artisan",
-    "location": "Ban pa",
+    "task_type": "Side Task",
+    "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
-    "briefing": "Hey, merc. I've noticed you've been taking little sightseeing trips to Ban pa. This is all probably some big fucking joke to Mr. big-dick stone-cold-killer like you, but people here were terrified just to go near that place, and when somebody did, they would find them later cut to pieces lying in a ditch somewhere with their face torn to shreds. Cut off limbs, eyes gauged out, nose and ears missing... I know it's giving you a hard-on just thinking about it, but for people that aren't fucking evil, this is not okay. I want to know what was happening there and why. the most widespread rumors were about some kind of cult worshipping evil spirits, so i want you to go there and look around for anything like that. Murals, statues, weird symbols, anything ok? I'd normally say be carful but honestly, i couldn't care less. If you get killed, i'll just find somebody else to do it",
-    "objectives": "Find proof of the cult's presence in Ban Pan (22:00 - 5:00) Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue"
+    "briefing": "Travel to Ban Pa and investigate rumors of cult activity and ritual killings. Search the area for symbols, murals, statues, or any other evidence of occult practices and determine what truly happened there. Report al findings back to Artisan.",
+    "objectives": "Find proof of the cult's presence in Ban Pan Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue"
   },
   {
     "name": "At the Mounds of Madness II",
@@ -319,7 +320,7 @@
     "location": "Ground Zero",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "An old source from Lakevale Sanctuary may have uncovered something important before suddenly going silent. Investigate the nurse's accommodations, follow the trail she left behind, and uncover what is really happening inside the asylum. Report your findings to Handshake..",
-    "objectives": "Ensure your survival Investigate the nurse's accommodations at Lakevale Sanctuary Search the nurse's accommodations for hidden intel Read the nurse's journal and report your findings Search Dr. Khae's office for intel ... ..."
+    "objectives": "Ensure your survival Investigate the nurse's accommodations at Lakevale Sanctuary Search the nurse's accommodations for hidden intel Read the nurse's journal and report your findings Search Dr. Khae's office for intel Find a Production Status Report Find a Production Status Report Locate Dr. Khae's personal notes Search the interrogation room for intel Search the south-wing staff room for any intel about Khae's laboratory Gain access to the west wing Retrieve a pure sample and report back to Handshake Get out alive !"
   },
   {
     "name": "Covert Research",

@@ -170,13 +170,13 @@
     "manufacturer": "General Local",
     "sell_price": "$22,500",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5c/Sarin_Canister_inspect.png/revision/latest?cb=20261120132945",
-    "sell_price_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 2.0,
         "unit": "kg"
       }
-    }
+    },
+    "sell_price_source": "gzwitems.com"
   },
   {
     "name": "Stabilized Morphine Sulfate Liquid",
