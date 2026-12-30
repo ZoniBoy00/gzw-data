@@ -828,6 +828,10 @@
       "weight": {
         "value": 0.323,
         "unit": "kg"
+      },
+      "recoil_control": {
+        "value": -1.0,
+        "unit": "%"
       }
     },
     "recoil_control": "-1 %"
@@ -2328,6 +2332,10 @@
     "id": "sig-mcx-10\"-handguard-fde"
   },
   {
+    "name": "SIG MCX 10\" Handguard (Green)",
+    "id": "sig-mcx-10-handguard-green"
+  },
+  {
     "name": "SIG MCX 12\" SD Handguard",
     "id": "sig-mcx-12\"-sd-handguard",
     "type": "Handguard",
@@ -2384,6 +2392,10 @@
     }
   },
   {
+    "name": "SIG MCX 12\" SD Handguard (Green)",
+    "id": "sig-mcx-12-sd-handguard-green"
+  },
+  {
     "name": "SIG MCX 16\" Handguard",
     "id": "sig-mcx-16\"-handguard",
     "type": "Handguard",
@@ -2415,6 +2427,10 @@
     "id": "sig-mcx-16\"-handguard-fde"
   },
   {
+    "name": "SIG MCX 16\" Handguard (Green)",
+    "id": "sig-mcx-16-handguard-green"
+  },
+  {
     "name": "SIG MCX 8\" Handguard",
     "id": "sig-mcx-8\"-handguard",
     "type": "Handguard",
@@ -2444,6 +2460,10 @@
   {
     "name": "SIG MCX 8\" Handguard (FDE)",
     "id": "sig-mcx-8\"-handguard-fde"
+  },
+  {
+    "name": "SIG MCX 8\" Handguard (Green)",
+    "id": "sig-mcx-8-handguard-green"
   },
   {
     "name": "SVD Chassis MK1 Handguard",

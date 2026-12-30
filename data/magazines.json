@@ -166,6 +166,10 @@
       "weight": {
         "value": 0.24,
         "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
       }
     },
     "reload_speed": "+2 %"
@@ -230,6 +234,10 @@
       "weight": {
         "value": 0.37,
         "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 2.0,
+        "unit": "%"
       }
     },
     "reload_speed": "+2 %"
@@ -270,6 +278,10 @@
       "weight": {
         "value": 0.181,
         "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 6.0,
+        "unit": "%"
       }
     },
     "reload_speed": "+6 %"
@@ -287,6 +299,10 @@
       "weight": {
         "value": 0.181,
         "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 6.0,
+        "unit": "%"
       }
     },
     "reload_speed": "+6 %"
@@ -882,6 +898,10 @@
       "weight": {
         "value": 0.048,
         "unit": "kg"
+      },
+      "reload_speed": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "reload_speed": "+0 %"

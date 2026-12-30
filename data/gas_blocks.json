@@ -243,7 +243,7 @@
     "type": "Gas Block",
     "weight": "0.13 kg",
     "sold_by": "Gunny R.2",
-    "buy_price": "$210.8",
+    "buy_price": "$210",
     "manufacturer": "COLT",
     "muzzle_device_efficiency": "+7 %",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/M4A1_Standard_Gas_Block_inspect.png/revision/latest/scale-to-width-down/268?cb=20240507135422",
@@ -336,5 +336,10 @@
         "unit": "%"
       }
     }
+  },
+  {
+    "name": "SIG MCX Gas Block 5.56x45",
+    "id": "sig-mcx-gas-block-5.56x45",
+    "type": "Gas Block"
   }
 ]

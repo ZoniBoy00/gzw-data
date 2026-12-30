@@ -580,6 +580,10 @@
       "recoil_control": {
         "value": 15.0,
         "unit": "%"
+      },
+      "ergonomics": {
+        "value": 5.0,
+        "unit": "%"
       }
     },
     "ergonomics": "+5 %"
@@ -792,6 +796,10 @@
       "ergonomics": {
         "value": 15.0,
         "unit": "%"
+      },
+      "recoil_control": {
+        "value": 13.0,
+        "unit": "%"
       }
     },
     "recoil_control": "+13 %"
@@ -840,11 +848,11 @@
         "value": 12.0,
         "unit": "%"
       },
-      "weapon_handling": {
+      "ergonomics": {
         "value": -6.0,
         "unit": "%"
       },
-      "ergonomics": {
+      "weapon_handling": {
         "value": -6.0,
         "unit": "%"
       }

@@ -1,12 +1,12 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-21T15:51:20.779495Z",
+  "generatedAt": "2026-12-30T14:11:31.672251Z",
   "source": "gzw-scraper",
   "datasets": {
     "ammo": {
       "file": "ammo.json",
       "records": 81,
-      "sha256": "5a01a0cb6b42f6f9255e461502da0aa9bc180c579f331b364318b8ab43d039f4"
+      "sha256": "29adfba83ec4984422f99b995cf9cd70cd47bef8c7dceec3b2df9d530282e30b"
     },
     "apparel_items": {
       "file": "apparel_items.json",
@@ -86,7 +86,7 @@
     "contract": {
       "file": "contract.json",
       "records": 42,
-      "sha256": "8bcbb704f2137a356d4530c51cfb43d0e512941311ddd6c08bbd5c50d759d116"
+      "sha256": "b0342f1755419617662caf19e9064260871044ac08acfb562e717f3872bb809b"
     },
     "contracts": {
       "file": "contracts.json",
@@ -166,7 +166,7 @@
     "foregrips": {
       "file": "foregrips.json",
       "records": 54,
-      "sha256": "413acb1e95fbf1c3207065db3b1c6a23fcee8527d147a68daa2b242376331bc4"
+      "sha256": "ad0d3a8f3ff402e6e084e22f7e02ee1d87795cb385ed51a3e7c37c12525af15a"
     },
     "front_iron_sights": {
       "file": "front_iron_sights.json",
@@ -181,12 +181,12 @@
     "game_systems": {
       "file": "game_systems.json",
       "records": 11,
-      "sha256": "8dc81b27e98daaaf62ac7bec0396e3d37b46fffcca5c1a28ffadf1605fadf63f"
+      "sha256": "021c70e7d3c74b5db9cb75efdb30ee0eb4bf061437711c490ee6383dd3a496d4"
     },
     "gas_blocks": {
       "file": "gas_blocks.json",
-      "records": 17,
-      "sha256": "0f62da1ee57eca41f3c80ba7d0ca820d5e66addc3578dec98efba14e1ef5c3a5"
+      "records": 18,
+      "sha256": "43cbcd01d3ba79a5e1fd76305e8db91c6ba9f02cf48a241973012bc5db9f896c"
     },
     "gear": {
       "file": "gear.json",
@@ -196,7 +196,7 @@
     "glasses": {
       "file": "glasses.json",
       "records": 22,
-      "sha256": "d5755f89da7eb75df80acc84ac0d98d42b13211bd2a23a520713c90188e46633"
+      "sha256": "25abf52c7db83d1446e59d6bb85d24aa0ca52aa4404fef97b9472f873bbdd091"
     },
     "gloves": {
       "file": "gloves.json",
@@ -215,8 +215,8 @@
     },
     "handguards": {
       "file": "handguards.json",
-      "records": 143,
-      "sha256": "37ebc0c532975d87c27c3eac46a1bdcc8763dd32bafd33e35a81d3c6bc7f6927"
+      "records": 147,
+      "sha256": "80031cfd58cbe5c440c309edb11e8c1bb1e7bd96d30126a9abf963a4b0fb4d29"
     },
     "hat": {
       "file": "hat.json",
@@ -246,7 +246,7 @@
     "hideout": {
       "file": "hideout.json",
       "records": 1,
-      "sha256": "a05e9513585db2cb5c3fc2ec8621bf40913f4275fba000feec172459c3115415"
+      "sha256": "e811c21c210945b63a239774aa2e8cbbda03a7eac911cbbb04f08888d321d392"
     },
     "hideout_modules": {
       "file": "hideout_modules.json",
@@ -291,7 +291,7 @@
     "laboratory_supplies": {
       "file": "laboratory_supplies.json",
       "records": 17,
-      "sha256": "44add01486e2cf8fc8849417ca1b783fc7ac971e79f722489a29a353acd792b8"
+      "sha256": "5fc0e18afa8819f1493fbf65b0cdfaade9c56ea139d6dc16f449ca43ab9af295"
     },
     "lockboxes": {
       "file": "lockboxes.json",
@@ -316,7 +316,7 @@
     "magazines": {
       "file": "magazines.json",
       "records": 120,
-      "sha256": "0e6285e8564db113f5c9c6f0d6ff2f8eec34c67406171d78b2cf503d3f1e3d4f"
+      "sha256": "ff53e68f9f049e271f0a9a92a76477835a8c0100786723d79f78d664d829f4fb"
     },
     "magnifier": {
       "file": "magnifier.json",
@@ -326,7 +326,7 @@
     "main_task": {
       "file": "main_task.json",
       "records": 29,
-      "sha256": "e4e166474c054046e0b95d58080e3647dc559d9af8b6c44f619287bd2c11ff01"
+      "sha256": "38bd02a8b498af399edc7f71071c9959732bae78b471bb046c8271b952b4247f"
     },
     "medical": {
       "file": "medical.json",
@@ -381,7 +381,7 @@
     "pistol_grips": {
       "file": "pistol_grips.json",
       "records": 90,
-      "sha256": "eaabd33c777b05a8b02f9f25a63dc1ce1607f9fc86d3ba61f6a0e3d042cce55a"
+      "sha256": "e0c5e3e10f5abadea81c6ae716ad8785c067757c58b8069154cd72f5be9670a1"
     },
     "plate_carriers": {
       "file": "plate_carriers.json",
@@ -410,8 +410,8 @@
     },
     "receiver": {
       "file": "receiver.json",
-      "records": 40,
-      "sha256": "0f29b0f0b755dd5947ea599df3bfe48273257da810ba3086f4cea774b9825731"
+      "records": 41,
+      "sha256": "2bc4784d63cbfbbade53bdb04b30da7ca55336d5efb78aceba1a69b6f96dccdd"
     },
     "regions": {
       "file": "regions.json",
@@ -446,7 +446,7 @@
     "side_task": {
       "file": "side_task.json",
       "records": 106,
-      "sha256": "00d6fadb3596893da80cf1f7885fc91cfbe9cc8ee3e738bc5c7bc4c60e68c1db"
+      "sha256": "ab4c42f50031904206e14e3eb5bb57dee3b80705e8c9638824e7400f2def2805"
     },
     "slides": {
       "file": "slides.json",
@@ -471,12 +471,12 @@
     "stocks": {
       "file": "stocks.json",
       "records": 164,
-      "sha256": "e600c5933d303eb2fc7141f2f86d16c4c3485c2cefe66a70f4535d99cd584203"
+      "sha256": "d5afbfa7799cebefd3432d96e915d1e13683c064b582cf3d12c46f15fad59d4a"
     },
     "suppressors": {
       "file": "suppressors.json",
       "records": 49,
-      "sha256": "14cbec6d1c87b798bf67ec346c311080e1364161f670be2c319d238bf8c2ecbc"
+      "sha256": "b3b2ebcb6d6a358a4d030dc42695ec5d72e43bb1ada51c4921f88e63b0e51b89"
     },
     "tactical_devices": {
       "file": "tactical_devices.json",
@@ -496,7 +496,7 @@
     "tasks": {
       "file": "tasks.json",
       "records": 272,
-      "sha256": "9c7b44f2ccf3c5904e23bd47747c597fadeb3783b599bbd35d8873bf9c5926c7"
+      "sha256": "780f4e35327886798b522253c077ac2981f07e2e0c861bf30f273de71dda7d13"
     },
     "throwables": {
       "file": "throwables.json",
@@ -536,7 +536,7 @@
     "vendor_stock": {
       "file": "vendor_stock.json",
       "records": 882,
-      "sha256": "421f65e73ecafb3360298f80fec10d5867c7d1d58475d7be21eb54064407d04e"
+      "sha256": "478f4aceeffa22eebbc2a2804f13dcb899d1796b034c7292e39168f88a8e1d85"
     },
     "vendors": {
       "file": "vendors.json",
@@ -560,8 +560,8 @@
     },
     "weapons": {
       "file": "weapons.json",
-      "records": 79,
-      "sha256": "c899bb0d7d8da609dfbd3e401a80ea0161637ec2da08ab7fa02b05240040190a"
+      "records": 80,
+      "sha256": "740b08db43bd300b7aef3542d2e6273105f6075a960e37c3f1e3c0a193677895"
     },
     "workshop_supplies": {
       "file": "workshop_supplies.json",

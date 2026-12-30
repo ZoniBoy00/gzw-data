@@ -18,6 +18,10 @@
       "rain_protection": {
         "value": 20.0,
         "unit": "%"
+      },
+      "flashbang_resistance": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "flashbang_resistance": "+0%"
@@ -40,6 +44,10 @@
       },
       "rain_protection": {
         "value": 20.0,
+        "unit": "%"
+      },
+      "flashbang_resistance": {
+        "value": 15.0,
         "unit": "%"
       }
     },
@@ -64,6 +72,10 @@
       },
       "rain_protection": {
         "value": 30.0,
+        "unit": "%"
+      },
+      "flashbang_resistance": {
+        "value": 0.0,
         "unit": "%"
       }
     },
@@ -187,6 +199,10 @@
       },
       "rain_protection": {
         "value": 50.0,
+        "unit": "%"
+      },
+      "flashbang_resistance": {
+        "value": 0.0,
         "unit": "%"
       }
     },
@@ -392,6 +408,10 @@
       "rain_protection": {
         "value": 20.0,
         "unit": "%"
+      },
+      "flashbang_resistance": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "flashbang_resistance": "+0 %"
@@ -436,6 +456,10 @@
       },
       "rain_protection": {
         "value": 10.0,
+        "unit": "%"
+      },
+      "flashbang_resistance": {
+        "value": 15.0,
         "unit": "%"
       }
     },
