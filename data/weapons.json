@@ -999,7 +999,6 @@
     "sold_by": "Artisan R.1 after completing Artisan 's task Unlisted Flight",
     "buy_price": "$1,100",
     "manufacturer": "Heckler & Koch",
-    "accuracy": "0 MOA",
     "fire_rate": "500 RPM",
     "accepted_ammunition": "7.62x51mm AP (M61) 7.62x51mm FMJ (M80) 7.62x51mm FMJ (M80A1) 7.62x51mm HPBT 7.62x51mm Tracer (M62)",
     "fire_mode": "Single/Auto",
@@ -1009,15 +1008,16 @@
         "value": 0.8,
         "unit": "kg"
       },
-      "accuracy": {
-        "value": 0.0,
-        "unit": "moa"
-      },
       "fire_rate": {
         "value": 500.0,
         "unit": "rpm"
+      },
+      "accuracy": {
+        "value": 0.0,
+        "unit": "moa"
       }
-    }
+    },
+    "accuracy": "0 MOA"
   },
   {
     "name": "G3 (Zero Hour)",
@@ -2173,6 +2173,10 @@
         "unit": "rpm"
       }
     }
+  },
+  {
+    "name": "SIG MCX (Green)",
+    "id": "sig-mcx-green"
   },
   {
     "name": "SKS",

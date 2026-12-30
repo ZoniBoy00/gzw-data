@@ -93,7 +93,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several previously established ammo caches may still be intact. Check the marked locations, confirm their status, and report to Gunny on whether the supplies are recoverable. Additional cache locations will be provided as you proceed.",
-    "objectives": "Locate the cache and report back to Gunny"
+    "objectives": "Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny"
   },
   {
     "name": "Cache Report III",
@@ -102,7 +102,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several previously established ammo caches may still be intact. Check the marked locations, confirm their status, and report to Gunny on whether the supplies are recoverable. Additional cache locations will be provided as you proceed.",
-    "objectives": "Locate the cache and report back to Gunny"
+    "objectives": "Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny"
   },
   {
     "name": "Cache Report IV",
@@ -111,7 +111,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several previously established ammo caches may still be intact. Check the marked locations, confirm their status, and report to Gunny on whether the supplies are recoverable. Additional cache locations will be provided as you proceed.",
-    "objectives": "Locate the cache and report back to Gunny"
+    "objectives": "Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny"
   },
   {
     "name": "Cache Report V",
@@ -120,7 +120,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several previously established ammo caches may still be intact. Check the marked locations, confirm their status, and report to Gunny on whether the supplies are recoverable. Additional cache locations will be provided as you proceed.",
-    "objectives": "Locate the cache and report back to Gunny"
+    "objectives": "Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny"
   },
   {
     "name": "Cache Report VI",
@@ -138,7 +138,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several previously established ammo caches may still be intact. Check the marked locations, confirm their status, and report to Gunny on whether the supplies are recoverable. Additional cache locations will be provided as you proceed.",
-    "objectives": "Locate the cache and report back to Gunny"
+    "objectives": "Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny"
   },
   {
     "name": "Cache Report VIII",
@@ -147,7 +147,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several previously established ammo caches may still be intact. Check the marked locations, confirm their status, and report to Gunny on whether the supplies are recoverable. Additional cache locations will be provided as you proceed.",
-    "objectives": "Locate the cache and report back to Gunny"
+    "objectives": "Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny Locate the cache and report back to Gunny"
   },
   {
     "name": "Combat Sweep II",
@@ -174,7 +174,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hostile forces are disrupting Handshake's operations in the designated area. Conduct a rapid patrol of the marked locations where hostile activity has been observed, and eliminate any armed threats you encounter.",
-    "objectives": "Recon the house Recon the roadside shelter"
+    "objectives": "Recon the house Recon the house Recon the roadside shelter"
   },
   {
     "name": "Controlled Delivery",
@@ -268,7 +268,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Handshake's friend left a package for him in a barrel south of Pha Lang, near a confluence. Locate the package and deliver it to him.",
-    "objectives": "Locate the package in a barrel on the riverbank south of Pha Lang, downstream from a confluence, and bring it back to Handshake Pick up the package Pick up the package"
+    "objectives": "Locate the package in a barrel on the riverbank south of Pha Lang, downstream from a confluence, and bring it back to Handshake Pick up the package"
   },
   {
     "name": "Nicked Shipment",
@@ -277,7 +277,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Gunny needs to look into the theft of a large supply shipment. Proceed to the location marked on your tactical map, determine what happened, and report your findings.",
-    "objectives": "Find out what happened to the stolen shipment Find the boxes next to a house Find an empty house Find the boxes behind a fence Find the boxes next to a house Find an empty house Find the boxes behind a fence Locate the second tracker further along the road"
+    "objectives": "Find out what happened to the stolen shipment Find the boxes next to a house Find an empty house Find the boxes behind a fence Locate the second tracker further along the road"
   },
   {
     "name": "Repossession",
@@ -286,7 +286,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the valuable item under a storage shed near the Xiong Family Farm Search the house in Savanpha village and retrieve the valuable item Search the house in Savanpha village and retrieve the valuable item"
+    "objectives": "Store the valuable item under a storage shed near the Xiong Family Farm Search the house in Savanpha village and retrieve the valuable item"
   },
   {
     "name": "Repossession III",
@@ -296,7 +296,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the item inside an empty jug at Inthavong Farm. Search the mansion north of Kiu Vongsa and retrieve the valuable item Search the mansion north of Kiu Vongsa and retrieve the valuable item"
+    "objectives": "Store the item inside an empty jug at Inthavong Farm. Search the mansion north of Kiu Vongsa and retrieve the valuable item"
   },
   {
     "name": "Repossession IV",
@@ -305,7 +305,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the package at a shelter south of Gas Station in Namhou Village Search the houses in Namhou Village and retrieve the package Search the houses in Namhou Village and retrieve the package"
+    "objectives": "Store the package at a shelter south of Gas Station in Namhou Village Search the houses in Namhou Village and retrieve the package"
   },
   {
     "name": "Repossession IX",
@@ -314,7 +314,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the package inside a cooler at a farmhouse southwest of the pond Search the house next to a pond at the southeast end of Tiger Bay and retrieve the package Search the house next to a pond at the southeast end of Tiger Bay and retrieve the package"
+    "objectives": "Store the package inside a cooler at a farmhouse southwest of the pond Search the house next to a pond at the southeast end of Tiger Bay and retrieve the package"
   },
   {
     "name": "Repossession V",
@@ -323,7 +323,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the package in a shelter south of Fanny Paradise Search the restaurant near Fanny Paradise and retrieve the package Search the restaurant near Fanny Paradise and retrieve the package"
+    "objectives": "Store the package in a shelter south of Fanny Paradise Search the restaurant near Fanny Paradise and retrieve the package"
   },
   {
     "name": "Repossession VI",
@@ -332,7 +332,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the package in a shed south of the camp Search the lookout tower at the Dongphou Hiking Camp and retrieve the package Search the lookout tower at the Dongphou Hiking Camp and retrieve the package"
+    "objectives": "Store the package in a shed south of the camp Search the lookout tower at the Dongphou Hiking Camp and retrieve the package"
   },
   {
     "name": "Repossession VII",
@@ -341,7 +341,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the package inside an empty jug at a shelter southeast of the farm Search underneath the house at Phon Chai Farm and retrieve the package Search underneath the house at Phon Chai Farm and retrieve the package"
+    "objectives": "Store the package inside an empty jug at a shelter southeast of the farm Search underneath the house at Phon Chai Farm and retrieve the package"
   },
   {
     "name": "Repossession VIII",
@@ -350,7 +350,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat needs a favor, as there's something he desperately wants to possess. Locate the item he seeks and store it at the designated location.",
-    "objectives": "Store the package in a shelter northeast of the restaurant Search the Phouarun Restaurant and retrieve the package Search the Phouarun Restaurant and retrieve the package"
+    "objectives": "Store the package in a shelter northeast of the restaurant Search the Phouarun Restaurant and retrieve the package"
   },
   {
     "name": "Restoring Order",
@@ -369,7 +369,7 @@
     "alternate": "The Call of Phi Pa Mum",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Investigate the area around Ban PA for any signs of past cult activity and locate a possible house of prayer or sacred site. Recover any relevant intel and deliver it to Handshake.",
-    "objectives": "Bring the intel from the Ban Pa House of Prayer to Handshake/Artisan. Find intel regarding the Ban Pa cult. Find intel regarding the Ban Pa cult. Locate the Bizarre Statue."
+    "objectives": "Bring the intel from the Ban Pa House of Prayer to Handshake/Artisan. Find intel regarding the Ban Pa cult. Locate the Bizarre Statue."
   },
   {
     "name": "The Liberator",

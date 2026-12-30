@@ -930,6 +930,10 @@
       "recoil_control": {
         "value": 4.0,
         "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
       }
     },
     "ergonomics": "+2 %"

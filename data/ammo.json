@@ -24,6 +24,10 @@
       "muzzle_velocity": {
         "value": 970.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -219,6 +223,10 @@
       "muzzle_velocity": {
         "value": 633.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -317,6 +325,10 @@
       "durability_modifier": {
         "value": -40.0,
         "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -342,6 +354,10 @@
       "muzzle_velocity": {
         "value": 260.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -371,6 +387,10 @@
       },
       "durability_modifier": {
         "value": -15.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
         "unit": "%"
       }
     },
@@ -564,6 +584,10 @@
       "muzzle_velocity": {
         "value": 690.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -594,6 +618,10 @@
       "durability_modifier": {
         "value": -40.0,
         "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -619,6 +647,10 @@
       "muzzle_velocity": {
         "value": 620.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -644,6 +676,10 @@
       "muzzle_velocity": {
         "value": 290.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -808,6 +844,10 @@
       },
       "durability_modifier": {
         "value": -15.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
         "unit": "%"
       }
     },
@@ -1095,6 +1135,10 @@
       "muzzle_velocity": {
         "value": 880.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -1294,6 +1338,10 @@
       "muzzle_velocity": {
         "value": 430.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -1640,6 +1688,10 @@
       "muzzle_velocity": {
         "value": 817.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -1908,6 +1960,10 @@
       "muzzle_velocity": {
         "value": 318.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -2006,6 +2062,10 @@
       "muzzle_velocity": {
         "value": 390.0,
         "unit": "m/s"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
+        "unit": "%"
       }
     },
     "grid_size": "1x1",
@@ -2064,6 +2124,10 @@
       },
       "durability_modifier": {
         "value": -40.0,
+        "unit": "%"
+      },
+      "accuracy_modifier": {
+        "value": 0.0,
         "unit": "%"
       }
     },

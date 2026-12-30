@@ -8,13 +8,13 @@
     "manufacturer": "General Local",
     "sell_price": "$8,000",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0b/10%25_Morphine_Solution_inspect.png/revision/latest/scale-to-width-down/268?cb=20261112225340",
-    "sell_price_source": "gzwitems.com",
     "numeric_values": {
       "weight": {
         "value": 5.0,
         "unit": "kg"
       }
-    }
+    },
+    "sell_price_source": "gzwitems.com"
   },
   {
     "name": "Acetylene Cylinder",

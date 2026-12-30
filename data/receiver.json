@@ -443,6 +443,10 @@
     }
   },
   {
+    "name": "SIG MCX Upper Receiver (Green)",
+    "id": "sig-mcx-upper-receiver-green"
+  },
+  {
     "name": "SVD Chassis MK1 Receiver",
     "id": "svd-chassis-mk1-receiver",
     "type": "Receiver",

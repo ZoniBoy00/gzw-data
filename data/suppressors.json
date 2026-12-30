@@ -770,10 +770,6 @@
         "value": 0.62,
         "unit": "kg"
       },
-      "weapon_handling": {
-        "value": -4.0,
-        "unit": "%"
-      },
       "accuracy_modifier": {
         "value": 3.0,
         "unit": "%"
@@ -784,6 +780,10 @@
       },
       "muzzle_device_efficiency": {
         "value": 5.0,
+        "unit": "%"
+      },
+      "weapon_handling": {
+        "value": -4.0,
         "unit": "%"
       }
     }
@@ -1182,20 +1182,20 @@
         "value": 0.453,
         "unit": "kg"
       },
-      "accuracy": {
-        "value": 4.0,
-        "unit": "moa"
-      },
-      "weapon_handling": {
-        "value": -4.0,
-        "unit": "%"
-      },
       "loudness_reduction": {
         "value": 20.0,
         "unit": "%"
       },
       "muzzle_device_efficiency": {
         "value": 7.0,
+        "unit": "%"
+      },
+      "accuracy": {
+        "value": 4.0,
+        "unit": "moa"
+      },
+      "weapon_handling": {
+        "value": -4.0,
         "unit": "%"
       }
     }

@@ -7,7 +7,7 @@
     "alternate": "Up to Snuff",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Recover the VIP client list from Hunter’s Paradise main entrance and deliver it to Banshee instead of Handshake.",
-    "objectives": "Retrieve the VIP program client list from the Hunter's Paradise entrance gate area and report back to Banshee Locate the client list Locate the client list"
+    "objectives": "Retrieve the VIP program client list from the Hunter's Paradise entrance gate area and report back to Banshee Locate the client list"
   },
   {
     "name": "A Single Drop",
@@ -16,7 +16,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Fuel supplies are running critically low. Recon the area around Pha Lang Airfield where two tanker trucks were last seen, locate the missing vehicles, and assess how much fuel remains.",
-    "objectives": "Check the fuel levels in the two tanker trucks around Pha Lang Airfield Check the first tanker truck Check the second tanker truck Check the first tanker truck Check the second tanker truck"
+    "objectives": "Check the fuel levels in the two tanker trucks around Pha Lang Airfield Check the first tanker truck Check the second tanker truck"
   },
   {
     "name": "A Small Favor",
@@ -26,7 +26,7 @@
     "alternate": "No Escape",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Friend, I need you to do a favor for me, or to be more precise, for a friend of mine who needs to disappear from official records. At Fort Narith headquarters, there are folders of all the soldiers who have served or are still serving at the base. I need you to bring one of them back to me. I understand that it is not easy to infiltrate such a large military compound, but I think highly of your abilities. You have shown that you are not afraid of hardship, so I have prepared a reward that will surely satisfy you. Find the archive containing the documents and bring me folder number 00616",
-    "objectives": "Shred the folder and report back to Turncoat. Locate the folder in Fort Narith HQ Locate the folder in Fort Narith HQ"
+    "objectives": "Shred the folder and report back to Turncoat. Locate the folder in Fort Narith HQ"
   },
   {
     "name": "A Tiding of Magpies",
@@ -34,7 +34,7 @@
     "vendor": "Turncoat",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Eliminate the disloyal locals from Chon village who tried to extort Turncoat. Remove the threat, recover a phone they withheld, and deliver it as agreed.",
-    "objectives": "Retrieve the promised phone and report back to Turncoat Locate the phone in Chon village Locate the phone in Chon village Neutralize 5 Turncoat's former \"friends\" in Chon village"
+    "objectives": "Retrieve the promised phone and report back to Turncoat Locate the phone in Chon village Neutralize 5 Turncoat's former \"friends\" in Chon village"
   },
   {
     "name": "A Voice from the Stars",
@@ -44,7 +44,7 @@
     "hidden_task": "Yes",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "A hut containing mysterious research notes has been discovered. Search the area thoroughly for valuable intel that may clarify the purpose of the project. Focus on secured or locked sections and report your findings to Lab Rat.",
-    "objectives": "Retrieve the research data and report back to Lab Rat Locate the research data inside the hut Locate the research data inside the hut"
+    "objectives": "Retrieve the research data and report back to Lab Rat Locate the research data inside the hut"
   },
   {
     "name": "A Walk in the Park",
@@ -72,7 +72,7 @@
     "vendor_rank_required": "Rank 2",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "TBD",
-    "objectives": "Upgrade the workshop capabilities to the required levels Sensor and RF Processing +3 Electronics Capability +3 Sensor and RF Processing +3 Electronics Capability +3"
+    "objectives": "Upgrade the workshop capabilities to the required levels Sensor and RF Processing +3 Electronics Capability +3"
   },
   {
     "name": "Artisan's List",
@@ -81,7 +81,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Mercenary, you have to do something for me. Don't worry, I know you lot wouldn't save your own mothers from a nursing home fire if they didn't pay you upfront, so rest assured that you will be rewarded. I think even you can now agree that what the UN pulled here was a total sham. It wasn't an evacuation; it was expulsion, and I won't stop until I know why. I need you to head out to the UNLRA camp in Tiger Bay and find any relevant documentation. Try searching around those stupid container dorms they left behind, and locate a list of evacuees. I need to know who got out, at least according to them, and why some were left behind. I refuse to believe this wasn't a part of some sick fucking plan. Well? What the hell are you waiting for? Mercenary, you have to do something for me. Don't worry, I know you lot wouldn't save your own mothers from a nursing home fire if they didn't pay you upfront, so rest assured that you will be rewarded. I think even you can now agree that what the UN pulled here was a total sham. It wasn't an evacuation; it was expulsion, and I won't stop until I know why. I need you to head out to the UNLRA camp in Tiger Bay and find any relevant documentation. Try searching around those stupid container dorms they left behind, and locate a list of evacuees. I need to know who got out, at least according to them, and why some were left behind. I refuse to believe this wasn't a part of some sick fucking plan. Well? What the hell are you waiting for?",
-    "objectives": "Retrieve a list of evacuees from the UNLRA camp at Tiger Bay Locate the list Locate the list"
+    "objectives": "Retrieve a list of evacuees from the UNLRA camp at Tiger Bay Locate the list"
   },
   {
     "name": "Artisan's List II",
@@ -90,7 +90,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Mercenary, make yourself useful and help me get to the bottom of this NLRA shitshow.. Based on the list you brought me the last time, it seems the UN had some instruction not to let certain people out of the country. I want to know who gave those orders. It's degusting that someone would just decide who has the right to survive and who doesn't. I need proof of their misdeeds. Go to Tiger Bay, search their camp, and bring me anything that can point us in the right direction.. These foreign c**** won't get away with this. Mercenary, make yourself useful and help me get to the bottom of this NLRA shitshow.. Based on the list you brought me the last time, it seems the UN had some instruction not to let certain people out of the country. I want to know who gave those orders. It's degusting that someone would just decide who has the right to survive and who doesn't. I need proof of their misdeeds. Go to Tiger Bay, search their camp, and bring me anything that can point us in the right direction.. These foreign c**** won't get away with this.",
-    "objectives": "Retrieve the documents from the UNLRA refugee camp at Tiger Bay Locate the documents Locate the documents"
+    "objectives": "Retrieve the documents from the UNLRA refugee camp at Tiger Bay Locate the documents"
   },
   {
     "name": "At Doom's Gate",
@@ -100,7 +100,7 @@
     "location": "Northern Reach",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Gunny is interested in an LAF military installation that did not exist before the Event. Recon the area, secure any pertinent intel, and await further orders.",
-    "objectives": "Investigate the military installation Investigate the supply yard Locate the intel in the accommodations Locate intel in the offices Investigate the supply yard Locate the intel in the accommodations Locate intel in the offices Hack the radio tower Gain access to the server Retrieve the file and bring it to Gunny Locate a file in the Commander's office Locate a file in the Commander's office"
+    "objectives": "Investigate the military installation Investigate the supply yard Locate the intel in the accommodations Locate intel in the offices Hack the radio tower Gain access to the server Retrieve the file and bring it to Gunny Locate a file in the Commander's office"
   },
   {
     "name": "At the Mounds of Madness",
@@ -110,7 +110,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Travel to Ban Pa and investigate rumors of cult activity and ritual killings. Search the area for symbols, murals, statues, or any other evidence of occult practices and determine what truly happened there. Report al findings back to Artisan.",
-    "objectives": "Find proof of the cult's presence in Ban Pan Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue"
+    "objectives": "Find proof of the cult's presence in Ban Pan Find an ominous mural Find an eerie mural Find a chilling mural Find a disturbing statue"
   },
   {
     "name": "At the Mounds of Madness II",
@@ -129,7 +129,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Reports suggest a possible massacre in the village of Ban Phouphienge, located south of Hunter’s Paradise. Travel to the village, investigate the town hall and the smoldering area, gather evidence identifying those responsible, and report your findings to Banshee.",
-    "objectives": "Investigate Ban Phouphienge and report your findings to Banshee Investigate the town hall Investigate the smoldering area Investigate the town hall Investigate the smoldering area"
+    "objectives": "Investigate Ban Phouphienge and report your findings to Banshee Investigate the town hall Investigate the smoldering area"
   },
   {
     "name": "Aye Aye, Captain",
@@ -147,7 +147,7 @@
     "alternate": "Narcotic Bargain",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Once again, I would greatly appreciate your cooperation. I'm still gathering evidence on the drug trade in Lamang, and based on what I've learned so far, there appears to be a significant trading post in Tiger Bay. The Ban Pa drug producers were actively supplying their pushers in this area, so I suspect you may find the drugs at an easily accessible location within the Tiger Bay Central shopping center. Look for anything that wouldn't raise suspicion but could potential contain bags of white powder.",
-    "objectives": "Retrieve evidence of drug trade in Tiger Bay Central and report back to Banshee Locate the evidence Locate the evidence"
+    "objectives": "Retrieve evidence of drug trade in Tiger Bay Central and report back to Banshee Locate the evidence"
   },
   {
     "name": "Big Entrance",
@@ -165,7 +165,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Search the Midnight Sapphire Resort for Jan Park’s villa and gather any intelligence that could lead to the location of President Narith Sayavong. Report your findings to Handshake and await further instructions.",
-    "objectives": "Locate the laptop in the villa Access and transfer all the data from the laptop Locate the hardware key at the Midnight Sapphire Hotel Locate the hardware key at the Midnight Sapphire Hotel Retrieve intel from Narith's floor in Midnight Sapphire and report back to Handshake Locate the intel about Narith's whereabouts Locate the intel about Narith's whereabouts Retrieve intel from Narith's floor in Midnight Sapphire and report back to Handshake Locate the second intel Locate the second intel"
+    "objectives": "Locate the laptop in the villa Access and transfer all the data from the laptop Locate the hardware key at the Midnight Sapphire Hotel Retrieve intel from Narith's floor in Midnight Sapphire and report back to Handshake Locate the intel about Narith's whereabouts Retrieve intel from Narith's floor in Midnight Sapphire and report back to Handshake Locate the second intel"
   },
   {
     "name": "Buried on Paper",
@@ -183,7 +183,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Travel to Pha Lang Airfield to gain access to local computer systems using a hacking device and recover records connected to suspicious activity at the site. Extract any usable data, report your findings to Handshake, and await further instructions.",
-    "objectives": "Use the SD autocracker to access and transfer all the data from a PC Locate the SD autocracker at the wreckyard Locate the SD autocracker at the wreckyard Search Pha Lang Airfield and find out the hostile group's intentions Access the flight manifest database Retrieve the hard drive and report back to Handshake Extract the hard drive Extract the hard drive"
+    "objectives": "Use the SD autocracker to access and transfer all the data from a PC Locate the SD autocracker at the wreckyard Search Pha Lang Airfield and find out the hostile group's intentions Access the flight manifest database Retrieve the hard drive and report back to Handshake Extract the hard drive"
   },
   {
     "name": "Buyer of Untold Truths",
@@ -202,7 +202,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "A weapons cache is unaccounted for at the Hilltop Villas in Nam Thaven. Check the previous operator’s final GPS ping, confirm their status, and mark the cache’s exact position.",
-    "objectives": "Find and mark the weapons cache Retrieve the GPS tracker from the unresponsive contractor Retrieve the GPS tracker from the unresponsive contractor"
+    "objectives": "Find and mark the weapons cache Retrieve the GPS tracker from the unresponsive contractor"
   },
   {
     "name": "Carnivore",
@@ -221,7 +221,7 @@
     "alternate": "Dirt Digger",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Retrieve a forgotten SD card from a celebrity’s room on the first floor of the Midnight Sapphire Hotel before compromising footage can surface. Secure it and report back to Handshake.",
-    "objectives": "Retrieve the SD card from the Midnight Sapphire Hotel and report back to Handshake Locate the SD card Locate the SD card"
+    "objectives": "Retrieve the SD card from the Midnight Sapphire Hotel and report back to Handshake Locate the SD card"
   },
   {
     "name": "Chameleon - AK-308 (HT)",
@@ -230,7 +230,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Vulture Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Vulture Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - AKMN (JC)",
@@ -239,7 +239,7 @@
     "location": "Lamang Island",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Artisan is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - DDM4 (PL)",
@@ -248,7 +248,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Gunny is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Gunny Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Gunny Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - G3 (ZH)",
@@ -258,7 +258,7 @@
     "location": "Northern Reach",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Artisan is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - M14 (BH)",
@@ -275,7 +275,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Banshee is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Banshee Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Banshee Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - Mossberg 590 (RT)",
@@ -284,7 +284,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Gunny is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Gunny Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Gunny Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - MP7A2 (SC)",
@@ -293,7 +293,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Banshee is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Banshee Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Banshee Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - SIG MCX (GN)",
@@ -302,7 +302,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Banshee is looking to expand his selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to him.",
-    "objectives": "Deliver the Range & Rifle magazine to Banshee Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Banshee Pick up the Range & Rifle magazine"
   },
   {
     "name": "Chameleon - SVD Dragunov (SW)",
@@ -311,7 +311,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Artisan is looking to expand her selection of weapons and needs the Range & Rifle magazine to do so. Secure the periodical and deliver it to her.",
-    "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine Pick up the Range & Rifle magazine"
+    "objectives": "Deliver the Range & Rifle magazine to Artisan Pick up the Range & Rifle magazine"
   },
   {
     "name": "Controlled Substances",
@@ -320,7 +320,7 @@
     "location": "Ground Zero",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "An old source from Lakevale Sanctuary may have uncovered something important before suddenly going silent. Investigate the nurse's accommodations, follow the trail she left behind, and uncover what is really happening inside the asylum. Report your findings to Handshake..",
-    "objectives": "Ensure your survival Investigate the nurse's accommodations at Lakevale Sanctuary Search the nurse's accommodations for hidden intel Read the nurse's journal and report your findings Search Dr. Khae's office for intel Find a Production Status Report Find a Production Status Report Locate Dr. Khae's personal notes Search the interrogation room for intel Search the south-wing staff room for any intel about Khae's laboratory Gain access to the west wing Retrieve a pure sample and report back to Handshake Get out alive !"
+    "objectives": "Ensure your survival Investigate the nurse's accommodations at Lakevale Sanctuary Search the nurse's accommodations for hidden intel Read the nurse's journal and report your findings Search Dr. Khae's office for intel Find a Production Status Report Locate Dr. Khae's personal notes Search the interrogation room for intel Search the south-wing staff room for any intel about Khae's laboratory Gain access to the west wing Retrieve a pure sample and report back to Handshake Get out alive !"
   },
   {
     "name": "Covert Research",
@@ -358,7 +358,7 @@
     "alternate": "Buyer of Untold Truths",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "I need your help. I urgently require a specific testing kit for my research to confirm certain suspicions. Something like that should be standard in any well-stocked medical supply depot, but those are hard to come by on this island. I am fairly certain the UNLRA had them. Based on what I have seen so far, they were conducting extensive research into the effects of the Event. At least, before they all suddenly left. Please find the kit and bring it to me. Focus on the checkpoint west of Tiger Bay. Once you have it, report back and we can start uncovering what the UNLRA was actually up to. Good luck. I need your help. I urgently require a specific testing kit for my research to confirm certain suspicions. Something like that should be standard in any well-stocked medical supply depot, but those are hard to come by on this island. I am fairly certain the UNLRA had them. Based on what I have seen so far, they were conducting extensive research into the effects of the Event. At least, before they all suddenly left. Please find the kit and bring it to me. Focus on the checkpoint west of Tiger Bay. Once you have it, report back and we can start uncovering what the UNLRA was actually up to. Good luck.",
-    "objectives": "Retrieve the Testing kit and report back to Lab Rat Find the testing kit at the UNLRA Checkpoint west of Tiger Bay Find the testing kit at the UNLRA Checkpoint west of Tiger Bay Retrieve the medical records and report back to Lab Rat Locate the medical records in Tiger Bay Locate the medical records in Tiger Bay Search the UNLRA camp in Tiger Bay uncover what happened to the UN Peacekeeper Retrieve a sample and bring it to Lab Rat Locate the sample Locate the sample Retrieve the sample from the UNLRA camp and bring it to Lab Rat Locate the sample Icon Item name Provided Amount Notes ELISA Testing Kit 1 Picked up on a table during the quest. The item needs a total of 1x1 free space in the player inventory to be picked up. UNLRA Medical Records This quest item can only be found while the quest is active. The item needs a total of 1x1 free space in the player inventory to be picked up. UNLRA Quarantine Key Optional key for the UNLRA HQ's lab UNLRA HQ Lab Key Used for part 3 and 4. Sample from the UNLRA Refugee Camp Picked up during the quest. The item needs a total of 1x1 free space in the player inventory to be picked up. Sample from the UNLRA HQ annex Refer to the map below for each of the mission's target locations. Map of the missions' subtargets Go to the UNLRA Checkpoint west of Tiger Bay and locate a specialized testing kit. Map location of the three checkpoints around Tiger Bay Map of the missions' subtargets The Testing Kit in the the table inside the building at the western checkpoint The rest of the mission plays out on the east side of Tiger Bay, so you'll need to get across. The route along the southeast edge of the mall tends to provide less resistance than the northwest route. Once you're at to the UNLRA Refugee Camp, locate the medical records inside a small white medical tent. Map of the building for objective 2 Building containing objective 2 Medical records Right to the south of the medical tent are two smaller container buildings. The one on the left is locked, but you need to get inside using the UNLRA Quarantine Key . You may have looted the key off of dead enemies already. If not, it is spawned during the mission inside a larger structure at the northeast edge of the camp, relatively close to the entrance/exit. (See the map above if you have trouble finding it; location labeled \"KEY\" in yellow.) Once you have the key, open the door of the smaller building on the left. Report on your finding of the body of the UN Peacekeeper. Map of the building for objective 3 and 4 Building containing objectives 3 and 4 Body of the UN Peacekeeper In the same container building as objective 3 above, collect the sample on the plate just inside the door. Sample to collect Now make your way to the UNLRA Headquarters to the northeast of the camp. Clear a way inside the main building and look for a desk with a blue folder on it. It contains the code to the door of the annex that the samples are located in (NOTE: If you cannot find the code, the UNLRA HQ Lab Key works on this door as well). Get inside the annex and look in the fridge for the sample. Location for Step 4 Annex east of the UNLRA HQ building Code on the desk Samples in the fridge Hand over your items to Lab Rat and the mission completes."
+    "objectives": "Retrieve the Testing kit and report back to Lab Rat Find the testing kit at the UNLRA Checkpoint west of Tiger Bay Retrieve the medical records and report back to Lab Rat Locate the medical records in Tiger Bay Search the UNLRA camp in Tiger Bay uncover what happened to the UN Peacekeeper Retrieve a sample and bring it to Lab Rat Locate the sample Retrieve the sample from the UNLRA camp and bring it to Lab Rat Locate the sample Icon Item name Provided Amount Notes ELISA Testing Kit 1 Picked up on a table during the quest. The item needs a total of 1x1 free space in the player inventory to be picked up. UNLRA Medical Records 1 This quest item can only be found while the quest is active. The item needs a total of 1x1 free space in the player inventory to be picked up. UNLRA Quarantine Key 1 Optional key for the UNLRA HQ's lab UNLRA HQ Lab Key 1 Used for part 3 and 4. Sample from the UNLRA Refugee Camp 1 Picked up during the quest. The item needs a total of 1x1 free space in the player inventory to be picked up. Sample from the UNLRA HQ annex 1 Picked up during the quest. The item needs a total of 1x1 free space in the player inventory to be picked up. Refer to the map below for each of the mission's target locations. Map of the missions' subtargets Go to the UNLRA Checkpoint west of Tiger Bay and locate a specialized testing kit. Map location of the three checkpoints around Tiger Bay Map of the missions' subtargets The Testing Kit in the the table inside the building at the western checkpoint The rest of the mission plays out on the east side of Tiger Bay, so you'll need to get across. The route along the southeast edge of the mall tends to provide less resistance than the northwest route. Once you're at to the UNLRA Refugee Camp, locate the medical records inside a small white medical tent. Map of the building for objective 2 Building containing objective 2 Medical records Right to the south of the medical tent are two smaller container buildings. The one on the left is locked, but you need to get inside using the UNLRA Quarantine Key . You may have looted the key off of dead enemies already. If not, it is spawned during the mission inside a larger structure at the northeast edge of the camp, relatively close to the entrance/exit. (See the map above if you have trouble finding it; location labeled \"KEY\" in yellow.) Once you have the key, open the door of the smaller building on the left. Report on your finding of the body of the UN Peacekeeper. Map of the building for objective 3 and 4 Building containing objectives 3 and 4 Body of the UN Peacekeeper In the same container building as objective 3 above, collect the sample on the plate just inside the door. Sample to collect Now make your way to the UNLRA Headquarters to the northeast of the camp. Clear a way inside the main building and look for a desk with a blue folder on it. It contains the code to the door of the annex that the samples are located in (NOTE: If you cannot find the code, the UNLRA HQ Lab Key works on this door as well). Get inside the annex and look in the fridge for the sample. Location for Step 4 Annex east of the UNLRA HQ building Code on the desk Samples in the fridge Hand over your items to Lab Rat and the mission completes."
   },
   {
     "name": "Cult Business",
@@ -367,7 +367,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Return to Ban Pa and investigate unusual activity that may be connected to chemical production. Search for evidence that explains what was happening in the village before the Event and report your findings to Lab Rat.",
-    "objectives": "Search Ban Pa and find anything related to chemical production Locate any intel left by the drug producers Investigate what happened and report back to Lab Rat Find any intel describing what happened to the villagers Find any intel describing what happened to the villagers"
+    "objectives": "Search Ban Pa and find anything related to chemical production Locate any intel left by the drug producers Investigate what happened and report back to Lab Rat Find any intel describing what happened to the villagers"
   },
   {
     "name": "Deal of the Century",
@@ -377,7 +377,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Investigate the Fort Narith air control tower for documents related to the purchase of fighter jets by the LAF. Secure any relevant records, then report your findings to Banshee",
-    "objectives": "Retrieve the evidence and report back to Banshee Locate the Evidence Locate the Evidence"
+    "objectives": "Retrieve the evidence and report back to Banshee Locate the Evidence"
   },
   {
     "name": "Deep Depravity",
@@ -386,7 +386,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Got a minute? I've been hearing some nasty rumors about the Soviet bunker the locals call \"The Hole\". Word is, it was used for imprisonment and torture long before the LLA took control. WE already know the Lamang government treated its own people like dirt, but we need solid evidence to hold them accountable. That's where you come in. I need you to head down there and find any documents that prove state-organized atrocities. I know it sounds grim, but the more evidence you bring back, the better. Anything we can use to expose these oppressors is worth it.",
-    "objectives": "Investigate the atrocities at YBL-1 Bring evidence of atrocities to Banshee Locate the evidence Locate the evidence"
+    "objectives": "Investigate the atrocities at YBL-1 Bring evidence of atrocities to Banshee Locate the evidence"
   },
   {
     "name": "Deepest, Darkest Fantasies",
@@ -395,7 +395,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Search the Midnight Sapphire villas for a missing flash drive containing sensitive recordings linked to a high-profile politician. Focus on Villa Lucia. Secure the device and deliver it to Handshake.",
-    "objectives": "Retrieve the flash drive from Midnight Sapphire and report back to Handshake Locate the flash drive Locate the flash drive"
+    "objectives": "Retrieve the flash drive from Midnight Sapphire and report back to Handshake Locate the flash drive"
   },
   {
     "name": "Delayed Package",
@@ -404,7 +404,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Retrieve a sealed package from a shelter south of Pha Lang Airfield and deliver it to a blue aircraft inside one of the remote hangars. Ensure the item reaches the plane intact and report back to Turncoat for payment.",
-    "objectives": "Plant the package above the plane's front landing gear at Pha Lang Airfield Pick up the package at a shelter south of Pha Lang Airfield Pick up the package at a shelter south of Pha Lang Airfield"
+    "objectives": "Plant the package above the plane's front landing gear at Pha Lang Airfield Pick up the package at a shelter south of Pha Lang Airfield"
   },
   {
     "name": "Dirt Digger",
@@ -414,7 +414,7 @@
     "alternate": "Celebrity Crash",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Secure the SD card containing incriminating evidence from the Midnight Sapphire Hotel and deliver it to Banshee instead of Handshake.",
-    "objectives": "Retrieve the SD card from the Midnight Sapphire Hotel and report back to Banshee Locate the SD card Locate the SD card"
+    "objectives": "Retrieve the SD card from the Midnight Sapphire Hotel and report back to Banshee Locate the SD card"
   },
   {
     "name": "Dishonest Practices",
@@ -433,7 +433,7 @@
     "location": "RLSL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "RLSL-1 may hold valuable information about the Soviet research conducted on Lamang decades ago. Head out to the radio telescope facility, access its systems, and uncover any connection between the old research and the Event. Report your findings to Lab Rat.",
-    "objectives": "Search the HQ for intel and access the servers Access the first server Access the second server Locate intel in the archive Access the first server Access the second server Locate intel in the archive Establish a remote connection from inside the radio telescope (Optional) Check if the backup generator is powered on (Optional) Check if the lockdown is lifted at the power-routing station (Optional) Check if the backup generator is powered on (Optional) Check if the lockdown is lifted at the power-routing station Locate the intel about past and current research Search the archive for the intel connected to past research Search the computer labs for intel connected to current research Search the archive for the intel connected to past research Search the computer labs for intel connected to current research Retrieve the data drive and report back to Lab Rat Search the main computer lab and retrieve the data drive Search the main computer lab and retrieve the data drive Locate the current experiment and access its data"
+    "objectives": "Search the HQ for intel and access the servers Access the first server Access the second server Locate intel in the archive Establish a remote connection from inside the radio telescope (Optional) Check if the backup generator is powered on (Optional) Check if the lockdown is lifted at the power-routing station Locate the intel about past and current research Search the archive for the intel connected to past research Search the computer labs for intel connected to current research Retrieve the data drive and report back to Lab Rat Search the main computer lab and retrieve the data drive Locate the current experiment and access its data"
   },
   {
     "name": "Domesticated Rat",
@@ -442,7 +442,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hey buddy, I've got a special job for you. We’re currently gathering more intel on the Midnight Sapphire Resort, and we've managed to put one of the thugs from Hunter's Paradise on our payroll. Apparently, these guys were gathering intel on the resort long before everything went to shit on this island. Lucky for us! The informant is willing to meet in person and hand over the documents we need. This is where you come in. There’s a shack south of Hunter's Paradise where you should meet him. Go at night; he won’t want to be seen by his comrades… obviously. He’ll be waiting for you, so watch your trigger! I want to keep a useful asset like him.",
-    "objectives": "Go to the shack south of Hunter's Paradise to meet the contact Go to the hut in the woods east of the shack and secure intel from the contact Go to the hut in the woods east of the shack and secure intel from the contact Retrieve the intel and report back to Handshake"
+    "objectives": "Go to the shack south of Hunter's Paradise to meet the contact Go to the hut in the woods east of the shack and secure intel from the contact Retrieve the intel and report back to Handshake"
   },
   {
     "name": "Don't Speak",
@@ -460,7 +460,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat has lost contact with one of his informants operating near Hunter’s Paradise. Travel to Nony Village, determine what happened to him, and await further instructions.",
-    "objectives": "Search the small hamlet southwest of Hunter's Paradise and find Turncoat 's informant Retrieve the notebook and report back to Turncoat Find the informant's notebook Find the informant's notebook"
+    "objectives": "Search the small hamlet southwest of Hunter's Paradise and find Turncoat 's informant Retrieve the notebook and report back to Turncoat Find the informant's notebook"
   },
   {
     "name": "Double Exposure",
@@ -469,7 +469,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Friend, I require your professional assistance once again. It would seem that a couple of gentlemen have been running their mouths and need to be promptly hushed. I can't have anyone tarnishing my hard-earned reputation, as I'm sure you understand. That's why I've prepared two little...mementos to remind these rapscallions of their place. I may still have use for them, so I'd prefer a mo0re..permanant solution only as a last resort. You can pick up these reminders at a farmhouse with a blue metal container just south of Tiger Bay. Please do so quickly, and then deliver one of them, under the cover of darkness, to a gas station along the road east of Fort Narith, and the other to a motel room in Nakasa village. The interested parties have been informed to look for them there. I'm confident that once they peruse the contents of the folders, they will be more than happy that no one else is around...",
-    "objectives": "Bring the first package to an office building near Fort Narith main entrance Pick up the first package inside a barn at the Xiong Family Farm Pick up the first package inside a barn at the Xiong Family Farm Bring the second package to a motel in Nakasa village Pick up the first package inside a barn at the Xiong Family Farm Ensure your survival and do not lose those packages"
+    "objectives": "Bring the first package to an office building near Fort Narith main entrance Pick up the first package inside a barn at the Xiong Family Farm Bring the second package to a motel in Nakasa village Pick up the first package inside a barn at the Xiong Family Farm Ensure your survival and do not lose those packages"
   },
   {
     "name": "Downsizing",
@@ -495,7 +495,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Despite claims that a construction site east of Kiu Vongsa was intended as a retirement facility, the scale of equipment on site suggests otherwise. Proceed to the construction site and determine what was being built there and who is behind it. Report your findings to Artisan.",
-    "objectives": "Locate the construction site east of Kiu Vongsa Find intel describing what is being built Find intel describing what is being built"
+    "objectives": "Locate the construction site east of Kiu Vongsa Find intel describing what is being built"
   },
   {
     "name": "Duty to the Country",
@@ -513,7 +513,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Lab Rat wants you to investigate Phousai Village, located east of the sawmill. The LAF conducted an incomplete CBRN cleanup there and then left abruptly. Collect soil and tissue samples, swab any bodies left behind, and recover any remaining intel.",
-    "objectives": "Bring the soil samples to Lab Rat Collect soil samples from the epicenter in Phousai Village Collect soil samples from the epicenter in Phousai Village Bring the tissue samples to Lab Rat Collect samples from the corpses in Phousai Village Collect samples from the corpses in Phousai Village Bring the LAF intel to Lab Rat Collect any LAF intel in Phousai Village Collect any LAF intel in Phousai Village"
+    "objectives": "Bring the soil samples to Lab Rat Collect soil samples from the epicenter in Phousai Village Bring the tissue samples to Lab Rat Collect samples from the corpses in Phousai Village Bring the LAF intel to Lab Rat Collect any LAF intel in Phousai Village"
   },
   {
     "name": "Elderly Delivery",
@@ -522,7 +522,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Outlaws have seized UNLRA supplies and are holding them in a small marketplace to the west of Nam Thaven. Secure the supplies and deliver them to an elderly couple living further west.",
-    "objectives": "Place the supplies in a box by the front door at a house south of a bridge leading from Nam Thaven to Fort Narith Pick up the UNLRA supplies from a small marketplace west of Nam Thaven Pick up the UNLRA supplies from a small marketplace west of Nam Thaven"
+    "objectives": "Place the supplies in a box by the front door at a house south of a bridge leading from Nam Thaven to Fort Narith Pick up the UNLRA supplies from a small marketplace west of Nam Thaven"
   },
   {
     "name": "Emergency Response",
@@ -540,7 +540,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Banshee aims to disrupt the Cambodian group’s planned operation. Travel to the Kongthab Depot south of the sawmill, locate a case containing detonators, and deliver it to him.",
-    "objectives": "Retrieve the detonators from the Kongthab Depot and bring them to Banshee Locate the detonators Locate the detonators"
+    "objectives": "Retrieve the detonators from the Kongthab Depot and bring them to Banshee Locate the detonators"
   },
   {
     "name": "Evacuation Question",
@@ -550,7 +550,7 @@
     "alternate": "In The Right Hands",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Mercenary, I have another one of your favorite assignments stemming from human misfortune. While most of the people on the island were part of the UNLRA \"evacuation\", the civilians living around Fort Narith were left behind. However, now they are nowhere to be found. I want to know what happened, and you're gonna help me. Investigate Fort Narith and look for any orders related to UNLRA activities in this rea. I suggest searching the air control tower, since the offie4rs stationed there likely received instructions to monitor the situation from above. Get moving.",
-    "objectives": "Retrieve the intel and report back to Artisan Locate the official orders regarding the UNLRA evacuation Locate the official orders regarding the UNLRA evacuation"
+    "objectives": "Retrieve the intel and report back to Artisan Locate the official orders regarding the UNLRA evacuation"
   },
   {
     "name": "Exodus",
@@ -559,7 +559,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Scouts have reported that the village of Ban Langphou was recently abandoned under unusual circumstances. The residents appear to have left together, heading toward Ground Zero. Travel to the village, search for anything that might explain their disappearance, and report your findings to Lab Rat.",
-    "objectives": "Investigate Ban Langphou and find any clues that might explain what happened to its inhabitants Read and report the Vietnamese Report Read and report the Unnerving Note Read and report the Villager's Diary Read and report the Psychotic Note Read and report the Vietnamese Report Read and report the Unnerving Note Read and report the Villager's Diary Read and report the Psychotic Note"
+    "objectives": "Investigate Ban Langphou and find any clues that might explain what happened to its inhabitants Read and report the Vietnamese Report Read and report the Unnerving Note Read and report the Villager's Diary Read and report the Psychotic Note"
   },
   {
     "name": "Expansion",
@@ -568,7 +568,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "It appears that the LLA are preparing another major operation. Our scouts have spotted a group of rebels east of YBL-1, or The Hole, as people here call it. They've taken over a small, inconspicuous building and turned it into a vert outpost. WE have been able to observe people - presumably rebels from other parts of the island - visiting this location on a regular basis, suggesting it's being used as a communication center. Since they're not using radio communication, we can't intercept their plans. That's why I need you to go to the outpost and gather any intel you can. We need o figure out what they're planning so we can counteract their moves. It's time to show them that murdering our colleagues comes with a heavy price. We'll obliterate any attempt to expand their territory.",
-    "objectives": "Retrieve the LLA plans east of YBL-1 and report back to Gunny Locate the LLA Plans Locate the LLA Plans"
+    "objectives": "Retrieve the LLA plans east of YBL-1 and report back to Gunny Locate the LLA Plans"
   },
   {
     "name": "False Positive",
@@ -577,7 +577,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "A remote farmstead has gone silent, and early reports suggest possible exposure linked to Ground Zero. Travel to the site, investigate what happened, and report your findings to Lab Rat.",
-    "objectives": "Investigate Na Xieng Farms and report your findings to Lab Rat Retrieve the samples and report back to Lab Rat Collect samples from one of the villagers Collect samples from one of the villagers Retrieve the intel and report back to Lab Rat"
+    "objectives": "Investigate Na Xieng Farms and report your findings to Lab Rat Retrieve the samples and report back to Lab Rat Collect samples from one of the villagers Retrieve the intel and report back to Lab Rat"
   },
   {
     "name": "Family Heirloom",
@@ -586,7 +586,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Friend, you got some spare time? I have a personal favor to ask of you. I had to abandon my home in a hurry and left some belongings behind. They are family heirlooms that I cherish very much. I left them in a briefcase, but I can't get there myself, so I'd like you to help me. Naturally, you're my firstly choice, because I know you've got a good heart, and a struggling man looking for a heartwarming patrimony won't leave you cold...I'll also give you a big bonus! For your irreducible work and your willingness to help without asking too many questions. You will find the briefcase in the largest house in Nakasa village, north of Fort Narith. It's likely to be locked, so I suggest searching the backyard for a spare key. I seem to have misplaced mine... So what do you say, friend? Are you interested in helping a local merchant in his time of need? You will not regret it, I can assure you.",
-    "objectives": "Retrieve the valuables from Nakasa village and report back to Turncoat Locate the valuables Locate the valuables"
+    "objectives": "Retrieve the valuables from Nakasa village and report back to Turncoat Locate the valuables"
   },
   {
     "name": "Felony and Punishment",
@@ -596,7 +596,7 @@
     "alternate": "The Congressman",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Recover the smartphone containing incriminating material from the Midnight Sapphire Hotel and deliver it to Banshee instead of Handshake.",
-    "objectives": "Retrieve the smartphone from the Midnight Sapphire staff room and report back to Banshee Locate the smartphone Locate the smartphone"
+    "objectives": "Retrieve the smartphone from the Midnight Sapphire staff room and report back to Banshee Locate the smartphone"
   },
   {
     "name": "Final Check Out",
@@ -623,7 +623,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Gunny has intercepted signs of a prolonged firefight northeast of the sawmill that ended abruptly and left the area silent. Travel to the site, examine the aftermath, and determine who was involved and how the battle unfolded.",
-    "objectives": "Investigate the aftermath of a firefight northeast of the sawmill Read and Report the Unknown Soldier's Notes Read and Report the LLA Chosen Propaganda Read and Report the Unknown Soldier's Notes Read and Report the LLA Chosen Propaganda"
+    "objectives": "Investigate the aftermath of a firefight northeast of the sawmill Read and Report the Unknown Soldier's Notes Read and Report the LLA Chosen Propaganda"
   },
   {
     "name": "Firestarter",
@@ -658,7 +658,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "This is it, champ. We are going big! Fort Narith, a large military base south of the sawmill. It is gloriously named after the bastard who controls this fucking dump. Potentially, there might be some equipment inside that could really help us out, and we wouldn't want it just rusting away in the open, would we? Your task is to search around the military base and check out the state of their entrances that we can capitalize on in the future. Don't engage the ennemy, we don't want to unnecessarily alert them to our plans. So if possible, move stealthily. But of course, if you can't avoid a confrontation, do what you have to do. See you soon.",
-    "objectives": "Ascertain the state of all official entrances into Fort Narith Check the barracks entrance Check the main entrance Check the fuel supply entrance Check the airfield back entrance Check the barracks entrance Check the main entrance Check the fuel supply entrance Check the airfield back entrance"
+    "objectives": "Ascertain the state of all official entrances into Fort Narith Check the barracks entrance Check the main entrance Check the fuel supply entrance Check the airfield back entrance"
   },
   {
     "name": "Fragile Equilibrium",
@@ -668,7 +668,7 @@
     "location": "Northern Reach",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Lab Rat needs more information about the previously recovered exotic material. Retrieve the container hidden near Northern Reach and use the research site's experimental equipment to analyze its contents",
-    "objectives": "Place the container inside the experimental machine at Northern Reach Retrieve the container hidden at a shelter northeast of Northern Reach Retrieve the container hidden at a shelter northeast of Northern Reach Locate the control terminal Find out the whereabouts of the lead scientist Search the hospital for the lead scientist Use the hardware key to access the control terminal Retrieve the hardware key Retrieve the hardware key Boot up the experimental machine Initiate the boot-up sequence from Terminal 1 Initiate the boot-up sequence from Terminal 2 Initiate the boot-up sequence from Terminal 3 Initiate the boot-up sequence from Terminal 4 Initiate the boot-up sequence from Terminal 1 Initiate the boot-up sequence from Terminal 2 Initiate the boot-up sequence from Terminal 3 Initiate the boot-up sequence from Terminal 4 Activate the machine Retrieve the data drive and report back to Lab Rat Extract the data drive from the computer Extract the data drive from the computer"
+    "objectives": "Place the container inside the experimental machine at Northern Reach Retrieve the container hidden at a shelter northeast of Northern Reach Locate the control terminal Find out the whereabouts of the lead scientist Search the hospital for the lead scientist Use the hardware key to access the control terminal Retrieve the hardware key Boot up the experimental machine Initiate the boot-up sequence from Terminal 1 Initiate the boot-up sequence from Terminal 2 Initiate the boot-up sequence from Terminal 3 Initiate the boot-up sequence from Terminal 4 Activate the machine Retrieve the data drive and report back to Lab Rat Extract the data drive from the computer"
   },
   {
     "name": "Freedom Fighter",
@@ -686,7 +686,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Deliver a package for Artisan to Ban Suk, a small village by the river. Retrieve it from your locker and place it inside a box near a house on the western outskirts of the village.",
-    "objectives": "Take the package from your locker and deliver it to a box by a house on the western outskirts of Ban Suk Investigate Ban Suk and find out what happened Read and report the LLA Recruitment Directive Read and report the LLA Recruitment Directive"
+    "objectives": "Take the package from your locker and deliver it to a box by a house on the western outskirts of Ban Suk Investigate Ban Suk and find out what happened Read and report the LLA Recruitment Directive"
   },
   {
     "name": "Fresh Meat",
@@ -695,7 +695,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Investigate reports of suspicious activity around Blue Lagoon. Examine a crashed vehicle on the road toward Tiger Bay, gather any intel left behind, and uncover clues about what the area was being used for before the Event. Report your findings to Handshake.",
-    "objectives": "Explore the road leading from the Blue Lagoon and report any pertinent intel Locate and report intel about the true nature of the Blue Lagoon Locate the intel connected to missing persons cases Locate the photos connected to missing persons cases Locate the intel connected to missing persons cases Locate the photos connected to missing persons cases Find and investigate a building that may have been used for a human trafficking operation in the Blue Lagoon"
+    "objectives": "Explore the road leading from the Blue Lagoon and report any pertinent intel Locate and report intel about the true nature of the Blue Lagoon Locate the intel connected to missing persons cases Locate the photos connected to missing persons cases Find and investigate a building that may have been used for a human trafficking operation in the Blue Lagoon"
   },
   {
     "name": "Fresh Meat II",
@@ -743,7 +743,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Mercenary, stop loitering; I've got a job for you. My friend Jai tan has been staying in Savanpha village near Fort Narith, helping the remaining few villagers survive the harsh conditions of today's Lamang. Shocking, I know.. He's doing something you probably don't unde4rstand - helping other without expecting anything in return. Don't give me that look. You know I'm right. You wouldn't life a finger for me if I didn't pay you, so let's not pretend you're the good guys here. Anyway, I've lost contact with him, and I'm afraid the damn army is behind it. I need you to find out what happened. He owns a restaurant there, so you can't miss it. Now go! I'm not paying you to stand there around looking confused Mercenary, stop loitering; I've got a job for you. My friend Jai tan has been staying in Savanpha village near Fort Narith, helping the remaining few villagers survive the harsh conditions of today's Lamang. Shocking, I know.. He's doing something you probably don't unde4rstand - helping other without expecting anything in return. Don't give me that look. You know I'm right. You wouldn't life a finger for me if I didn't pay you, so let's not pretend you're the good guys here. Anyway, I've lost contact with him, and I'm afraid the damn army is behind it. I need you to find out what happened. He owns a restaurant there, so you can't miss it. Now go! I'm not paying you to stand there around looking confused",
-    "objectives": "Go to Savanpha village and find out what happened to Jai Tan Go to the dumping ground near Savanpha village and locate Jai Tan Go to the dumping ground near Savanpha village and locate Jai Tan"
+    "objectives": "Go to Savanpha village and find out what happened to Jai Tan Go to the dumping ground near Savanpha village and locate Jai Tan"
   },
   {
     "name": "Girls Just Wanna Have Fun",
@@ -770,7 +770,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Investigate Hunter’s Paradise, beginning with the road leading to the shooting range, and determine what happened to a reported abandoned military truck. Scout the area for hostile forces, locate any weapon storage facilities, and assess whether firearms or ammunition remain on site. Report all findings to Gunny.",
-    "objectives": "Find out what happened on the road leading up to Hunter's Paradise Scout the locations around Hunter's Paradise Scout the dumping ground nearby Hunter's Paradise Scout the campsite nearby Hunter's Paradise Scout the motel nearby Hunter's Paradise Scout the dumping ground nearby Hunter's Paradise Scout the campsite nearby Hunter's Paradise Scout the motel nearby Hunter's Paradise Investigate the weapon storage at Hunter's Paradise Retrieve the note and bring it to Gunny Locate a note with info about the hostiles' origin Locate a note with info about the hostiles' origin Retrieve the folder and bring it to Gunny Locate a folder with info about the hostiles' plans Locate a folder with info about the hostiles' plans"
+    "objectives": "Find out what happened on the road leading up to Hunter's Paradise Scout the locations around Hunter's Paradise Scout the dumping ground nearby Hunter's Paradise Scout the campsite nearby Hunter's Paradise Scout the motel nearby Hunter's Paradise Investigate the weapon storage at Hunter's Paradise Retrieve the note and bring it to Gunny Locate a note with info about the hostiles' origin Retrieve the folder and bring it to Gunny Locate a folder with info about the hostiles' plans"
   },
   {
     "name": "Hacker",
@@ -779,7 +779,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Infiltrate Fort Narith to compromise surveillance systems, intercept military communications, and recover any materials used to decode transmissions. Deliver the collected intel to Handshake.",
-    "objectives": "Hack the cameras at Fort Narith Hack the camera at the air traffic control building Hack the camera at the main entrance Hack the camera at the northern entrance Hack the camera in the army headquarters Hack the camera at the air traffic control building Hack the camera at the main entrance Hack the camera at the northern entrance Hack the camera in the army headquarters Hack the communication devices at Fort Narith Hack the radio tower at Fort Narith airfield Hack the central radio tower at Fort Narith Hack the satellite dish at Fort Narith HQ Hack the radio tower at Fort Narith airfield Hack the central radio tower at Fort Narith Hack the satellite dish at Fort Narith HQ Retrieve the codebook and report back to Handshake Locate the codebook in the radio room Locate the codebook in the radio room"
+    "objectives": "Hack the cameras at Fort Narith Hack the camera at the air traffic control building Hack the camera at the main entrance Hack the camera at the northern entrance Hack the camera in the army headquarters Hack the communication devices at Fort Narith Hack the radio tower at Fort Narith airfield Hack the central radio tower at Fort Narith Hack the satellite dish at Fort Narith HQ Retrieve the codebook and report back to Handshake Locate the codebook in the radio room"
   },
   {
     "name": "Hacker II",
@@ -788,7 +788,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Guess what I have for you, man? That's right, another clandestine mission under the cover of darkness.. Your objective is to infiltrate Fort Narith and seize their means of communication. It's not that I can't deal with utter gibberish - I've been in this line of work long enough to grow immune to that shit, but if that's all we manage to get from their transmissions, it's downright miserable. I'll provide you with everything you need to access their transmitters. There shouldn't be a single exchange we're unaware of. Also, even if we intercept their comms, we need to know what they're saying, so make sure to retrieve any documents that can help us translate that fucking crap we've been picking up.",
-    "objectives": "Hack the radio tower at Fort Narith airfield (22:00-5:00) Hack the central radio tower at Fort Narith (22:00-5:00) Hack the satellite dish at Fort Narith (22:00-5:00) Retrieve the codebook and report back to Handshake Locate the codebook in the radio room (22:00-5:00) Locate the codebook in the radio room (22:00-5:00)"
+    "objectives": "Hack the radio tower at Fort Narith airfield (22:00-5:00) Hack the central radio tower at Fort Narith (22:00-5:00) Hack the satellite dish at Fort Narith (22:00-5:00) Retrieve the codebook and report back to Handshake Locate the codebook in the radio room (22:00-5:00)"
   },
   {
     "name": "Handyman",
@@ -806,7 +806,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Satellite data suggests multiple hidden poppy fields supplying the drug operation linked to Pha Lang Airfield. Locate the suspected sites, investigate their current status, and search for documents that could reveal where the narcotics are processed and who is running the network.",
-    "objectives": "Locate and investigate all the hidden poppy fields and report your findings to Banshee Investigate the first hidden poppy field and report your findings Investigate the second hidden poppy field and report your findings Investigate the third hidden poppy field and report your findings Investigate the fourth hidden poppy field and report your findings Investigate the first hidden poppy field and report your findings Investigate the second hidden poppy field and report your findings Investigate the third hidden poppy field and report your findings Investigate the fourth hidden poppy field and report your findings"
+    "objectives": "Locate and investigate all the hidden poppy fields and report your findings to Banshee Investigate the first hidden poppy field and report your findings Investigate the second hidden poppy field and report your findings Investigate the third hidden poppy field and report your findings Investigate the fourth hidden poppy field and report your findings"
   },
   {
     "name": "Hazardous Treasures",
@@ -815,7 +815,7 @@
     "location": "Sawmill Blue Lagoon Hunter's Paradise Ban Pa Pha Lang Airfield YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Listen up! I've got an important task for you, and I need your full commitment, okay? We got reports of materials being transported from Ground Zero, and they are popping all over the place. It is of utmost importance that we secure them all. The boss was very clear about that, so I suggest you stop whatever you're doing and focus strictly on this. The reports are still coming in, and I'm gonna keep updating you as you progress. What we know now is that those paramilitaries at the sawmill got a hold of one of the containers used to transport whatever is in there, so pack your gear, head out there, neutralize any threats, and secure the cargo. By the time you're done, we'll hopefully have more info about other possible points of interest. Understood? Good. Don't waste any time, and get to it!",
-    "objectives": "Eliminate hostiles at the Sawmill 0/10 Retrieve the container from Sawmill Locate the container Locate the container Eliminate hostiles at the Blue Lagoon 0/10 Retrieve the container from the Blue Lagoon Locate the container Eliminate hostiles at Hunter's Paradise 0/10 Retrieve the container from Hunter's Paradise Locate the container Eliminate hostiles at Ban Pa 0/10 Retrieve the container from Ban Pa Locate the container Hand over the container Hand over the container Eliminate hostiles at Pha Lang Airfield 0/10 Retrieve the container from Pha Lang Airfield Locate the container Eliminate hostiles at YBL-1 0/10 Retrieve the container from YBL-1 Locate the container"
+    "objectives": "Eliminate hostiles at the Sawmill 0/10 Retrieve the container from Sawmill Locate the container Eliminate hostiles at the Blue Lagoon 0/10 Retrieve the container from the Blue Lagoon Locate the container Eliminate hostiles at Hunter's Paradise 0/10 Retrieve the container from Hunter's Paradise Locate the container Eliminate hostiles at Ban Pa 0/10 Retrieve the container from Ban Pa Locate the container Hand over the container Eliminate hostiles at Pha Lang Airfield 0/10 Retrieve the container from Pha Lang Airfield Locate the container Eliminate hostiles at YBL-1 0/10 Retrieve the container from YBL-1 Locate the container"
   },
   {
     "name": "Helping Hand",
@@ -834,7 +834,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Investigate LAF Activity in Tiger Bay and locate a warehouse suspected of storing weapons and heavy equipment. Identify key assets on site, mark them for tracking and await further instructions.",
-    "objectives": "Locate the LAF warehouse in Tiger Bay and identify the military reserves Mark a vehicle Mark a weapons cache Mark a vehicle Mark a weapons cache Find and report all the LAF weapon caches in Tiger Bay Central Locate the first cache Locate the second cache Locate the first cache Locate the second cache Gather intel from the LAF Hideout in Tiger Bay Central Gather intel from a laptop in the comms room Gather intel from a laptop in the makeshift operating room Gather intel from and inventory list Gather intel from a laptop in the comms room Gather intel from a laptop in the makeshift operating room Gather intel from and inventory list"
+    "objectives": "Locate the LAF warehouse in Tiger Bay and identify the military reserves Mark a vehicle Mark a weapons cache Find and report all the LAF weapon caches in Tiger Bay Central Locate the first cache Locate the second cache Gather intel from the LAF Hideout in Tiger Bay Central Gather intel from a laptop in the comms room Gather intel from a laptop in the makeshift operating room Gather intel from and inventory list"
   },
   {
     "name": "Hoarder",
@@ -852,7 +852,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "An LAF informant attempted to double-cross Handshake. Eliminate LAF soldiers as retribution, retrieve the flash drive from the building next to the air control tower at Fort Narith, and stash it at the designated drop-off point.",
-    "objectives": "Eliminate the LAF hostiles at Fort Narith (0/5) Secure the flash drive and store it at the designated drop-off point Locate the flash drive stored at the Airfield Back Entrance Locate the flash drive stored at the Airfield Back Entrance"
+    "objectives": "Eliminate the LAF hostiles at Fort Narith (0/5) Secure the flash drive and store it at the designated drop-off point Locate the flash drive stored at the Airfield Back Entrance"
   },
   {
     "name": "I went, I saw, I conquered",
@@ -870,7 +870,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "All right, it's confirmed: we've got hostiles at the sawmill. Now the big question is, who the hell are they, and what's their game? We've received reports indicating that they might not even be local, which makes this entire situation even worse. Just what we needed, more assholes trying to pick this damn island apart. Great. Anyway, I need you to infiltrate the compound and report back with anything that'll help us find out what we're dealing with here before we make a move. Think you're up for it?.",
-    "objectives": "Explore the sawmill and find out the hostile group's intentions Find an explosives workshop Find barrels of kerosene Find an explosives workshop Find barrels of kerosene"
+    "objectives": "Explore the sawmill and find out the hostile group's intentions Find an explosives workshop Find barrels of kerosene"
   },
   {
     "name": "I Went, I Saw, I Conquered III",
@@ -897,7 +897,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat has identified a Lamang Liberation Army camp that has recently gone quiet under suspicious circumstances. Infiltrate the site, search for internal documents, and report any information that could reveal the group’s current activities in the region.",
-    "objectives": "Investigate the LLA camp and find any intel connected to their operations and plans Read and report the LLA Internal Comms Read and report the LLA Operational Note Read and report the LLA Strategic Directive Read and report the LLA Internal Comms Read and report the LLA Operational Note Read and report the LLA Strategic Directive"
+    "objectives": "Investigate the LLA camp and find any intel connected to their operations and plans Read and report the LLA Internal Comms Read and report the LLA Operational Note Read and report the LLA Strategic Directive"
   },
   {
     "name": "Incognito",
@@ -907,7 +907,7 @@
     "hidden_task": "True",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Not too long ago, we received a tip about a tourist who was behaving strangely and didn’t evacuate with the others. This individual is described as an athletic-looking white male who vanished just before the chaos erupted. While it’s possible he’s just a random person acting oddly, I have my doubts. It seems unlikely that someone would disappear like that right before shit hit the fan. I have a strong feeling you’ve just stepped into this guy’s hideout, so search the place thoroughly and bring back anything that might tell us more.",
-    "objectives": "Retrieve intel from the house of the mysterious individual west of Tiger Bay Central Locate the intel Locate the intel"
+    "objectives": "Retrieve intel from the house of the mysterious individual west of Tiger Bay Central Locate the intel"
   },
   {
     "name": "Interrupted Aid",
@@ -934,7 +934,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "I have something important to ask of you. That fishing village you‘ve been to, even though Handjo- Mr. Pell is laughing about it, from what you’ve described, something sinister really might be going on there, and it could be connected with what happened here in Lamang. We mustn’t rule out the possibility of chemical and biological hazards, so I'll need you to go to the village and collect drinking water and ground samples. Look for a well and areas with soil disturbances, such as holes or mounds from deeper underground. Also, if a contagion agent is present, we need to know if it can spread through avian carriers. Please obtain tissue samples, ideally blood, for analysis. Oh, and by avian carriers, I mean birds that can fly long distances, not chickens, understood? If you agree, I'll provide you with special kits to take the samples properly. Please be very careful, and once you have the samples, return them to me as quickly as possible. The place might not be haunted, but it can still be dangerous.",
-    "objectives": "Bring the avian tissue samples to Lab Rat Collect samples from a dovecot in Ban Pa Collect samples from a dovecot in Ban Pa Bring the water samples to Lab Rat Collect samples from a well in Ban Pa Collect samples from a well in Ban Pa Bring the ground samples to Lab Rat Collect samples from a mound of soil in Ban Pa Collect samples from a mound of soil in Ban Pa"
+    "objectives": "Bring the avian tissue samples to Lab Rat Collect samples from a dovecot in Ban Pa Bring the water samples to Lab Rat Collect samples from a well in Ban Pa Bring the ground samples to Lab Rat Collect samples from a mound of soil in Ban Pa"
   },
   {
     "name": "It's in the Water II",
@@ -969,7 +969,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Investigate the disappearance of scouts monitoring the Midnight Sapphire Resort from a position near the northeast waterfall. Determine what happened, report your findings to Gunny, and await further instructions.",
-    "objectives": "Find out what happened to the scouts in Midnight Sapphire Secure the briefcase and report back to Gunny Locate the briefcase in the Midnight Sapphire Hotel Locate the briefcase in the Midnight Sapphire Hotel Locate the intel from one of the Midnight Sapphire villas Retrieve the intel on the Fort Narith commander and report back to Gunny Locate the intel Locate the intel"
+    "objectives": "Find out what happened to the scouts in Midnight Sapphire Secure the briefcase and report back to Gunny Locate the briefcase in the Midnight Sapphire Hotel Locate the intel from one of the Midnight Sapphire villas Retrieve the intel on the Fort Narith commander and report back to Gunny Locate the intel"
   },
   {
     "name": "Lamang Connection",
@@ -1012,7 +1012,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Contact has been lost with Artisan's associate, who lives on a remote farm west of Nam Thaven. Verify the individual's status and report your findings.",
-    "objectives": "Check on Artisan 's friend on a farm west of Nam Thaven Deliver the letter to a box at the front door of a farm east of Fort Narith Pick up the letter Pick up the letter"
+    "objectives": "Check on Artisan 's friend on a farm west of Nam Thaven Deliver the letter to a box at the front door of a farm east of Fort Narith Pick up the letter"
   },
   {
     "name": "Last Resort",
@@ -1057,7 +1057,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Two residents of Ban Mala were seen entering Ground Zero and returning shortly afterward. The hamlet has since fallen silent. Investigate the area and collect any information that could help explain what happened.",
-    "objectives": "Investigate the small hamlet west of Ban Phouphienge and find the individuals who returned from Ground Zero Retrieve the samples and report back to Lab Rat Collect samples from the first individual Collect samples from the first individual Retrieve the samples and report back to Lab Rat Collect samples from the second individual Collect samples from the second individual Retrieve the intel and report back to Lab Rat Find any intel describing what happened to the individuals Find any intel describing what happened to the individuals"
+    "objectives": "Investigate the small hamlet west of Ban Phouphienge and find the individuals who returned from Ground Zero Retrieve the samples and report back to Lab Rat Collect samples from the first individual Retrieve the samples and report back to Lab Rat Collect samples from the second individual Retrieve the intel and report back to Lab Rat Find any intel describing what happened to the individuals"
   },
   {
     "name": "Letters from Lamang",
@@ -1067,7 +1067,7 @@
     "hidden_task": "Yes",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "A wartime letter has surfaced suggesting that something valuable may be hidden near an old bunker, which interests Turncoat. The letter mentions a tree with strong roots as a landmark. Investigate the area, search for anything concealed nearby, and report your findings.",
-    "objectives": "Retrieve the item and report back to Turncoat Locate the item hidden among the roots of a tree behind the southernmost bunker Locate the item hidden among the roots of a tree behind the southernmost bunker"
+    "objectives": "Retrieve the item and report back to Turncoat Locate the item hidden among the roots of a tree behind the southernmost bunker"
   },
   {
     "name": "Like a Boss - Broker's M9A1",
@@ -1076,7 +1076,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Search the premises of the Kiu Vongsa Mayor’s Mansion for a locked structure containing a briefcase. Secure it and deliver it to Gunny to gain access to a new weapon.",
-    "objectives": "Locate the locked structure on the premises of the Kiu Vongsa Mayor’s Mansion Retrieve the briefcase and report back to Gunny Secure the briefcase Secure the briefcase"
+    "objectives": "Locate the locked structure on the premises of the Kiu Vongsa Mayor’s Mansion Retrieve the briefcase and report back to Gunny Secure the briefcase"
   },
   {
     "name": "Like a Boss - Buran's AK-74N",
@@ -1085,7 +1085,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Retrieve data devices from the west and northeast Ground Zero checkpoints and secure the required encryption codes from Fort Narith headquarters. Deliver all collected materials to Turncoat to gain access to a new weapon.",
-    "objectives": "Retrieve the flash drive and report back to Turncoat Locate the flash drive at the northeast GZ checkpoint Locate the flash drive at the northeast GZ checkpoint Retrieve the flash drive and report back to Turncoat Locate the flash drive at the west GZ checkpoint Locate the flash drive at the west GZ checkpoint Retrieve the hard drive and report back to Turncoat Locate the encryption hard drive in the Fort Narith HQ operations room Locate the encryption hard drive in the Fort Narith HQ operations room"
+    "objectives": "Retrieve the flash drive and report back to Turncoat Locate the flash drive at the northeast GZ checkpoint Retrieve the flash drive and report back to Turncoat Locate the flash drive at the west GZ checkpoint Retrieve the hard drive and report back to Turncoat Locate the encryption hard drive in the Fort Narith HQ operations room"
   },
   {
     "name": "Like a Boss - Colonel's Type 51",
@@ -1094,7 +1094,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Investigate the Municipal Office Building in Tiger Bay to uncover where government requisition teams were operating before the Event. Report your findings to Artisan and await further instructions. After the task is completed, you'll gain access to a new weapon.",
-    "objectives": "Investigate the Tiger Bay Municipal Office Building and find the list of locations Scout all the locations on the list Ascertain the situation in Ban Khamphet Ascertain the situation at Na Thong Farms Ascertain the situation at Bosanleng Farm Ascertain the situation in Ban Khamphet Ascertain the situation at Na Thong Farms Ascertain the situation at Bosanleng Farm Retrieve the briefcase and report back to Artisan Locate the briefcase in the Municipal Office Building Locate the briefcase in the Municipal Office Building Retrieve the briefcase and report back to Artisan Locate the briefcase in Tiger Bay Central Locate the briefcase in Tiger Bay Central"
+    "objectives": "Investigate the Tiger Bay Municipal Office Building and find the list of locations Scout all the locations on the list Ascertain the situation in Ban Khamphet Ascertain the situation at Na Thong Farms Ascertain the situation at Bosanleng Farm Retrieve the briefcase and report back to Artisan Locate the briefcase in the Municipal Office Building Retrieve the briefcase and report back to Artisan Locate the briefcase in Tiger Bay Central"
   },
   {
     "name": "Like a Boss - Firebrand's AKS-74U",
@@ -1112,7 +1112,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Investigate reports of Sifa Syndicate operatives exchanging coded notes within Vulture’s territory. Search Fanny Paradise and Kahok Car Repair for the messages, decipher their instructions, and follow the lead to locate a briefcase. Secure it and deliver it to Vulture to gain access to a new weapon.",
-    "objectives": "Decipher the coded messages and follow the instructions Retrieve the valuables from Kapu Boat Rental and report back to Vulture Locate the valuables mentioned in the message Locate the valuables mentioned in the message"
+    "objectives": "Decipher the coded messages and follow the instructions Retrieve the valuables from Kapu Boat Rental and report back to Vulture Locate the valuables mentioned in the message"
   },
   {
     "name": "Like a Boss - Kaptei's Glock 17",
@@ -1121,7 +1121,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Recover a missing laptop last seen at the Khamhao Rice Depot west of Fort Narith. Secure it and deliver it to Gunny to gain access to a new weapon.",
-    "objectives": "Investigate the Khamhao Rice Depot and try to locate the laptop Retrieve the laptop from one of the LLA camps and report back to Gunny Locate the stolen laptop Locate the stolen laptop Retrieve the hardware key from the Kongthab Depot and report back to Gunny Locate the hardware key Locate the hardware key"
+    "objectives": "Investigate the Khamhao Rice Depot and try to locate the laptop Retrieve the laptop from one of the LLA camps and report back to Gunny Locate the stolen laptop Retrieve the hardware key from the Kongthab Depot and report back to Gunny Locate the hardware key"
   },
   {
     "name": "Like a Boss - Naga's Type 51",
@@ -1130,7 +1130,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Investigate a hidden dock north of Ban Pa and track down a briefcase that Artisan is interested in. Secure it and deliver it to her to gain access to a new weapon.",
-    "objectives": "Retrieve the briefcase and report back to Artisan Locate the briefcase Locate the briefcase"
+    "objectives": "Retrieve the briefcase and report back to Artisan Locate the briefcase"
   },
   {
     "name": "Like a Boss - Viper's 1911 C",
@@ -1139,7 +1139,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Locate two hidden code fragments to access a locked site at Na Xieng Farms, find a briefcase inside, and deliver it to the remote hangars at Pha Lang Airfield. Secure the drop-off box using a key found in a car parked east of the airfield. Report back to Vulture to gain access to a new weapon",
-    "objectives": "Secure the drop-off box Retrieve the key from a parked car east of Pha Lang Airfield Retrieve the key from a parked car east of Pha Lang Airfield Place the briefcase inside the drop-off box at the remote hangars Retrieve the briefcase from Na Xieng Farms Retrieve the briefcase from Na Xieng Farms"
+    "objectives": "Secure the drop-off box Retrieve the key from a parked car east of Pha Lang Airfield Place the briefcase inside the drop-off box at the remote hangars Retrieve the briefcase from Na Xieng Farms"
   },
   {
     "name": "Like a Boss - Yen's M700",
@@ -1148,7 +1148,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Reduce the hostile presence in and around Pha Lang Airfield and the sawmill to satisfy an LAF officer cooperating with Banshee. Once you're done, report back to Banshee and await further instructions. After the task is completed, you'll gain access to a new weapon.",
-    "objectives": "Eliminate hostiles for the LAF officer Eliminate 10 hostiles in and around the sawmill Eliminate 10 hostiles in and around Pha Lang Airfield Eliminate 10 hostiles in and around the sawmill Eliminate 10 hostiles in and around Pha Lang Airfield Locate the gift at the Midnight Sapphire Hotel Retrieve the gift and report back to Banshee Retrieve the gift and report back to Banshee"
+    "objectives": "Eliminate hostiles for the LAF officer Eliminate 10 hostiles in and around the sawmill Eliminate 10 hostiles in and around Pha Lang Airfield Locate the gift at the Midnight Sapphire Hotel Retrieve the gift and report back to Banshee"
   },
   {
     "name": "Line in the sand",
@@ -1167,7 +1167,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hey, champ, wanna help find a missing person? A gentleman from the mainland asked for our help. He's looking for a man named Donald J. Dortmunder, who apparently stayed at the Midnight Sapphire Resort. Our client knows little about Mr. Dortmunder, but he does know that he is an avid golfer. Why is the gentleman looking for this man ? I didn't ask, and i don't really need to know. Too many questions are bad for business. the most important thing is that we will get a really nice reward if we find him. Go to the resort and try to find out anything about the missing man.",
-    "objectives": "Uncover what happened to Donald J. Dortmunder at Midnight Sapphire and report back to Handshake Gather any clues about what happened Gather any clues about what happened Find out where Donald J. Dortmunder resides"
+    "objectives": "Uncover what happened to Donald J. Dortmunder at Midnight Sapphire and report back to Handshake Gather any clues about what happened Find out where Donald J. Dortmunder resides"
   },
   {
     "name": "Little Bird Down",
@@ -1185,7 +1185,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a4/Banshee_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094342",
     "briefing": "Banshee suspects that an abandoned car repair shop north of Khonwan village may be connected to a wider criminal operation that thrived before the Event. Investigate the site, search for evidence of illicit activity, and bring back any documents that could shed light on who was really using the facility and why.",
-    "objectives": "Investigate an abandoned car repair shop and try to find any evidence of human trafficking Retrieve the documents and report back to Banshee Locate any incriminating documents Locate any incriminating documents"
+    "objectives": "Investigate an abandoned car repair shop and try to find any evidence of human trafficking Retrieve the documents and report back to Banshee Locate any incriminating documents"
   },
   {
     "name": "Living In Burrows",
@@ -1194,7 +1194,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Hey, can I ask for your help with something? It might be just what I need to finally get some more answers about what really happened here. Are you interested? I need you to head over to YBL-1 and retrieve their water filter for a thorough analysis. So far, it looks like that facility is the only one here that could have trapped any hypothetical anomalous participles released during the Event into the surrounding environment, especially in any bodies of water. You might need to shut down the filtration system before removing the filter, so be sure to disconnect it properly to avoid causing any damage. Once you have it, return to me as quickly as possible, please. Hey, can I ask for your help with something? It might be just what I need to finally get some more answers about what really happened here. Are you interested? I need you to head over to YBL-1 and retrieve their water filter for a thorough analysis. So far, it looks like that facility is the only one here that could have trapped any hypothetical anomalous participles released during the Event into the surrounding environment, especially in any bodies of water. You might need to shut down the filtration system before removing the filter, so be sure to disconnect it properly to avoid causing any damage. Once you have it, return to me as quickly as possible, please.",
-    "objectives": "Disconnect the water filtration system in YBL-1 Locate the water filter Retrieve the water filter from YBL-1 and report back to Lab Rat Retrieve the water filter from YBL-1 and report back to Lab Rat"
+    "objectives": "Disconnect the water filtration system in YBL-1 Locate the water filter Retrieve the water filter from YBL-1 and report back to Lab Rat"
   },
   {
     "name": "Local Golf Star",
@@ -1222,7 +1222,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Travel to the Blue Lagoon area to investigate the disappearance of a young woman last seen staying at a nearby motel. Search for clues to her whereabouts and determine what happened to the squad previously sent to the location.",
-    "objectives": "Find any info regarding the missing girl Investigate what happened to the squad Retrieve any clues from the Blue Lagoon and report back to Gunny Locate clues about the missing girl's whereabouts Locate clues about the missing girl's whereabouts"
+    "objectives": "Find any info regarding the missing girl Investigate what happened to the squad Retrieve any clues from the Blue Lagoon and report back to Gunny Locate clues about the missing girl's whereabouts"
   },
   {
     "name": "Lost Girl II",
@@ -1231,7 +1231,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Since the intel you found during your last mission is our only lead, it's time for you to return to the Blue Lagoon. The girl's parents provided me with a list of items she likely backed for her trip, and one of them was a pink tent. Search the place from top to bottom and keep an eye out for something like that. It shouldn't be too difficult, right? Once you find the tent, explore the surrounding area for any clues that might help us determine her current whereabouts. Since the intel you found during your last mission is our only lead, it's time for you to return to the Blue Lagoon. The girl's parents provided me with a list of items she likely backed for her trip, and one of them was a pink tent. Search the place from top to bottom and keep an eye out for something like that. It shouldn't be too difficult, right? Once you find the tent, explore the surrounding area for any clues that might help us determine her current whereabouts.",
-    "objectives": "Retrieve any clues from the Blue Lagoon and report back to Gunny Locate clues about the missing girl's whereabouts Locate clues about the missing girl's whereabouts"
+    "objectives": "Retrieve any clues from the Blue Lagoon and report back to Gunny Locate clues about the missing girl's whereabouts"
   },
   {
     "name": "Lost Hope",
@@ -1249,7 +1249,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "We have another missing local to find. I have been contacted by a young woman looking for her beloved boyfriend. He hasn't responded to her in a while, so she's worried that something bad might have happened to him. According to the information she gave me, the boy is supposed to be living on a farm near Savanpha village, east of the military base. His name is Atsawin Xiong. I really hope we can bring her some good news. The sad stories we are uncovering here weigh heavily on me. What is and has been happening here is truly horrible, and it is largely ignored by the world. Please find him or at least find out what happened to him. Good news would please not only her but also me. We have another missing local to find. I have been contacted by a young woman looking for her beloved boyfriend. He hasn't responded to her in a while, so she's worried that something bad might have happened to him. According to the information she gave me, the boy is supposed to be living on a farm near Savanpha village, east of the military base. His name is Atsawin Xiong. I really hope we can bring her some good news. The sad stories we are uncovering here weigh heavily on me. What is and has been happening here is truly horrible, and it is largely ignored by the world. Please find him or at least find out what happened to him. Good news would please not only her but also me.",
-    "objectives": "Search Savanpha village and uncover what happened to Atsawin Xiong Head to Fort Narith barracks and locate Atsawin Xiong's quarters Investigate the infirmary at Fort Narith and locate Atsawin Xiong Head to Fort Narith barracks and locate Atsawin Xiong's quarters Investigate the infirmary at Fort Narith and locate Atsawin Xiong"
+    "objectives": "Search Savanpha village and uncover what happened to Atsawin Xiong Head to Fort Narith barracks and locate Atsawin Xiong's quarters Investigate the infirmary at Fort Narith and locate Atsawin Xiong"
   },
   {
     "name": "Mall Vigilante",
@@ -1275,7 +1275,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research III",
@@ -1284,7 +1284,7 @@
     "location": "Blue Lagoon",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research IX",
@@ -1294,7 +1294,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research VI",
@@ -1303,7 +1303,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research VII",
@@ -1312,7 +1312,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research VIII",
@@ -1322,7 +1322,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research XIV",
@@ -1331,7 +1331,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Market Research XV",
@@ -1340,7 +1340,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/d3/Vulture_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094321",
     "briefing": "Vulture needs product samples from hidden facilities scattered across Lamang. Secure a box of samples and bring it to him.",
-    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples Locate the box of samples"
+    "objectives": "Secure the box of samples and report back to Vulture Locate the box of samples"
   },
   {
     "name": "Medical Detective",
@@ -1349,7 +1349,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Investigate the theft of medical supplies. Search the Pha Lang doctor’s office for signs of illicit sales and report your findings. If the office is locked, thoroughly search the entire building and try to find the key. Investigate the theft of medical supplies. Search the Nam Thaven doctor’s office for signs of illicit sales and report your findings. If the office is locked, thoroughly search the entire building and try to find the key. Investigate the theft of medical supplies. Search the Kiu Vongsa doctor’s office for signs of illicit sales and report your findings. If the office is locked, thoroughly search the entire building and try to find the key.",
-    "objectives": "Search for the missing supplies in the nearby town Locate any evidence that could pinpoint the culprit and report back to Gunny Locate any evidence that could pinpoint the culprit and report back to Gunny"
+    "objectives": "Search for the missing supplies in the nearby town Locate any evidence that could pinpoint the culprit and report back to Gunny"
   },
   {
     "name": "Meds Wanted",
@@ -1367,7 +1367,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Recover automated cracking devices from a hidden cache near Midnight Sapphire and use them to extract data from the resort’s servers. Access security systems at the main entrance and the Golf Club, transfer all available recordings and files, and deliver the information to Lab Rat for analysis.",
-    "objectives": "Use the USB autocracker to secure all the data from the server on the golf course Retrieve the USB autocracker from the hidden cache under a billboard Retrieve the USB autocracker from the hidden cache under a billboard Use the Micro SD autocracker to secure all the data from the server in the Midnight Sapphire Hotel Retrieve the Micro SD autocracker from the hidden cache under a billboard Retrieve the Micro SD autocracker from the hidden cache under a billboard Access and transfer all data from the laptop at the main entrance of Midnight Sapphire Access and transfer all the data from the PC at the Golf Club"
+    "objectives": "Use the USB autocracker to secure all the data from the server on the golf course Retrieve the USB autocracker from the hidden cache under a billboard Use the Micro SD autocracker to secure all the data from the server in the Midnight Sapphire Hotel Retrieve the Micro SD autocracker from the hidden cache under a billboard Access and transfer all data from the laptop at the main entrance of Midnight Sapphire Access and transfer all the data from the PC at the Golf Club"
   },
   {
     "name": "Mercenary Delivery Service",
@@ -1381,7 +1381,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Handshake has requested assistance in relocating a package from a barrel on the riverbank south of Kiu Vongsa, near the confluence. Locate the package and deliver it to him.",
-    "objectives": "Locate a package in a barrel on the riverbank south of Kiu Vongsa, near a confluence, and bring it back to Handshake. Pick up the package Pick up the package"
+    "objectives": "Locate a package in a barrel on the riverbank south of Kiu Vongsa, near a confluence, and bring it back to Handshake. Pick up the package"
   },
   {
     "name": "Missing Children",
@@ -1390,7 +1390,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Reports indicate that UNLRA maintained records of evacuees, including lists of minors. Proceed to the site west of Nam Thaven, locate any relevant documentation, and determine whether all children from the area were successfully evacuated. Report your findings to Handshake.",
-    "objectives": "Locate the UNLRA evac center west of Nam Thaven Search the center and report your findings Search the center and report your findings"
+    "objectives": "Locate the UNLRA evac center west of Nam Thaven Search the center and report your findings"
   },
   {
     "name": "Missing Colleague",
@@ -1399,7 +1399,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Mercenary, rejoice, the terrible fate that has befallen the Lamang people has brought you another task to satisfy your money-hungry heart. I've lost contact with a colleague of mine and I need you to find out what happened to him. He worked as a mechanic at Fort Narith and lived in Savenpha village, east of the base. It shouldn't be hard to location. I want you to look for him, or at least find out what happened to him. Time is money, as your kind of people like to say, right? So don't waste it anymore and do your damn job, merc. Mercenary, rejoice, the terrible fate that has befallen the Lamang people has brought you another task to satisfy your money-hungry heart. I've lost contact with a colleague of mine and I need you to find out what happened to him. He worked as a mechanic at Fort Narith and lived in Savenpha village, east of the base. It shouldn't be hard to location. I want you to look for him, or at least find out what happened to him. Time is money, as your kind of people like to say, right? So don't waste it anymore and do your damn job, merc.",
-    "objectives": "Find out what happened to Artisan's colleague. Locate any intel about the colleague's whereabouts. Locate any intel about the colleague's whereabouts."
+    "objectives": "Find out what happened to Artisan's colleague. Locate any intel about the colleague's whereabouts."
   },
   {
     "name": "Missing Colleague II",
@@ -1408,7 +1408,7 @@
     "location": "Fort narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Merc, I want you to go back to Fort Narith and get me information on the arrested mechanic. I don't know what happened that led to his imprisonment, but i need to know as much as possible. Look fpr an interrogation document or a similar file that will shed light on why he was taken into custody. The reward is in place, don't worry. You don't have to remind me that you only work for the right price, mercenary. I know our relationship. Now, don't waste any more time and go. Merc, I want you to go back to Fort Narith and get me information on the arrested mechanic. I don't know what happened that led to his imprisonment, but i need to know as much as possible. Look fpr an interrogation document or a similar file that will shed light on why he was taken into custody. The reward is in place, don't worry. You don't have to remind me that you only work for the right price, mercenary. I know our relationship. Now, don't waste any more time and go.",
-    "objectives": "Retrieve the interrogation transcript and report back to Artisan Locate the interrogation transcript Locate the interrogation transcript"
+    "objectives": "Retrieve the interrogation transcript and report back to Artisan Locate the interrogation transcript"
   },
   {
     "name": "Mystery Machines",
@@ -1417,7 +1417,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "A hut containing mysterious research notes has been discovered. Search the area thoroughly for valuable intel that may clarify the purpose of the project. Focus on secured or locked sections and report your findings to Lab Rat.",
-    "objectives": "Locate the research papers Disconnect the air filtration system in YBL-1 Retrieve the air filter from YBL-1 and report back to Lab Rat Locate the air filter Locate the air filter Gather intel from the computers at YBL-1 Retrieve the data and report back to Lab Rat Acquire the data from the computer Acquire the data from the computer"
+    "objectives": "Locate the research papers Disconnect the air filtration system in YBL-1 Retrieve the air filter from YBL-1 and report back to Lab Rat Locate the air filter Gather intel from the computers at YBL-1 Retrieve the data and report back to Lab Rat Acquire the data from the computer"
   },
   {
     "name": "Name Your Poison",
@@ -1445,7 +1445,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "A local contact has offered his services, but needs payment up front. Retrieve a briefcase from the command tent at Base Camp and deliver it to a drop-off point beneath a tractor on the southern outskirts of Pha Lang. A local contact has offered his services, but needs payment up front. Retrieve a briefcase from the command tent at Base Camp and deliver it to a drop-off point beneath a tractor on the southern outskirts of Nam Thaven. A local contact has offered his services, but needs payment up front. Retrieve a briefcase from the command tent at Base Camp and deliver it to a drop-off point beneath a tractor on the southern outskirts of Kiu Vongsa.",
-    "objectives": "Place the briefcase underneath a tractor Collect the briefcase at the command tent in the Base Camp Collect the briefcase at the command tent in the Base Camp"
+    "objectives": "Place the briefcase underneath a tractor Collect the briefcase at the command tent in the Base Camp"
   },
   {
     "name": "Needle in a Jungle",
@@ -1455,7 +1455,7 @@
     "hidden_task": "Yes",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "An opportunity to disrupt hostile operations has been identified. Locate the barrels mentioned in the intercepted message. Begin your search in the jungle southeast of YBL-1. Confirm both locations to Gunny.",
-    "objectives": "Locate the LLA stashes southeast of YBL-1 Locate the barrel on a farm Locate the barrel in a jungle hut Locate the barrel on a farm Locate the barrel in a jungle hut"
+    "objectives": "Locate the LLA stashes southeast of YBL-1 Locate the barrel on a farm Locate the barrel in a jungle hut"
   },
   {
     "name": "Neighborly Help",
@@ -1561,7 +1561,7 @@
     "vendor_rank_required": "Rank 2",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "TBD",
-    "objectives": "Upgrade the workshop capabilities to the required levels Sensor and RF Processing +1 Electronics Capability +1 Storage Capacity +1 Sensor and RF Processing +1 Electronics Capability +1 Storage Capacity +1"
+    "objectives": "Upgrade the workshop capabilities to the required levels Sensor and RF Processing +1 Electronics Capability +1 Storage Capacity +1"
   },
   {
     "name": "Ordnance Delivery",
@@ -1570,7 +1570,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Several scout squads on patrol need to replenish their supplies. Pick up the shipment west of Pha Lang and deliver it to them.",
-    "objectives": "Place the supplies in the first location Pick up the supplies Pick up the supplies Place the supplies in the sceond location Pick up the supplies Place the supplies in the third location Pick up the supplies"
+    "objectives": "Place the supplies in the first location Pick up the supplies Place the supplies in the sceond location Pick up the supplies Place the supplies in the third location Pick up the supplies"
   },
   {
     "name": "Out Of the Blue",
@@ -1588,7 +1588,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "I've been contacted by yet another client to find a missing relative. This time, we are looking for Richard S. Parker. According to his brother, this guy was a professional journalist and seasoned war correspondent who came here to dig up dirt. You know these people, right? They can't help sticking their noses in other people's business. He was staying at the Midnight Sapphire Hotel, and apparently, he was onto something big. That was the last message his brother got, and then dead silence. Man, I've got to be honest - I hate reporters and all the media hyenas. I have a history with these clowns and I wouldn't shed a single tear if there were one less of them in the world. But the client had some excellent arguments to persuade me to look at Mr. Dick Parker... a shitton of money! Go to the hotel and search for him.. There should be some clues somewhere that will point us in the right direction. I've been contacted by yet another client to find a missing relative. This time, we are looking for Richard S. Parker. According to his brother, this guy was a professional journalist and seasoned war correspondent who came here to dig up dirt. You know these people, right? They can't help sticking their noses in other people's business. He was staying at the Midnight Sapphire Hotel, and apparently, he was onto something big. That was the last message his brother got, and then dead silence. Man, I've got to be honest - I hate reporters and all the media hyenas. I have a history with these clowns and I wouldn't shed a single tear if there were one less of them in the world. But the client had some excellent arguments to persuade me to look at Mr. Dick Parker... a shitton of money! Go to the hotel and search for him.. There should be some clues somewhere that will point us in the right direction.",
-    "objectives": "Search the Midnight Sapphire Hotel and uncover what happened to Richard S. Parker Search the Interrogation room near the lakeside villa Search the Interrogation room near the lakeside villa"
+    "objectives": "Search the Midnight Sapphire Hotel and uncover what happened to Richard S. Parker Search the Interrogation room near the lakeside villa"
   },
   {
     "name": "Paranoia Agent",
@@ -1597,7 +1597,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Check on a recruited local informant on the southern outskirts of Nam Thaven who has gone silent. Verify his status, collect any usable intelligence, and report your findings.",
-    "objectives": "Search the informant's house and find out what happened to him Locate the informant's house Locate the informant's house Go to the informant's hideout and find out what happened"
+    "objectives": "Search the informant's house and find out what happened to him Locate the informant's house Go to the informant's hideout and find out what happened"
   },
   {
     "name": "Peacekeeper",
@@ -1615,7 +1615,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Investigate a recently reactivated depot near Fort Narith. Search the area for signs of hostile activity, gather intelligence on what is being prepared there, and report your findings to Handshake.",
-    "objectives": "Investigate the captured LAF depot and report your findings to Handshake Report the blue barrels Report the Fort Narith attack plans Report the infirmary Report the blue barrels Report the Fort Narith attack plans Report the infirmary"
+    "objectives": "Investigate the captured LAF depot and report your findings to Handshake Report the blue barrels Report the Fort Narith attack plans Report the infirmary"
   },
   {
     "name": "Postman Rings Twice",
@@ -1634,7 +1634,7 @@
     "vendor_rank_required": "Rank 3",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Upgrade the electronics workshop to support the crafting of more advanced gadgets.",
-    "objectives": "Upgrade the workshop capabilities to the required levels Mechanical Engineering +3 Electronics Capability +6 Mechanical Engineering +3 Electronics Capability +6"
+    "objectives": "Upgrade the workshop capabilities to the required levels Mechanical Engineering +3 Electronics Capability +6"
   },
   {
     "name": "Priceless Possessions",
@@ -1653,7 +1653,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Mercenary, I need your help. You've probably figured out that the Lamangese government isn't too fond of criticism, and makes all dissidents disappear into that damned bunker, The Hole. It seems the same thing happened to my ... colleague from Fort Narith. According to my sources, those fuckers held him captive there as prisoner number 23. I need you to stop everything you're doing and go through the west entrance to that place to access their archives. That section hasn't been used for a long time now, so it should be easier to get inside. Once you're there, look for any information on him. Anything, you understand? And make sure you bring some light. As I said, those tunnels haven't been used in a while, so who knows if there's even any power down there. Usually, I'd find the thought of you fumbling in the dark very amusing. But not now. I cannot stress how important this is to me. Whatever you may think, how little you might care ... please, help me with this ... Mercenary, I need your help. You've probably figured out that the Lamangese government isn't too fond of criticism, and makes all dissidents disappear into that damned bunker, The Hole. It seems the same thing happened to my ... colleague from Fort Narith. According to my sources, those fuckers held him captive there as prisoner number 23. I need you to stop everything you're doing and go through the west entrance to that place to access their archives. That section hasn't been used for a long time now, so it should be easier to get inside. Once you're there, look for any information on him. Anything, you understand? And make sure you bring some light. As I said, those tunnels haven't been used in a while, so who knows if there's even any power down there. Usually, I'd find the thought of you fumbling in the dark very amusing. But not now. I cannot stress how important this is to me. Whatever you may think, how little you might care ... please, help me with this ...",
-    "objectives": "Retrieve information about prisoner 23 in the west section of YBL-1 and report back to Artisan Locate the intel Locate the intel"
+    "objectives": "Retrieve information about prisoner 23 in the west section of YBL-1 and report back to Artisan Locate the intel"
   },
   {
     "name": "Propaganda Problems",
@@ -1696,7 +1696,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Locate and identify two criminal hideouts in the western part of Nam Thaven. Search both locations for intelligence and deposit any useful items in the collection box at Base Camp.",
-    "objectives": "Retrieve the intel and store it inside a box at the Base Camp command tent Gather intelligence from the first hideout Gather intelligence from the first hideout Retrieve the intel and store it inside a box at the Base Camp command tent Gather intelligence from the second hideout Gather intelligence from the second hideout"
+    "objectives": "Retrieve the intel and store it inside a box at the Base Camp command tent Gather intelligence from the first hideout Retrieve the intel and store it inside a box at the Base Camp command tent Gather intelligence from the second hideout"
   },
   {
     "name": "Rebel Scum",
@@ -1715,7 +1715,7 @@
     "alternate": "Covert Research",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "The cargo from the crashed helicopter was likely taken by the armed group occupying Nam Thaven and stashed in their main base, the fortified marketplace in the town centre. Locate an entry point, secure the area, and recover the stolen container. Expect heavy hostile presence.",
-    "objectives": "Retrieve the cargo from the fortified hideout Hand over the cargo to Handshake ( or Artisan ) Hand over the cargo to Handshake ( or Artisan )"
+    "objectives": "Retrieve the cargo from the fortified hideout Hand over the cargo to Handshake ( or Artisan )"
   },
   {
     "name": "Reconnaissance-in-Force",
@@ -1733,7 +1733,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Reports indicate that the LLA are dispersing and are likely operating from a temporary base near the main road between Nam Thaven and Fort Narith. Search the suspected base, recover any actionable intel, and report back to Handshake.",
-    "objectives": "Search the station and report your findings Locate the notes Locate the laptop Locate the notes Locate the laptop"
+    "objectives": "Search the station and report your findings Locate the notes Locate the laptop"
   },
   {
     "name": "Ripper",
@@ -1769,7 +1769,7 @@
     "alternate": "Rebel Scum",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Merc, I heard you were assigned to kill the rebels in The Hole. Look, I know you guys have had your differences, but killing them isn't going to change anything. These guys have been fighting the government and other assholes for decades, and you killing a bunch of them won't change their fighting spirit. It will only strengthen their resolve. I don't agree with everything they do; in fact, I think many of their methods are over the top, but I think they deserve at least some respect for what they have done for the people of Lamang. I know there's always a price, so don't worry, I'm prepared to reward you handsomely. Just go to The Hole and leave this flash drive in their guardhouse. I have recorded a message for them. They will lay low for a while after listening to it. Trust me on this",
-    "objectives": "Ensure your survival and do not lose the flash drive Refrain from using lethal force Place the flash drive in the guardhouse (22:00 - 5:00) Collect the flash drive at the command tent in the Base Camp Collect the flash drive at the command tent in the Base Camp"
+    "objectives": "Ensure your survival and do not lose the flash drive Refrain from using lethal force Place the flash drive in the guardhouse (22:00 - 5:00) Collect the flash drive at the command tent in the Base Camp"
   },
   {
     "name": "Secret Compassion",
@@ -1778,7 +1778,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Recover two supply boxes from a hidden military truck outside the town, one with medicine and one with food, and deliver them to local families.",
-    "objectives": "Ensure your survival Place the medical supplies in a box by the front door at a house nearby Pha Lang Pick up the medical supplies next to the truck Place the food supplies in a box by the front door at a house nearby Pha Lang Pick up the food supplies next to the truck Ensure your survival Place the medical supplies in a box by the front door at a house nearby Pha Lang Pick up the medical supplies next to the truck Pick up the medical supplies next to the truck Place the food supplies in a box by the front door at a house nearby Pha Lang Pick up the food supplies next to the truck Pick up the food supplies next to the truck Ensure your survival Place the medical supplies in a box by the front door of a house nearby Nam Thaven Pick up the medical supplies next to the truck Place the food supplies in a box by the front door of a house nearby Nam Thaven Pick up the food supplies next to the truck Place the medical supplies in a box by the front door of a house nearby Nam Thaven Pick up the medical supplies next to the truck Place the food supplies in a box by the front door of a house nearby Nam Thaven Pick up the food supplies next to the truck Ensure your survival Place the medical supplies in a box by the front door at a house nearby Kiu Vongsa Pick up the medical supplies next to the truck Place the food supplies in a box by the front door at a house nearby Kiu Vongsa Pick up the food supplies next to the truck Place the medical supplies in a box by the front door at a house nearby Kiu Vongsa Pick up the medical supplies next to the truck Place the food supplies in a box by the front door at a house nearby Kiu Vongsa Pick up the food supplies next to the truck"
+    "objectives": "Ensure your survival Place the medical supplies in a box by the front door at a house nearby Pha Lang Pick up the medical supplies next to the truck Place the food supplies in a box by the front door at a house nearby Pha Lang Pick up the food supplies next to the truck Ensure your survival Place the medical supplies in a box by the front door of a house nearby Nam Thaven Pick up the medical supplies next to the truck Place the food supplies in a box by the front door of a house nearby Nam Thaven Pick up the food supplies next to the truck Ensure your survival Place the medical supplies in a box by the front door at a house nearby Kiu Vongsa Pick up the medical supplies next to the truck Place the food supplies in a box by the front door at a house nearby Kiu Vongsa Pick up the food supplies next to the truck"
   },
   {
     "name": "Seeker of Change",
@@ -1787,7 +1787,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Investigate the disappearance of a local man named Atsawin Xiong, last known to be living near Savanpha village east of Fort Narith. Track his movements, determine what happened to him, and report your findings to Lab Rat.",
-    "objectives": "Search Savanpha village and uncover what happened to Atsawin Xiong Head to Fort Narith barracks and locate Atsawin Xiong's quarters Investigate the infirmary at Fort Narith and locate Atsawin Xiong Locate the medical records from Fort Narith infirmary and report to Lab Rat Retrieve the samples from Fort Narith infirmary and report back to Lab Rat Collect the samples from the soldiers affected by Ground Zero Collect the samples from the soldiers affected by Ground Zero"
+    "objectives": "Search Savanpha village and uncover what happened to Atsawin Xiong Head to Fort Narith barracks and locate Atsawin Xiong's quarters Investigate the infirmary at Fort Narith and locate Atsawin Xiong Locate the medical records from Fort Narith infirmary and report to Lab Rat Retrieve the samples from Fort Narith infirmary and report back to Lab Rat Collect the samples from the soldiers affected by Ground Zero"
   },
   {
     "name": "Shooting Gallery",
@@ -1813,7 +1813,7 @@
     "location": "RLSL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "RLSL-1 has seen a significant increase in LAF personnel and supplies despite operating with only a skeleton crew for years. Head to the radio telescope facility, assess the garrison's capabilities, and find out why the LAF is so determined to protect it. Report your findings to Gunny.",
-    "objectives": "Investigate the supply situation at RLSL-1 Locate intel in the adjacent offices Investigate the garages Locate intel in the adjacent offices Investigate the garages Find out more about the RLSL-1 Garrison Investigate the makeshift infirmary and learn more about the attack Search the administrative parts of the barracks and learn more about the garrison's orders Investigate the makeshift infirmary and learn more about the attack Search the administrative parts of the barracks and learn more about the garrison's orders Search the commander's office in the HQ for intel Retrieve the commander's laptop and report back to Gunny Locate the commander's laptop Locate the commander's laptop"
+    "objectives": "Investigate the supply situation at RLSL-1 Locate intel in the adjacent offices Investigate the garages Find out more about the RLSL-1 Garrison Investigate the makeshift infirmary and learn more about the attack Search the administrative parts of the barracks and learn more about the garrison's orders Search the commander's office in the HQ for intel Retrieve the commander's laptop and report back to Gunny Locate the commander's laptop"
   },
   {
     "name": "Silent Village",
@@ -1839,7 +1839,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "Investigate suspicious activity at Pha Lang Airfield connected to drug smuggling operations. Track down a smuggler believed to be carrying a sensitive document listing key names, recover the list, and report your findings to Gunny.",
-    "objectives": "Locate and report the list on the road north of Pha Lang Airfield Investigate Pha Lang Airfield and find proof of drug trade Retrieve the logbook from Pha Lang Airfield and report back Find the logbook Find the logbook"
+    "objectives": "Locate and report the list on the road north of Pha Lang Airfield Investigate Pha Lang Airfield and find proof of drug trade Retrieve the logbook from Pha Lang Airfield and report back Find the logbook"
   },
   {
     "name": "Skycrawlers II",
@@ -1856,7 +1856,7 @@
     "location": "Lamang Island",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "We've received a tip about suspicious activity from an organized enemy group. On the main road to Nam Thaven, east of Forth Narith, there is a gas station that our sources say has been captured and is being used as their hideout. They're stockpiling a large amount of weapons and supplies for something big. Your mission is to verify the informant's report and secure their arsenal. We've received a tip about suspicious activity from an organized enemy group. On the main road to Nam Thaven, east of Forth Narith, there is a gas station that our sources say has been captured and is being used as their hideout. They're stockpiling a large amount of weapons and supplies for something big. Your mission is to verify the informant's report and secure their arsenal.",
-    "objectives": "Locate all the enemy supplies at the gas station east of Fort Narith Secure the supplies next to a pickup truck Secure the supplies in the bathroom Secure the supplies next to a large truck Secure the supplies next to a pickup truck Secure the supplies in the bathroom Secure the supplies next to a large truck"
+    "objectives": "Locate all the enemy supplies at the gas station east of Fort Narith Secure the supplies next to a pickup truck Secure the supplies in the bathroom Secure the supplies next to a large truck"
   },
   {
     "name": "Snow White",
@@ -1938,7 +1938,7 @@
     "location": "Midnight Sapphire Tiger Bay Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hey pal, do you know the game Where's Waldo? We're playing something similar on this shitty island; only the game is: Where's that mother fucker Narith? It's frustrating that the piece of shit successfully avoids being found. And we really tried, buddy. No lies. But fortune has smiled upon us. We got a lead - the numero duo of this country Sayavong's right hand Jan Park. This asshole practically lived in the resort and enjoyed the luxuries of this place on a daily basis. What a conceited prick! Go to the resort, find that bastard's big-ass villa, and bring me any information that might lead us to head honcho of this shithole. Hey pal, do you know the game Where's Waldo? We're playing something similar on this shitty island; only the game is: Where's that mother fucker Narith? It's frustrating that the piece of shit successfully avoids being found. And we really tried, buddy. No lies. But fortune has smiled upon us. We got a lead - the numero duo of this country Sayavong's right hand Jan Park. This asshole practically lived in the resort and enjoyed the luxuries of this place on a daily basis. What a conceited prick! Go to the resort, find that bastard's big-ass villa, and bring me any information that might lead us to head honcho of this shithole.",
-    "objectives": "Retrieve intel from the villa of the dictator's right-hand man in Midnight Sapphire and report back to Handshake Locate the intel Locate the intel Retrieve the hardware key from Either Midnight Sapphire, Tiger Bay, or Fort Narith"
+    "objectives": "Retrieve intel from the villa of the dictator's right-hand man in Midnight Sapphire and report back to Handshake Locate the intel Retrieve the hardware key from Either Midnight Sapphire, Tiger Bay, or Fort Narith"
   },
   {
     "name": "Technical Foundation",
@@ -1947,7 +1947,7 @@
     "vendor_rank_required": "Rank 2",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "TBD",
-    "objectives": "Upgrade the workshop capabilities to the required levels Sensor and RF Processing +1 Electronics Capability +1 Storage Capacity +1 Sensor and RF Processing +1 Electronics Capability +1 Storage Capacity +1"
+    "objectives": "Upgrade the workshop capabilities to the required levels Sensor and RF Processing +1 Electronics Capability +1 Storage Capacity +1"
   },
   {
     "name": "Terminal Initiative",
@@ -1956,7 +1956,7 @@
     "location": "Fort Narith , Tiger Bay , Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Here we go, the final stretch! The LAF has been conducing more and more operations in Ground Zero and, despite heavy casualties, security valuable materials from within. We cannot let this continue. The boss was very clear on this. We have to do whatever it takes to get hold of those containers. I know you've done this before, but not like this. Expect heavy resistance. The LAF knows damn well what they are doing, and they won't surrender the cargo without a fight. Whatever happ3endd here during the Event, these things are the key to it all. The boss needs to have them, and we're gonna get them for him. This is why we are here. Do you understand? Start at Fort Narith, and I'll keep you posted about anything else we'll manage to find out. It all comes dowwn to this. I hope you're ready. Here we go, the final stretch! The LAF has been conducing more and more operations in Ground Zero and, despite heavy casualties, security valuable materials from within. We cannot let this continue. The boss was very clear on this. We have to do whatever it takes to get hold of those containers. I know you've done this before, but not like this. Expect heavy resistance. The LAF knows damn well what they are doing, and they won't surrender the cargo without a fight. Whatever happ3endd here during the Event, these things are the key to it all. The boss needs to have them, and we're gonna get them for him. This is why we are here. Do you understand? Start at Fort Narith, and I'll keep you posted about anything else we'll manage to find out. It all comes dowwn to this. I hope you're ready.",
-    "objectives": "Ensure your survival Eliminate the LAF forces at Fort Narith (20) Retrieve the container from Fort Narith Locate the container Locate the container Eliminate the LAF forces at Tiger Bay (20) Retrieve the container from Tiger Bay Locate the container Eliminate the LAF forces at Midnight Sapphire (20) Retrieve the container from Midnight Sapphire Locate the container"
+    "objectives": "Ensure your survival Eliminate the LAF forces at Fort Narith (20) Retrieve the container from Fort Narith Locate the container Eliminate the LAF forces at Tiger Bay (20) Retrieve the container from Tiger Bay Locate the container Eliminate the LAF forces at Midnight Sapphire (20) Retrieve the container from Midnight Sapphire Locate the container"
   },
   {
     "name": "Test Results",
@@ -1965,7 +1965,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "I need your assistance regarding those samples you've managed to collect in the refugee camp. The good news is that I'm, fairly certain there is no active contagion or chemical hazard in this area, so that's a relief. The bad news is that I did find traces of \"something\", but I can't be sure what it is until I get the proper equipment. And this is where you come in. I need a specific testing kit to confirm my suspicion. A think like this should be in any well-stocked pharmacy, but those seem to be in short supply on this island. However, I'm pretty confident you will find one in Tiger Bay Central - the huge shopping center in Tiger Bay. It was obviously built with tourists in mind, sop the quality of the supplies should be leagues above what we've seen so far. Please find the testing kit and bring it to me when you can. Good Luck! I need your assistance regarding those samples you've managed to collect in the refugee camp. The good news is that I'm, fairly certain there is no active contagion or chemical hazard in this area, so that's a relief. The bad news is that I did find traces of \"something\", but I can't be sure what it is until I get the proper equipment. And this is where you come in. I need a specific testing kit to confirm my suspicion. A think like this should be in any well-stocked pharmacy, but those seem to be in short supply on this island. However, I'm pretty confident you will find one in Tiger Bay Central - the huge shopping center in Tiger Bay. It was obviously built with tourists in mind, sop the quality of the supplies should be leagues above what we've seen so far. Please find the testing kit and bring it to me when you can. Good Luck!",
-    "objectives": "Retrieve the testing kit and report back to Lab Rat Find the testing kit in Tiger Bay Central Find the testing kit in Tiger Bay Central"
+    "objectives": "Retrieve the testing kit and report back to Lab Rat Find the testing kit in Tiger Bay Central"
   },
   {
     "name": "The Art of Deception",
@@ -1974,7 +1974,7 @@
     "location": "Fort Narith Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "You know what I really fucking despise? Leaking intel. More specifically, OUR leaking intel. now, this may sound unbelievable, but5 the LAF somehow knows more about us than they should. Our operations in Midnight Sapphire are being disrupted, and it pisses me off! Because of their unexpected knowledge, we need to do something to obfuscate our activities. I want you to go to Fort Narith and bring back some official documents that6 we can use to falsify their reports and lead them astray. We're not just going to lay and pray, we'll beat them at their own intelligence game. Go to the military base, bring back the document, and then plant the false report in their office. We're going to confuse them so badly, they won't even recognize their reflection in the mirror. You know what I really fucking despise? Leaking intel. More specifically, OUR leaking intel. now, this may sound unbelievable, but5 the LAF somehow knows more about us than they should. Our operations in Midnight Sapphire are being disrupted, and it pisses me off! Because of their unexpected knowledge, we need to do something to obfuscate our activities. I want you to go to Fort Narith and bring back some official documents that6 we can use to falsify their reports and lead them astray. We're not just going to lay and pray, we'll beat them at their own intelligence game. Go to the military base, bring back the document, and then plant the false report in their office. We're going to confuse them so badly, they won't even recognize their reflection in the mirror.",
-    "objectives": "Retrieve official LAF documents from Fort Narith and bring them back to Base Camp Locate the documents Locate the documents Wait until the falsified documents are finished (30 min) Plant the falsified documents in the Midnight Sapphire Hotel office (22:00 - 5:00) Collect the falsified documents at the command tent in the Base Camp Collect the falsified documents at the command tent in the Base Camp"
+    "objectives": "Retrieve official LAF documents from Fort Narith and bring them back to Base Camp Locate the documents Wait until the falsified documents are finished (30 min) Plant the falsified documents in the Midnight Sapphire Hotel office (22:00 - 5:00) Collect the falsified documents at the command tent in the Base Camp"
   },
   {
     "name": "The Brave",
@@ -1983,7 +1983,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Hey, do you have some time right now? I'd reallly appreciate your help with something. We got another missing person, and I need you to find him. You think you can do that for me, please? Aulii Syvongsa, he lives nearby the northern resort and from what his wife told me, he can't work because of injuries he sustained for his \"anti-patriarchal behavior,\" courtesy of the local police force. That poor family has been struggling ever since. The thing is, he disappeared a day before the evacuation even started. The last time sombody saw him, he was heading for the Hunter's Paradise shooting range west of the resort. Please, could you head out there and look for him? I'm sure it will mean the world to his wife... and to me. Hey, do you have some time right now? I'd reallly appreciate your help with something. We got another missing person, and I need you to find him. You think you can do that for me, please? Aulii Syvongsa, he lives nearby the northern resort and from what his wife told me, he can't work because of injuries he sustained for his \"anti-patriarchal behavior,\" courtesy of the local police force. That poor family has been struggling ever since. The thing is, he disappeared a day before the evacuation even started. The last time sombody saw him, he was heading for the Hunter's Paradise shooting range west of the resort. Please, could you head out there and look for him? I'm sure it will mean the world to his wife... and to me.",
-    "objectives": "Find Aulii Syvongsa Find a proof of identity Bring the proof of identity back to Lab Rat Find a proof of identity Bring the proof of identity back to Lab Rat Bring the proof of identity back to Lab Rat"
+    "objectives": "Find Aulii Syvongsa Find a proof of identity Bring the proof of identity back to Lab Rat"
   },
   {
     "name": "The Cleaner",
@@ -2000,7 +2000,7 @@
     "alternate": "Felony and Punishment",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Search a second-floor room at the Midnight Sapphire Hotel for a client’s missing smartphone before its contents fall into the wrong hands. Recover the device and deliver it to Handshake.",
-    "objectives": "Retrieve the smartphone from the Midnight Sapphire staff room and report back to Handshake Locate the smartphone Locate the smartphone"
+    "objectives": "Retrieve the smartphone from the Midnight Sapphire staff room and report back to Handshake Locate the smartphone"
   },
   {
     "name": "The Last Broadcast",
@@ -2010,7 +2010,7 @@
     "hidden_task": "Yes",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "A mysterious signal is interfering with the broadcasts. Go to the Siang Radio Station, locate the source of the transmission, and report your findings to Lab Rat.",
-    "objectives": "Locate the Source of the broadcast at the Siang Radio Station Retrieve the backend transmission data and report back to Lab Rat Access the server room and locate the backend data storage device Access the server room and locate the backend data storage device"
+    "objectives": "Locate the Source of the broadcast at the Siang Radio Station Retrieve the backend transmission data and report back to Lab Rat Access the server room and locate the backend data storage device"
   },
   {
     "name": "The Lull",
@@ -2027,7 +2027,7 @@
     "location": "Midnight Sapphire",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "You'll never guess what one of the rich guys wants from us, man. And no, it's not to retrieve some fancy stuff, quite the opposite. My client wants us to plant his passport at the resort, so it looks like he disappeared or was killed. Ha! It seem to me like someone wants to start a new life. We will, of course, help this man in need, as he is a pleasant and, above all, very generous fellow. So find a file cabinet at the reception of Midnight Sapphire hotel and drop the passport there. That should be enough for the authorities to assume he is gone. And don't get caught. Stealth is paramount on this one, so you better go at night. You'll never guess what one of the rich guys wants from us, man. And no, it's not to retrieve some fancy stuff, quite the opposite. My client wants us to plant his passport at the resort, so it looks like he disappeared or was killed. Ha! It seem to me like someone wants to start a new life. We will, of course, help this man in need, as he is a pleasant and, above all, very generous fellow. So find a file cabinet at the reception of Midnight Sapphire hotel and drop the passport there. That should be enough for the authorities to assume he is gone. And don't get caught. Stealth is paramount on this one, so you better go at night.",
-    "objectives": "Leave the passport in the file cabinet at the Midnight Sapphire Hotel Collect the passport underneath a house near the river in Nambou village Collect the passport underneath a house near the river in Nambou village Ensure your survival and not lose the passport"
+    "objectives": "Leave the passport in the file cabinet at the Midnight Sapphire Hotel Collect the passport underneath a house near the river in Nambou village Ensure your survival and not lose the passport"
   },
   {
     "name": "The Mistress",
@@ -2046,7 +2046,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hey, champ, how are you adjusting to being a spy? I hope you got accustomed to it, because i have another one of these missions for you. Although the hacked cameras are a great help, we still have some blind spots that need to be filled. That's why i want you to infiltrate the base again and get me some secret intel. Now I'm sure it's not lying around every corner, so you're going to have to hunt for it. Search their buildings and look for something that could help us defeat these Lamangese amateurs.",
-    "objectives": "Retrieve intel from the barracks and report back to Handshake Locate patrol documents Locate patrol documents"
+    "objectives": "Retrieve intel from the barracks and report back to Handshake Locate patrol documents"
   },
   {
     "name": "The Most Dangerous Game",
@@ -2055,7 +2055,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Assist Lab Rat by travelling to Hunter’s Paradise to look for a man who disappeared shortly before the evacuation. Follow his trail, search the area for clues, and uncover what happened to him before he vanished.",
-    "objectives": "Find Aulii Syvongsa Bring the proof of identity back to Lab Rat Bring biological samples from Hunter's Paradise to Lab Rat Collect the samples Collect the samples Locate intel about Hunter's Paradise VIP program Ascertain the true nature of the VIP section"
+    "objectives": "Find Aulii Syvongsa Bring the proof of identity back to Lab Rat Bring biological samples from Hunter's Paradise to Lab Rat Collect the samples Locate intel about Hunter's Paradise VIP program Ascertain the true nature of the VIP section"
   },
   {
     "name": "The Negotiator",
@@ -2064,7 +2064,7 @@
     "location": "YBL-1",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "We've got a big problem. Our enlightened head operator sent a bunch of our boys to negotiate a cease-fire with those rebels you found in the old soviet bunker, and guess what happen? they didn't return and we lost contact with them. Shit! I told that wise-ass it was a bad idea to send them there, but he insisted that the potential danger was lower than the possible return. that damn idiot. I know the kind of people these rebels are. They are ruthless brutes and intransigent extremists. To them we are just intruders who have invaded their land, no better than the corrupt Lamang army. All the negotiation nonsense was doomed from the start. Go to YBL1, Find out what happen to our men and bring them back if possible. I hope it's not too late. Don't hold back, Weapons free. The time has come to end this farce and do what we are best at.",
-    "objectives": "Search for an alternative entrance to YBL-1 Find a secret entrance Find a secret entrance Find an underground passage Find the missing negotiators Locate the first negotiator Locate the second negotiator Locate the first negotiator Locate the second negotiator"
+    "objectives": "Search for an alternative entrance to YBL-1 Find a secret entrance Find an underground passage Find the missing negotiators Locate the first negotiator Locate the second negotiator"
   },
   {
     "name": "The Rebel Path",
@@ -2074,7 +2074,7 @@
     "hidden_task": "True",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "If the rebels really have outposts like this scattered across the island, we need to initiate a full sweep of the area and identify every last one. We can’t leave any potential threats unaccounted for! Analyze the map and pinpoint the locations of the remaining camps. That way, we can eliminate any surprises before they hit us.",
-    "objectives": "Locate all hidden LLA outposts Locate the LLA outpost northeast of Ban Pa Locate the LLA outpost northwest of Tiger Bay Locate the LLA outpost northwest of YBL-1 Locate the LLA outpost west of Midnight Sapphire Locate the LLA outpost northeast of Ban Pa Locate the LLA outpost northwest of Tiger Bay Locate the LLA outpost northwest of YBL-1 Locate the LLA outpost west of Midnight Sapphire"
+    "objectives": "Locate all hidden LLA outposts Locate the LLA outpost northeast of Ban Pa Locate the LLA outpost northwest of Tiger Bay Locate the LLA outpost northwest of YBL-1 Locate the LLA outpost west of Midnight Sapphire"
   },
   {
     "name": "The Runaway",
@@ -2092,7 +2092,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Travel to Ban Pa to scout one of the village’s main entry points and determine whether the area is currently occupied or guarded. Report your findings to Handshake and await further instructions.",
-    "objectives": "Scout one of the main entry points to Ban Pa Scout the main northern entry point to Ban Pa Scout the main southern entry point to Ban Pa Scout the main northern entry point to Ban Pa Scout the main southern entry point to Ban Pa Bring the avian tissue samples to Handshake Collect samples from a dovecot in Ban Pa Collect samples from a dovecot in Ban Pa Bring the water samples to Handshake Collect samples from a well in Ban Pa Collect samples from a well in Ban Pa Bring the ground samples to Handshake Collect samples from a mound of soil in Ban Pa Collect samples from a mound of soil in Ban Pa Clarify the identity of the new Ban Pa inhabitants"
+    "objectives": "Scout one of the main entry points to Ban Pa Scout the main northern entry point to Ban Pa Scout the main southern entry point to Ban Pa Bring the avian tissue samples to Handshake Collect samples from a dovecot in Ban Pa Bring the water samples to Handshake Collect samples from a well in Ban Pa Bring the ground samples to Handshake Collect samples from a mound of soil in Ban Pa Clarify the identity of the new Ban Pa inhabitants"
   },
   {
     "name": "The Shadow Over Ban Pa II",
@@ -2102,7 +2102,7 @@
     "alternate": "At the Mounds of Madness II",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hey, man. Get this. For some fucking reason, the boss is very much interested Ban Pa, not just for its possible strategic value but for whatever happened there. You know my opinion on that bullshit, but you know what they say, \"He who pays the piper calls the tune.\" So go there and look around for any piece of intel that would make the boss happy, ok? If there was an actual cult there, I bet their leader lived in some some [sic] fancy-ass house which you should search to dig deeper into this shit. Snoop around, bring back what you can find, and don't worry; you'll get a real mission soon enough.",
-    "objectives": "Bring the intel from Ban Pa to Handshake Find intel regarding the cult Ban Pa (22:00 - 5:00) Find intel regarding the cult Ban Pa (22:00 - 5:00)"
+    "objectives": "Bring the intel from Ban Pa to Handshake Find intel regarding the cult Ban Pa (22:00 - 5:00)"
   },
   {
     "name": "The Snitch",
@@ -2112,7 +2112,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Turncoat's informant in Tiger Bay has been compromised and is in immediate danger. Head to the southern part of Tiger Bay, find the house behind a small garage business, and safely extract the informant.",
-    "objectives": "Go to the informant's house in Tiger Bay and find out what happened to him Go to the cement factory in Tiger Bay and find out what happened to the informant Go to the cement factory in Tiger Bay and find out what happened to the informant"
+    "objectives": "Go to the informant's house in Tiger Bay and find out what happened to him Go to the cement factory in Tiger Bay and find out what happened to the informant"
   },
   {
     "name": "The Stand",
@@ -2121,7 +2121,7 @@
     "location": "Pha Lang Airfield",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "A squad monitoring enemy activity went dark west of Pha Lang Airfield. Investigate what happened and report their status to Gunny.",
-    "objectives": "Find out what happened to the PMC squad Locate a missing squad member Locate a missing squad member Locate a missing squad member Locate a missing squad member Locate a missing squad member"
+    "objectives": "Find out what happened to the PMC squad Locate a missing squad member Locate a missing squad member Locate a missing squad member Locate a missing squad member"
   },
   {
     "name": "The Trickster",
@@ -2141,7 +2141,7 @@
     "alternate": "Line in the sand",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Turncoat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094305",
     "briefing": "Friend, I suspect that by now, you are already aware of the exact nature of events that unfolded in Ban Pa before your arrival. The village's original inhabitants utilized their entrepreneurship and passion for drama to create a delightfully macabre and, more importantly, very profitable business. Sadly, even though they shared some of their wealth with... certains individuals in power to look the other way, judging by what you've discovered, it wasn't nearly enough. I believe it's only fair I get my slice of the pie, and I hope you'll help me secure it. No need to fret; unlike those thight-fisted folks, I understand the value of sharing. There's bound to be a stash hidden away somewhere, containing the finest of their craft. If you'd kindly procure some of these materials for me, I'll ensure y our efforts are handsomely rewarded.",
-    "objectives": "Bring the fentanyl to Turncoat's drop-off point. Locate a stash of high-grade fentanyl around Ban Pa. Locate a stash of high-grade fentanyl around Ban Pa."
+    "objectives": "Bring the fentanyl to Turncoat's drop-off point. Locate a stash of high-grade fentanyl around Ban Pa."
   },
   {
     "name": "The Way Below",
@@ -2176,7 +2176,7 @@
     "location": "Kiu Vongsa , Nam Thaven , Pha Lang",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Retrieve the tools stored in a warehouse on the edge of Nam Thaven and deliver them to Artisan.",
-    "objectives": "Retrieve the tools and report back to Artisan Pick up the tools Pick up the tools"
+    "objectives": "Retrieve the tools and report back to Artisan Pick up the tools"
   },
   {
     "name": "Trifle",
@@ -2204,7 +2204,7 @@
     "location": "Hunter's Paradise",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "A client claims to have lost a valuable revolver near Sunset Chalet. Search the area for a wooden case containing the gun, recover it, and deliver it to Handshake.",
-    "objectives": "Retrieve the antique revolver and report back to Handshake Locate the antique revolver Locate the antique revolver"
+    "objectives": "Retrieve the antique revolver and report back to Handshake Locate the antique revolver"
   },
   {
     "name": "Unattainable Luxury",
@@ -2213,7 +2213,7 @@
     "location": "Ban Pa",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Handshake has learned that a businessman hid valuable contraband in his abandoned villa south of Pha Lang. Go to the villa, search the premises thoroughly, and determine where the goods are hidden.",
-    "objectives": "Search the villa and report your findings Locate the diary Locate the computer Locate the diary Locate the computer Locate the UNLRA meeting point and find out what happened to the merchandise"
+    "objectives": "Search the villa and report your findings Locate the diary Locate the computer Locate the UNLRA meeting point and find out what happened to the merchandise"
   },
   {
     "name": "Uncanny Files",
@@ -2222,7 +2222,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "The results of the blood sample you brought were really unusual. I've never seen anything similar before. Ever. It was really exciting... Oh, I mean... I mean, if you don't take into account the potentially horrible effects on the exposed human body... Ahem, anyway, because of the results, I need more data. Considering the circumstances, the army did a pretty good job concealing the soldiers involved. But maybe there would be more information about the civilians. They were kept separate from the military personnel, but it's possible that they were also affected, for example through indirect contact with their friends and family working at LAF. Go to Fort Narith and bring me records from the medical tent where the civilians were examined. I have a hunch we might find something interesting there. The results of the blood sample you brought were really unusual. I've never seen anything similar before. Ever. It was really exciting... Oh, I mean... I mean, if you don't take into account the potentially horrible effects on the exposed human body... Ahem, anyway, because of the results, I need more data. Considering the circumstances, the army did a pretty good job concealing the soldiers involved. But maybe there would be more information about the civilians. They were kept separate from the military personnel, but it's possible that they were also affected, for example through indirect contact with their friends and family working at LAF. Go to Fort Narith and bring me records from the medical tent where the civilians were examined. I have a hunch we might find something interesting there.",
-    "objectives": "Retrieve the medical records and report back to Lab Rat. Locate Medical Records Locate Medical Records"
+    "objectives": "Retrieve the medical records and report back to Lab Rat. Locate Medical Records"
   },
   {
     "name": "Under Our Noses",
@@ -2232,7 +2232,7 @@
     "location": "Lamang Island",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "The local thugs are getting too cocky for their own good. They ambushed one of the supply trucks we managed to acquire in this shithole and stole a large shipment right from under our noses. Fortunately, we put a tracker in the boxes, so we know exactly where to find them. I'll give you the coordinates and you'll get the supplies back. We can't afford to lose a shipment like this, and not just because of our miserable situation. How would we look if we let this slide? Like a weak animal. The kind jungle predators are just waiting to tear apart. The tracker is pinging from a village east of Nam Thaven, right on the main road. Go and don't disappoint me.",
-    "objectives": "Find out what happened to the stolen shipment (152 163) Find an empty house Find the boxes behind a fence Find an empty house Find the boxes behind a fence"
+    "objectives": "Find out what happened to the stolen shipment (152 163) Find an empty house Find the boxes behind a fence"
   },
   {
     "name": "Uninvited Guests",
@@ -2249,7 +2249,7 @@
     "location": "Sawmill",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "Investigate the crash site of civilian airliner ZN209 northwest of the sawmill and search for the flight recorder. Determine how the aircraft came down after the evacuation and report all findings to Lab Rat.",
-    "objectives": "Investigate the ZN209 crash site Inspect the tail section and try to locate the flight recorder Report on the passenger casualties Assess and report the current situation at the site Locate any documents related to the crash Inspect the tail section and try to locate the flight recorder Report on the passenger casualties Assess and report the current situation at the site Locate any documents related to the crash Investigate the wind turbine and send the recordings to Lab Rat Investigate what happened to the missing black box at the sawmill"
+    "objectives": "Investigate the ZN209 crash site Inspect the tail section and try to locate the flight recorder Report on the passenger casualties Assess and report the current situation at the site Locate any documents related to the crash Investigate the wind turbine and send the recordings to Lab Rat Investigate what happened to the missing black box at the sawmill"
   },
   {
     "name": "UNLRA",
@@ -2258,7 +2258,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Hey, man. Listen, the longer we are here, the more I have the feeling that this shit doesn't add up. I feel like there's something wrong here, but I can't put my finger on it. The UNLRA's \"humanitarian\" mission just months before the Event... it's far too convenient, don't you think? Don't get me wrong, this fucking country needed outside intervention like no other, but the UNLRA being here and barely lifting a finger? That's a red flag if I ever saw one. I'm pretty sure you and I are thinking the same thing, so I want you to head out and investigate the area around Tiger Bay. That place is swarming with hostiles, so keep your head down. Try searching the UNLRA checkpoints on the south main road leading to Tiger Bay. I bet there's paperwork lying there that will shed some light on this fucking mess. Hey, man. Listen, the longer we are here, the more I have the feeling that this shit doesn't add up. I feel like there's something wrong here, but I can't put my finger on it. The UNLRA's \"humanitarian\" mission just months before the Event... it's far too convenient, don't you think? Don't get me wrong, this fucking country needed outside intervention like no other, but the UNLRA being here and barely lifting a finger? That's a red flag if I ever saw one. I'm pretty sure you and I are thinking the same thing, so I want you to head out and investigate the area around Tiger Bay. That place is swarming with hostiles, so keep your head down. Try searching the UNLRA checkpoints on the south main road leading to Tiger Bay. I bet there's paperwork lying there that will shed some light on this fucking mess.",
-    "objectives": "Locate intel at the southern UNLRA checkpoint Gather intel from the first LAF checkpoint in Tiger Bay Gather intel from the second LAF checkpoint in Tiger Bay Locate an active UNLRA terminal inside their HQ at Tiger Bay Search the UNLRA container dorms and find out what happened to R. Taylor Use the security card to access the terminal and download the data from the server Find R. Taylor's security card Find R. Taylor's security card Retrieve the USB drive and report back to Handshake Copy the data on a USB drive Copy the data on a USB drive"
+    "objectives": "Locate intel at the southern UNLRA checkpoint Gather intel from the first LAF checkpoint in Tiger Bay Gather intel from the second LAF checkpoint in Tiger Bay Locate an active UNLRA terminal inside their HQ at Tiger Bay Search the UNLRA container dorms and find out what happened to R. Taylor Use the security card to access the terminal and download the data from the server Find R. Taylor's security card Retrieve the USB drive and report back to Handshake Copy the data on a USB drive"
   },
   {
     "name": "UNLRA II",
@@ -2267,7 +2267,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Listen, I did some digging around, and something about the entire UN operation here stinks to high heaven. How is it possible that so many people have gone unaccounted for doing and after evacuation? I mean, I always pick incompetence over malice, but this is still suspicious as hell. The documents from last time mentioned that the UNLRA was here for humanitarian reasons, yet when shit hit the fan and it was their time to act, it's almost as if they completely shifted focus and screwed over the people they were supposed to be helping. The subsequent evac felt more like they were trying to get rid of any witnesses than anything else. I want you to go back to Tiger Bay at night and look for any files related to the evacuation.. Try to search the military checkpoints there. I bet the LAF had their own set of orders on how to \"cooperate\" with the UNLRA, so maybe we'll be able to compare and contrast, Got it? Listen, I did some digging around, and something about the entire UN operation here stinks to high heaven. How is it possible that so many people have gone unaccounted for doing and after evacuation? I mean, I always pick incompetence over malice, but this is still suspicious as hell. The documents from last time mentioned that the UNLRA was here for humanitarian reasons, yet when shit hit the fan and it was their time to act, it's almost as if they completely shifted focus and screwed over the people they were supposed to be helping. The subsequent evac felt more like they were trying to get rid of any witnesses than anything else. I want you to go back to Tiger Bay at night and look for any files related to the evacuation.. Try to search the military checkpoints there. I bet the LAF had their own set of orders on how to \"cooperate\" with the UNLRA, so maybe we'll be able to compare and contrast, Got it?",
-    "objectives": "Retrieve intel from the first LAF checkpoint in Tiger Bay and bring it to Handshake Locate intel folder (22:00-5:00) Locate intel folder (22:00-5:00) Gather intel from the second LAF checkpoint in Tiger Bay (22:00-5:00) Gather intel from the third LAF checkpoint in Tiger Bay (22:00-5:00)"
+    "objectives": "Retrieve intel from the first LAF checkpoint in Tiger Bay and bring it to Handshake Locate intel folder (22:00-5:00) Gather intel from the second LAF checkpoint in Tiger Bay (22:00-5:00) Gather intel from the third LAF checkpoint in Tiger Bay (22:00-5:00)"
   },
   {
     "name": "UNLRA III",
@@ -2276,7 +2276,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "All that shit about the UNLRA still haunts me, buddy. It keeps me awake. We need to know what they were really doing; that way, we can unravel some of th4e strange events we've been facing. It seems that all this humanitarian nonsense was just a cover for their true intentions. But what are they? What was so important that they created an entire UN Specialized Agency? It really feels like the UNLRA knew something was going too happen and were prepared from the beginning. Yet they didn't stay, even though they had been operating in this area for a long time before. What the hell happened that made them feel the need to leave the island in such a hurry? Head to Tiger Bay and investigate their HQ. Keep your eyes open for any good source of intel - an entire computer would doo nicely. Chances are they only used them as terminals for safety reasons, but if you manage to connect to their server, then we are fucking golden, my man. All that shit about the UNLRA still haunts me, buddy. It keeps me awake. We need to know what they were really doing; that way, we can unravel some of th4e strange events we've been facing. It seems that all this humanitarian nonsense was just a cover for their true intentions. But what are they? What was so important that they created an entire UN Specialized Agency? It really feels like the UNLRA knew something was going too happen and were prepared from the beginning. Yet they didn't stay, even though they had been operating in this area for a long time before. What the hell happened that made them feel the need to leave the island in such a hurry? Head to Tiger Bay and investigate their HQ. Keep your eyes open for any good source of intel - an entire computer would doo nicely. Chances are they only used them as terminals for safety reasons, but if you manage to connect to their server, then we are fucking golden, my man.",
-    "objectives": "Locate an active UNLRA terminal inside their HQ at Tiger Bay Search the UNLRA container dorms and find out what happened to R. Taylor Use the security card to access the terminal and download the data from the server Find R. Taylor's Security Card Find R. Taylor's Security Card"
+    "objectives": "Locate an active UNLRA terminal inside their HQ at Tiger Bay Search the UNLRA container dorms and find out what happened to R. Taylor Use the security card to access the terminal and download the data from the server Find R. Taylor's Security Card"
   },
   {
     "name": "Unnameable",
@@ -2322,7 +2322,7 @@
     "vendor_rank_required": "Rank 4",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "Upgrade the electronics workshop and help Artisan expand her network outside Lamang.",
-    "objectives": "Upgrade the workshop capabilities to the required levels Compute Capacity +9 Compute Capacity +9 Provide Artisan with 500,000$ needed to expand her network outside Lamang"
+    "objectives": "Upgrade the workshop capabilities to the required levels Compute Capacity +9 Provide Artisan with 500,000$ needed to expand her network outside Lamang"
   },
   {
     "name": "Up the Stream",
@@ -2341,7 +2341,7 @@
     "alternate": "A Shot in the Dark",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0f/Handshake_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094222",
     "briefing": "Investigate Hunter’s Paradise for records tied to its VIP program and identify the people involved. Search the area around the main entrance gate for a client list and bring it back to Handshake for review.",
-    "objectives": "Retrieve the VIP program client list from Hunter's Paradise and report back to Handshake Locate the client list Locate the client list"
+    "objectives": "Retrieve the VIP program client list from Hunter's Paradise and report back to Handshake Locate the client list"
   },
   {
     "name": "Wanted Man",
@@ -2351,7 +2351,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "We may finally have a potential lead on those bastards who’ve pushed us back. It seems the Lamang Army isn’t as incompetent as we thought; they managed to capture a very suspicious-looking fella. Allegedly, he’s no longer being held at Fort Narith, but we can still gather information about him. There has to be something there that'll point us in the right direction. I’m still furious about how easily they managed to catch us off guard. A goddamn shadow organization full of professionals right under our noses. But soon, we’ll have the opportunity to expose them for what they really are. I want you to head to Fort Narith HQ and search the offices for any worthwhile intel. We have a lead, and we’re going to follow it like goddamn bloodhounds!",
-    "objectives": "Locate the interrogation transcript from Fort Narith jail and report to Gunny Gain access to the computers at Fort Narith HQ and extract intel about the new commander Access the first computer Access the second computer Access the first computer Access the second computer Retrieve intel on the new commander and report back to Gunny Pick up the intel folder Pick up the intel folder Retrieve intel about the prisoner from Fort Narith and report back to Gunny Locate the intel Locate the intel"
+    "objectives": "Locate the interrogation transcript from Fort Narith jail and report to Gunny Gain access to the computers at Fort Narith HQ and extract intel about the new commander Access the first computer Access the second computer Retrieve intel on the new commander and report back to Gunny Pick up the intel folder Retrieve intel about the prisoner from Fort Narith and report back to Gunny Locate the intel"
   },
   {
     "name": "Wanted Man II",
@@ -2360,7 +2360,7 @@
     "location": "Fort Narith",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5d/Gunny_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094358",
     "briefing": "The Intel you got last time was really helpful, but we need a little more. According to the documents, our favorite prisoner was interrogated in the barracks. I am sure the Lamangese used progressive interview methods, so there must be a transcript from which we can squeeze more knowledge. If we are to continue our missions in Lamang, we need to make sure we know as much as possible about these guys. Go to the Fort Narith barracks and inspect them thoroughly. I want to know everything there is to know about this swine. The Intel you got last time was really helpful, but we need a little more. According to the documents, our favorite prisoner was interrogated in the barracks. I am sure the Lamangese used progressive interview methods, so there must be a transcript from which we can squeeze more knowledge. If we are to continue our missions in Lamang, we need to make sure we know as much as possible about these guys. Go to the Fort Narith barracks and inspect them thoroughly. I want to know everything there is to know about this swine.",
-    "objectives": "Retrieve the interrogation transcript and report back to Gunny Locate the Interrogation transcript Locate the Interrogation transcript"
+    "objectives": "Retrieve the interrogation transcript and report back to Gunny Locate the Interrogation transcript"
   },
   {
     "name": "Warm Welcome",
@@ -2395,7 +2395,7 @@
     "location": "Tiger Bay",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/69/Lab_Rat_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094249",
     "briefing": "The UNLRA operating in Tiger Bay left behind some of their lab equipment. It is highly likely that they were conducting some sort of research on the refugees, so I would like you to go to the camp and find any samples left behind, if there are any. What is happening on this island is truly fascinating...I mean, terrifying, but fascinating. The UNLRA had some top-notch scientist stationed here, so they must have made some interesting discoveries. And if they left them behind? Gosh! It could answer some of our most important questions about the Event. Please look around the UNLRA camp for any samples that might have been left behind. They would most likely be stored somewhere safe, out of reach of unauthorized personnel, so I'd recommend looking for a place like that. The UNLRA operating in Tiger Bay left behind some of their lab equipment. It is highly likely that they were conducting some sort of research on the refugees, so I would like you to go to the camp and find any samples left behind, if there are any. What is happening on this island is truly fascinating...I mean, terrifying, but fascinating. The UNLRA had some top-notch scientist stationed here, so they must have made some interesting discoveries. And if they left them behind? Gosh! It could answer some of our most important questions about the Event. Please look around the UNLRA camp for any samples that might have been left behind. They would most likely be stored somewhere safe, out of reach of unauthorized personnel, so I'd recommend looking for a place like that.",
-    "objectives": "Retrieve samples from the UNLRA camp and bring them to Lab Rat Locate the samples Locate the samples"
+    "objectives": "Retrieve samples from the UNLRA camp and bring them to Lab Rat Locate the samples"
   },
   {
     "name": "What Was Left",
@@ -2446,7 +2446,7 @@
     "vendor_rank_required": "Rank 3",
     "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/Artisan_banner.png/revision/latest/scale-to-width-down/266?cb=20260329094322",
     "briefing": "TBD",
-    "objectives": "Upgrade the workshop capabilities to the required levels Compute Capacity +3 Compute Capacity +3 Provide Artisan with 150,000$ needed to expand her network outside Lamang"
+    "objectives": "Upgrade the workshop capabilities to the required levels Compute Capacity +3 Provide Artisan with 150,000$ needed to expand her network outside Lamang"
   },
   {
     "name": "Wing Clipping",

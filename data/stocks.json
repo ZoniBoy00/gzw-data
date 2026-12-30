@@ -239,12 +239,12 @@
         "value": 8.0,
         "unit": "%"
       },
-      "weapon_handling": {
-        "value": 8.0,
-        "unit": "%"
-      },
       "ergonomics": {
         "value": 3.0,
+        "unit": "%"
+      },
+      "weapon_handling": {
+        "value": 8.0,
         "unit": "%"
       }
     }
@@ -311,6 +311,10 @@
       "weight": {
         "value": 0.45,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
     },
     "ergonomics": "+1 %"
@@ -357,6 +361,10 @@
       },
       "ergonomics": {
         "value": 2.0,
+        "unit": "%"
+      },
+      "recoil_control": {
+        "value": 4.0,
         "unit": "%"
       }
     },
@@ -979,6 +987,10 @@
       },
       "recoil_control": {
         "value": 2.0,
+        "unit": "%"
+      },
+      "ergonomics": {
+        "value": 4.0,
         "unit": "%"
       }
     },
@@ -1833,6 +1845,10 @@
       "recoil_control": {
         "value": 6.0,
         "unit": "%"
+      },
+      "ergonomics": {
+        "value": 10.0,
+        "unit": "%"
       }
     },
     "ergonomics": "+10 %"
@@ -2467,6 +2483,10 @@
       "recoil_control": {
         "value": 2.0,
         "unit": "%"
+      },
+      "ergonomics": {
+        "value": 2.0,
+        "unit": "%"
       }
     },
     "ergonomics": "+2 %"
@@ -2593,6 +2613,10 @@
       "weight": {
         "value": 0.76,
         "unit": "kg"
+      },
+      "ergonomics": {
+        "value": 1.0,
+        "unit": "%"
       }
     },
     "ergonomics": "+1 %"
